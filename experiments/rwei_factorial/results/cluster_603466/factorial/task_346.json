@@ -1,0 +1,95 @@
+{
+  "task": 346,
+  "role": "confirm",
+  "mechanism": "original",
+  "seed": 20016,
+  "n": 1000,
+  "rho": 0.9,
+  "unit": "bits",
+  "truth": 1.547378822280678,
+  "estimates": {
+    "rw": 1.1132047380611436,
+    "equal": 1.0433914841944005,
+    "clipped50": 1.0343479771159914,
+    "observed": 1.0433914841944005,
+    "oracle_tm": 1.5668008222624787,
+    "true_weight": 1.229267368593291,
+    "mlp_original": 1.3936618065081727,
+    "mlp_known_noise": 1.4385017745498252,
+    "mlp_selected": 1.2217193412411795,
+    "poly_selected": 4.337248504747413,
+    "rw_crossfit": 1.0008333511750533
+  },
+  "diagnostics": {
+    "rw": {
+      "ess": 546.809283583655,
+      "ess_ratio": 0.546809283583655,
+      "max_weight": 0.011149914649144216,
+      "weighted_source_corr": 0.6494318311101694,
+      "target_moment_error": 0.14558640425201722
+    },
+    "equal": {
+      "ess": 1000.0000000000005,
+      "ess_ratio": 1.0000000000000004,
+      "max_weight": 0.001,
+      "weighted_source_corr": 0.8915960720729311,
+      "target_moment_error": 0.028487380476107983
+    },
+    "clipped50": {
+      "ess": 901.6553287655736,
+      "ess_ratio": 0.9016553287655736,
+      "max_weight": 0.0012310612113187315,
+      "weighted_source_corr": 0.8329342654332462,
+      "target_moment_error": 0.10851831867467973
+    },
+    "selected_mlp": {
+      "width": 32,
+      "epochs": 240,
+      "validation_mse": 0.10071823155056756,
+      "noise_sd": 0.3103018623888562,
+      "n_train": 600,
+      "n_validation": 200,
+      "n_calibration": 200
+    },
+    "selected_poly": {
+      "degree": 5,
+      "alpha": 0.0001,
+      "validation_mse": 0.10033302476404402,
+      "noise_sd": 0.30147267230100006,
+      "n_train": 600,
+      "n_validation": 200,
+      "n_calibration": 200
+    }
+  },
+  "timings_seconds": {
+    "rw_weight": 0.003890172578394413,
+    "rw": 0.0029106689617037773,
+    "equal": 0.002834876999258995,
+    "clipped50": 0.002839174121618271,
+    "observed": 0.0027886927127838135,
+    "oracle_tm": 0.002764379605650902,
+    "true_weight": 0.002718096598982811,
+    "original_mlp_fit": 0.4628537520766258,
+    "mlp_original": 0.002926095388829708,
+    "mlp_known_noise": 0.002785627730190754,
+    "selected_mlp_fit": 0.47184071969240904,
+    "mlp_selected": 0.0029118722304701805,
+    "selected_poly_fit": 0.005327289924025536,
+    "poly_selected": 0.0029341941699385643,
+    "rw_crossfit": 0.010381088592112064
+  },
+  "elapsed_seconds": 0.9840153679251671,
+  "software": {
+    "python": "3.11.18",
+    "numpy": "1.26.4",
+    "scipy": "1.11.4",
+    "pandas": "2.1.4",
+    "torch": "2.4.1+cpu",
+    "scikit-learn": "1.5.2"
+  },
+  "source_sha256": {
+    "run.py": "d043c17ff819c7c806a31f341be0b571640f78926d81c158fda624dc909a4e97",
+    "legacy/rw_ei/reweighted_ei_experiment.py": "698761c23edfc9640f37748c15866a28b791902db363e573d3492a033c994dcf",
+    "legacy/rw_ei/transport_map_density.py": "285ec46c9282e6e98cd0af47c0addce6ee9bfd115de0285a3b5e9d908bc5c259"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "task": 145,
+  "role": "dev",
+  "mechanism": "original",
+  "seed": 10025,
+  "n": 8000,
+  "rho": 0.5,
+  "unit": "bits",
+  "truth": 1.547378822280678,
+  "estimates": {
+    "rw": 1.5383181826098493,
+    "equal": 1.4330744613273727,
+    "clipped50": 1.4463427647995521
+  },
+  "diagnostics": {
+    "rw": {
+      "ess": 4853.1531362164715,
+      "ess_ratio": 0.606644142027059,
+      "max_weight": 0.0017319502667733418,
+      "weighted_source_corr": 0.016580532453226257,
+      "target_moment_error": 0.015148500111446146
+    },
+    "equal": {
+      "ess": 8000.000000000014,
+      "ess_ratio": 1.0000000000000018,
+      "max_weight": 0.000125,
+      "weighted_source_corr": 0.4649486330382887,
+      "target_moment_error": 0.0075528650144309276
+    },
+    "clipped50": {
+      "ess": 7504.0989734687555,
+      "ess_ratio": 0.9380123716835944,
+      "max_weight": 0.00014767383958846634,
+      "weighted_source_corr": 0.32753436614249787,
+      "target_moment_error": 0.05057455527307931
+    }
+  },
+  "timings_seconds": {
+    "rw_weight": 0.05806323792785406,
+    "rw": 0.02982058748602867,
+    "equal": 0.029423698782920837,
+    "clipped50": 0.029429573565721512
+  },
+  "elapsed_seconds": 0.1508530331775546,
+  "software": {
+    "python": "3.11.18",
+    "numpy": "1.26.4",
+    "scipy": "1.11.4",
+    "pandas": "2.1.4",
+    "torch": "2.4.1+cpu",
+    "scikit-learn": "1.5.2"
+  },
+  "source_sha256": {
+    "run.py": "d043c17ff819c7c806a31f341be0b571640f78926d81c158fda624dc909a4e97",
+    "legacy/rw_ei/reweighted_ei_experiment.py": "698761c23edfc9640f37748c15866a28b791902db363e573d3492a033c994dcf",
+    "legacy/rw_ei/transport_map_density.py": "285ec46c9282e6e98cd0af47c0addce6ee9bfd115de0285a3b5e9d908bc5c259"
+  }
+}

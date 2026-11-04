@@ -1,0 +1,16 @@
+{
+  "scope": "post-hoc structural diagnosis, no truth used by optimizer",
+  "true_parent_cut_syn_nats": [
+    0.5436665872709412,
+    0.5254291842365362,
+    0.5547473852530658,
+    0.5443890358281358
+  ],
+  "smallest_singleton_cut_nats": 0.02047472027029329,
+  "largest_singleton_cut_nats": 0.03870830414867399,
+  "selected_root_cut_nats": 0.02047472027029329,
+  "tol_nats": 1e-06,
+  "min_syn_nats": 0.02047472027029329,
+  "near_zero_negative_count": 0,
+  "note": "For bridge=0, the true channel factorizes across parents under independent input and noise, so planted 25-vs-75 boundaries have exact conditional mutual information zero."
+}

@@ -1,0 +1,2 @@
+{"draws": 2048, "count": 1215, "minimum_slack_nats": -0.10225798017606813, "below_zero": 182, "below_negative_tolerance": 20, "tolerance_nats": 0.06931471805599453, "note": "Tolerance is an exploratory numerical scale; nonnegativity tolerance does not by itself establish submodularity."}
+{"draws": 8192, "count": 1215, "minimum_slack_nats": -0.04955477715223733, "below_zero": 61, "below_negative_tolerance": 0, "tolerance_nats": 0.06931471805599453, "note": "Tolerance is an exploratory numerical scale; nonnegativity tolerance does not by itself establish submodularity."}

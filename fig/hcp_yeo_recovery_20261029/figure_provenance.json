@@ -1,0 +1,40 @@
+{
+  "evaluation_sha256": "00efb033a0ef90f4ba444a1bb718a492c2da81ae25dec52cca2a1ef4bc70c1fd",
+  "qc_sha256": "215211fdc9fc792e989fe5c8ff38de445dddd16a6d78ddff78d11d8462c3c929",
+  "atlas_sha256": "f96239f6c83d4551eedcf44934cf89a995058c713d8008809dfef598d8d3905f",
+  "plotter_sha256": "110e813a20996a59e89fe014af1262208b2ad8c33849e2ce882a42e362d6aae1",
+  "uncertainty": "No biological CI estimated; optimization repeats distinguished",
+  "images": [
+    {
+      "file": "01_recovery_overview.png",
+      "sha256": "2dcb9561b328c86c288b3be4b224b1a15762f11212504576978213b77f960951"
+    },
+    {
+      "file": "02_network_correspondence.png",
+      "sha256": "5bb70988820dccd4baf422aa265232bf88fc79c89b12462b0f46110a5823aa37"
+    },
+    {
+      "file": "03_spatial_k17.png",
+      "sha256": "5e2fa4cff2c2c0263ca7fd888866df1c1fdf43b775d87515f33be129d4efcb3e"
+    },
+    {
+      "file": "03_spatial_k7.png",
+      "sha256": "19c30e2f88b7d6ab00cfd6472ebeeb3f6fd5afb2c9a40eb6244093a2c4854045"
+    },
+    {
+      "file": "04_network_and_optimizer_stability.png",
+      "sha256": "e397894d1e2cd8c5d0d9ef9708eafab4ab04706aff644c6b7477583747d46630"
+    },
+    {
+      "file": "05_quality_and_preprocessing.png",
+      "sha256": "c05550fe8b8bb9f98d65256b3f6bc45ca6a0b2e82148284f90f64fa9b5245a39"
+    }
+  ],
+  "visual_review": {
+    "status": "passed",
+    "reviewed_images": 6,
+    "legend_overlaps": false,
+    "clipped_labels": false,
+    "notes": "All six final PNGs inspected; common comparison scales, categorical mismatch, optimization repeats distinguished; QC title corrected to apply 1200 frames only to included subjects."
+  }
+}

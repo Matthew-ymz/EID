@@ -1,0 +1,10 @@
+{
+  "n": 100,
+  "sigma": 0.086,
+  "population_mi_nats": 289.70712256979965,
+  "quadrature_error_bound_nats": 4.40940937182888e-07,
+  "evaluation_count": 32,
+  "evaluation_mean_exact_pointwise_mi_nats": 288.3725968531419,
+  "evaluation_sem_nats": 1.264474459185062,
+  "note": "quadrature omits Gaussian tails outside [-pi-1,pi+1], negligible at sigma .086; sample SEM is conditional on 32 independent outer draws"
+}

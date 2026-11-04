@@ -1,0 +1,4 @@
+{
+  "pid": 5250,
+  "reason": "All three bridge=0 test conditions recorded; bridge=1 conditions executed by separate batch; stop avoids duplicate work."
+}

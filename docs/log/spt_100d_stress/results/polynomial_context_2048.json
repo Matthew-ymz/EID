@@ -1,0 +1,170 @@
+{
+  "seed": 101,
+  "n": 100,
+  "samples": 8192,
+  "train_n": 4915,
+  "validation_n": 1638,
+  "test_n": 1639,
+  "target": "full 100-dimensional future state",
+  "conditional_model": "Gaussian diagonal transport, polynomial location model",
+  "features": "random sketch of complete degree <= d polynomial kernel on standardized phase, sin, cos features",
+  "uses_planted_groups": false,
+  "sketch_components": 2048,
+  "alphas": [
+    0.01,
+    0.1,
+    1.0,
+    10.0,
+    100.0,
+    1000.0,
+    10000.0,
+    100000.0,
+    1000000.0
+  ],
+  "baseline": {
+    "validation_nll_up_to_constant": 0.19116979846218585,
+    "test_nll_nats": -103.21183890074256,
+    "test_mse": 0.007429827063494961
+  },
+  "models": [
+    {
+      "degree": 1,
+      "candidate_alphas": [
+        {
+          "alpha": 0.01,
+          "validation_nll_up_to_constant": 3.169503574301307
+        },
+        {
+          "alpha": 0.1,
+          "validation_nll_up_to_constant": 3.169257847511782
+        },
+        {
+          "alpha": 1.0,
+          "validation_nll_up_to_constant": 3.166803556278685
+        },
+        {
+          "alpha": 10.0,
+          "validation_nll_up_to_constant": 3.142554431037514
+        },
+        {
+          "alpha": 100.0,
+          "validation_nll_up_to_constant": 2.9260122601845713
+        },
+        {
+          "alpha": 1000.0,
+          "validation_nll_up_to_constant": 1.8810512773652923
+        },
+        {
+          "alpha": 10000.0,
+          "validation_nll_up_to_constant": 0.4925702991457986
+        },
+        {
+          "alpha": 100000.0,
+          "validation_nll_up_to_constant": 0.19579788236194448
+        },
+        {
+          "alpha": 1000000.0,
+          "validation_nll_up_to_constant": 0.19084276012416476
+        }
+      ],
+      "selected_alpha": 1000000.0,
+      "validation_nll_up_to_constant": 0.19084276012416476,
+      "test_nll_nats": -103.21136447506805,
+      "test_mse": 0.007429900005319577,
+      "elapsed_seconds": 0.08161591598764062
+    },
+    {
+      "degree": 2,
+      "candidate_alphas": [
+        {
+          "alpha": 0.01,
+          "validation_nll_up_to_constant": 26.752260715806692
+        },
+        {
+          "alpha": 0.1,
+          "validation_nll_up_to_constant": 23.19166121310978
+        },
+        {
+          "alpha": 1.0,
+          "validation_nll_up_to_constant": 10.7969636521335
+        },
+        {
+          "alpha": 10.0,
+          "validation_nll_up_to_constant": 2.234184580547199
+        },
+        {
+          "alpha": 100.0,
+          "validation_nll_up_to_constant": 0.4063249970048881
+        },
+        {
+          "alpha": 1000.0,
+          "validation_nll_up_to_constant": 0.19480679153409278
+        },
+        {
+          "alpha": 10000.0,
+          "validation_nll_up_to_constant": 0.1910844573086252
+        },
+        {
+          "alpha": 100000.0,
+          "validation_nll_up_to_constant": 0.19115619928965838
+        },
+        {
+          "alpha": 1000000.0,
+          "validation_nll_up_to_constant": 0.19116838725760815
+        }
+      ],
+      "selected_alpha": 10000.0,
+      "validation_nll_up_to_constant": 0.1910844573086252,
+      "test_nll_nats": -103.21129240424085,
+      "test_mse": 0.0074299105132556885,
+      "elapsed_seconds": 2.8891247496940196
+    },
+    {
+      "degree": 3,
+      "candidate_alphas": [
+        {
+          "alpha": 0.01,
+          "validation_nll_up_to_constant": 26.94879841479992
+        },
+        {
+          "alpha": 0.1,
+          "validation_nll_up_to_constant": 25.908149677458407
+        },
+        {
+          "alpha": 1.0,
+          "validation_nll_up_to_constant": 18.9738154787513
+        },
+        {
+          "alpha": 10.0,
+          "validation_nll_up_to_constant": 5.465101079860997
+        },
+        {
+          "alpha": 100.0,
+          "validation_nll_up_to_constant": 0.6648594380643172
+        },
+        {
+          "alpha": 1000.0,
+          "validation_nll_up_to_constant": 0.19801527713402564
+        },
+        {
+          "alpha": 10000.0,
+          "validation_nll_up_to_constant": 0.1905896611672452
+        },
+        {
+          "alpha": 100000.0,
+          "validation_nll_up_to_constant": 0.1910967357798597
+        },
+        {
+          "alpha": 1000000.0,
+          "validation_nll_up_to_constant": 0.19116233888815837
+        }
+      ],
+      "selected_alpha": 10000.0,
+      "validation_nll_up_to_constant": 0.1905896611672452,
+      "test_nll_nats": -103.21104947169412,
+      "test_mse": 0.00742994690595636,
+      "elapsed_seconds": 2.972373832948506
+    }
+  ],
+  "elapsed_seconds": 8.994206166360527
+}

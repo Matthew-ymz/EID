@@ -22,6 +22,7 @@ This is the version history for EID. Add the newest version first, with its date
 - Retained raw estimates, units, estimator diagnostics and strict Syn tolerance checks; unsupported protocols and options fail explicitly.
 - Rechecked the current Zotero manuscript attachments and documented estimator coverage, version ambiguity and domain-reproduction boundaries. Added a switching example, notebook section and analytic-reference tests.
 - Added paired estimator comparisons with analytic/channel-integral references, Syn/cost and applicability figures, and six Boolean response-network diagrams with editable sources.
+- The source upgrade was synced to GitHub `main` in [b4d38cd](https://github.com/Matthew-ymz/EID/commit/b4d38cd0b3e25469a539f2fef84f22c1128b4f3f). Local verification is recorded in [docs/validation.md](docs/validation.md).
 
 ## 0.1.1 — 2026-10-08
 

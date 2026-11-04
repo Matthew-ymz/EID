@@ -1,0 +1,60 @@
+{
+  "task": 16,
+  "sigma": 0.1,
+  "seed": 20016,
+  "n": 8000,
+  "rho": 0.5,
+  "unit": "bits",
+  "truth": 2.9642464755625935,
+  "estimates": {
+    "rw": 2.8092083913201513,
+    "oracle_tm": 2.7931506784830535,
+    "mlp_original": 2.745570085657625,
+    "mlp_known_noise": 2.849332340078765,
+    "mlp_selected": 2.8066831914262407,
+    "poly_selected": 2.7282101284985876
+  },
+  "diagnostics": {
+    "rw": {
+      "ess": 4876.026557248643,
+      "ess_ratio": 0.6095033196560804,
+      "max_weight": 0.002204122984998545,
+      "weighted_source_corr": -0.0003405416949896308,
+      "target_moment_error": 0.01412135287757988
+    },
+    "mlp_residual_sd": 0.1109461007042967,
+    "mlp_selected": {
+      "width": 32,
+      "epochs": 120,
+      "validation_mse": 0.011188895650898048,
+      "noise_sd": 0.10647153725151105,
+      "n_train": 4800,
+      "n_validation": 1600,
+      "n_calibration": 1600
+    },
+    "poly_selected": {
+      "degree": 7,
+      "alpha": 0.01,
+      "validation_mse": 0.010500033316065926,
+      "noise_sd": 0.10283532853743961,
+      "n_train": 4800,
+      "n_validation": 1600,
+      "n_calibration": 1600
+    }
+  },
+  "elapsed_seconds": 4.414320456795394,
+  "software": {
+    "python": "3.11.18",
+    "numpy": "1.26.4",
+    "scipy": "1.11.4",
+    "pandas": "2.1.4",
+    "torch": "2.4.1+cpu",
+    "scikit-learn": "1.5.2"
+  },
+  "source_sha256": {
+    "run_noise.py": "e937a93e7fb137e0539425408e99d3f58b45985144082aeb220200547854b4c6",
+    "run.py": "d043c17ff819c7c806a31f341be0b571640f78926d81c158fda624dc909a4e97",
+    "legacy/rw_ei/reweighted_ei_experiment.py": "698761c23edfc9640f37748c15866a28b791902db363e573d3492a033c994dcf",
+    "legacy/rw_ei/transport_map_density.py": "285ec46c9282e6e98cd0af47c0addce6ee9bfd115de0285a3b5e9d908bc5c259"
+  }
+}

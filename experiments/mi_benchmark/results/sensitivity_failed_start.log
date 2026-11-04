@@ -1,0 +1,9 @@
+{"event": "start", "code_sha256": "a94e1a0af58f1f9f63db339564a52ad0bd15eac0a6d6224b423af6c511a8acc1", "source_cases": 40, "budget": 1200}
+Traceback (most recent call last):
+  File "/Users/yangmingzhe/Desktop/code/github/EID/experiments/mi_benchmark/sensitivity.py", line 38, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/Users/yangmingzhe/Desktop/code/github/EID/experiments/mi_benchmark/sensitivity.py", line 18, in main
+    x,y=b.prev.teacher(1000+seed,n,truth) if kind=='teacher' else b.gaussian(seed,n,truth)
+        ^^^^^^^^^^^^^^
+AttributeError: module 'run' has no attribute 'teacher'

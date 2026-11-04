@@ -1,0 +1,130 @@
+{
+  "seed": 101,
+  "n": 100,
+  "samples": 8192,
+  "train_n": 4915,
+  "validation_n": 1638,
+  "test_n": 1639,
+  "target": "full 100-dimensional future state",
+  "conditional_model": "Gaussian diagonal transport, polynomial location model",
+  "features": "random sketch of complete degree <= d polynomial kernel on standardized phase, sin, cos features",
+  "uses_planted_groups": false,
+  "sketch_components": 1024,
+  "alphas": [
+    0.01,
+    0.1,
+    1.0,
+    10.0,
+    100.0,
+    1000.0
+  ],
+  "baseline": {
+    "test_nll_nats": -103.21183890074256,
+    "test_mse": 0.007429827063494961
+  },
+  "models": [
+    {
+      "degree": 1,
+      "candidate_alphas": [
+        {
+          "alpha": 0.01,
+          "validation_nll_up_to_constant": 3.169503574301307
+        },
+        {
+          "alpha": 0.1,
+          "validation_nll_up_to_constant": 3.169257847511782
+        },
+        {
+          "alpha": 1.0,
+          "validation_nll_up_to_constant": 3.166803556278685
+        },
+        {
+          "alpha": 10.0,
+          "validation_nll_up_to_constant": 3.142554431037514
+        },
+        {
+          "alpha": 100.0,
+          "validation_nll_up_to_constant": 2.9260122601845713
+        },
+        {
+          "alpha": 1000.0,
+          "validation_nll_up_to_constant": 1.8810512773652923
+        }
+      ],
+      "selected_alpha": 1000.0,
+      "validation_nll_up_to_constant": 1.8810512773652923,
+      "test_nll_nats": -101.39056891145194,
+      "test_mse": 0.007705513395403317,
+      "elapsed_seconds": 0.1115844170562923
+    },
+    {
+      "degree": 2,
+      "candidate_alphas": [
+        {
+          "alpha": 0.01,
+          "validation_nll_up_to_constant": 11.913886727802156
+        },
+        {
+          "alpha": 0.1,
+          "validation_nll_up_to_constant": 11.428235010173346
+        },
+        {
+          "alpha": 1.0,
+          "validation_nll_up_to_constant": 8.195962632560757
+        },
+        {
+          "alpha": 10.0,
+          "validation_nll_up_to_constant": 2.449966909203749
+        },
+        {
+          "alpha": 100.0,
+          "validation_nll_up_to_constant": 0.4362499844598507
+        },
+        {
+          "alpha": 1000.0,
+          "validation_nll_up_to_constant": 0.19626395871721442
+        }
+      ],
+      "selected_alpha": 1000.0,
+      "validation_nll_up_to_constant": 0.19626395871721442,
+      "test_nll_nats": -103.19981130269186,
+      "test_mse": 0.007431644462394182,
+      "elapsed_seconds": 0.6358202500268817
+    },
+    {
+      "degree": 3,
+      "candidate_alphas": [
+        {
+          "alpha": 0.01,
+          "validation_nll_up_to_constant": 11.779775186994733
+        },
+        {
+          "alpha": 0.1,
+          "validation_nll_up_to_constant": 11.648474908271613
+        },
+        {
+          "alpha": 1.0,
+          "validation_nll_up_to_constant": 10.482265241779954
+        },
+        {
+          "alpha": 10.0,
+          "validation_nll_up_to_constant": 5.2162653486928265
+        },
+        {
+          "alpha": 100.0,
+          "validation_nll_up_to_constant": 0.7946255573287403
+        },
+        {
+          "alpha": 1000.0,
+          "validation_nll_up_to_constant": 0.20262727036375552
+        }
+      ],
+      "selected_alpha": 1000.0,
+      "validation_nll_up_to_constant": 0.20262727036375552,
+      "test_nll_nats": -103.18798845381563,
+      "test_mse": 0.007433405064169688,
+      "elapsed_seconds": 0.6716834171675146
+    }
+  ],
+  "elapsed_seconds": 4.804178833030164
+}

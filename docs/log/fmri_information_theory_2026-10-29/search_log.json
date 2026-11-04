@@ -1,0 +1,2894 @@
+{
+  "search_date": "2026-10-29",
+  "scope": "targeted representative review, not exhaustive",
+  "automated_discovery": [
+    {
+      "query": "fMRI mutual information estimation Gaussian copula",
+      "since": null,
+      "generated_at": "2026-10-28T23:49:52.387668+00:00",
+      "papers": [
+        {
+          "title": "Human capital reporting as a source of reliable information for marketing communication process in a socially responsible company",
+          "authors": [
+            "Wojciech Koziol"
+          ],
+          "year": 2116,
+          "venue": "International Journal of Strategic Innovative Marketing",
+          "doi": "10.15556/ijsim.03.02.003",
+          "citation_count": 1,
+          "sources": [
+            "crossref"
+          ],
+          "urls": [
+            "https://doi.org/10.15556/ijsim.03.02.003"
+          ],
+          "score": 0.7182
+        },
+        {
+          "title": "Individual and contextual variables affecting entrepreneurship, innovation and application of new technologies in Greece. Case study from the Greek tourism and transport sector",
+          "authors": [
+            "Alexandros Sahinidis",
+            "Vicky Katsoni"
+          ],
+          "year": 2115,
+          "venue": "International Journal on Integrated Information Management",
+          "doi": "10.15556/ijiim.02.02.002",
+          "citation_count": 1,
+          "sources": [
+            "crossref"
+          ],
+          "urls": [
+            "https://doi.org/10.15556/ijiim.02.02.002"
+          ],
+          "score": 0.7182
+        },
+        {
+          "title": "Learner profiles and the process of Learning in the Higher Educational Context",
+          "authors": [
+            "Christos Skourlas",
+            "Petros Belsis"
+          ],
+          "year": 2115,
+          "venue": "International Journal on Integrated Information Management",
+          "doi": "10.15556/ijiim.02.01.003",
+          "citation_count": 1,
+          "sources": [
+            "crossref"
+          ],
+          "urls": [
+            "https://doi.org/10.15556/ijiim.02.01.003"
+          ],
+          "score": 0.7182
+        },
+        {
+          "title": "Approaching Reading Clubs from a historical and sociological perspective",
+          "authors": [
+            "Georgios Bikos",
+            "Panagiota Papadimitriou"
+          ],
+          "year": 2115,
+          "venue": "International Journal on Integrated Information Management",
+          "doi": "10.15556/ijiim.02.02.004",
+          "citation_count": 0,
+          "sources": [
+            "crossref"
+          ],
+          "urls": [
+            "https://doi.org/10.15556/ijiim.02.02.004"
+          ],
+          "score": 0.7167
+        },
+        {
+          "title": "Library anxiety among undergraduate students in Greece",
+          "authors": [
+            "Eftichia Vraimaki",
+            "Konstantinos-Anastasios Doris",
+            "Paraskevi-Anna Provata"
+          ],
+          "year": 2115,
+          "venue": "International Journal on Integrated Information Management",
+          "doi": "10.15556/ijiim.02.02.003",
+          "citation_count": 0,
+          "sources": [
+            "crossref"
+          ],
+          "urls": [
+            "https://doi.org/10.15556/ijiim.02.02.003"
+          ],
+          "score": 0.7167
+        },
+        {
+          "title": "A study of KM critical success factors in Greek academic libraries",
+          "authors": [
+            "Eftichia Vraimaki",
+            "Ina Zenelaj",
+            "Kostas Fassoulis",
+            "Maria Koloniari",
+            "Xrusovalantis Spuridon Kourniotis"
+          ],
+          "year": 2115,
+          "venue": "International Journal on Integrated Information Management",
+          "doi": "10.15556/ijiim.02.02.001",
+          "citation_count": 0,
+          "sources": [
+            "crossref"
+          ],
+          "urls": [
+            "https://doi.org/10.15556/ijiim.02.02.001"
+          ],
+          "score": 0.7167
+        },
+        {
+          "title": "Distributed Processing for Knowledge Management in cooperative e-Government administration projects",
+          "authors": [
+            "Christos Skourlas",
+            "Petros Belsis"
+          ],
+          "year": 2115,
+          "venue": "International Journal on Integrated Information Management",
+          "doi": "10.15556/ijiim.02.01.001",
+          "citation_count": 0,
+          "sources": [
+            "crossref"
+          ],
+          "urls": [
+            "https://doi.org/10.15556/ijiim.02.01.001"
+          ],
+          "score": 0.7167
+        },
+        {
+          "title": "Determining institutional discrepancies for ERM software applications",
+          "authors": [
+            "Fahrettin Özdemirci",
+            "M. Taylan Güvercin",
+            "Özlem (Gökkurt) Bayram"
+          ],
+          "year": 2115,
+          "venue": "International Journal on Integrated Information Management",
+          "doi": "10.15556/ijiim.02.01.002",
+          "citation_count": 0,
+          "sources": [
+            "crossref"
+          ],
+          "urls": [
+            "https://doi.org/10.15556/ijiim.02.01.002"
+          ],
+          "score": 0.7167
+        },
+        {
+          "title": "A Mathematical Framework for EEG Functional Connectivity: Taxonomy, Measure Relationships, Identifiability, and Analytical Bounds",
+          "authors": [
+            "Jerrin Thomas Panachakel"
+          ],
+          "year": 2026,
+          "published_date": "2026-10-17",
+          "venue": "arXiv (Cornell University)",
+          "doi": "10.48550/arxiv.2610.24732",
+          "citation_count": 0,
+          "sources": [
+            "openalex"
+          ],
+          "urls": [
+            "https://arxiv.org/abs/2610.24732",
+            "https://doi.org/10.48550/arxiv.2610.24732",
+            "https://openalex.org/W7223067570"
+          ],
+          "score": 0.7167
+        },
+        {
+          "title": "Estimating Mutual Information and Pearson Correlation on Neural Evoked Responses",
+          "authors": [
+            "Anni Hukari",
+            "Riitta H. Salmelin",
+            "Silvia Federica Cotroneo"
+          ],
+          "year": 2026,
+          "published_date": "2026-09-16",
+          "venue": "Neuroinformatics",
+          "doi": "10.1007/s12021-026-09784-3",
+          "citation_count": 0,
+          "sources": [
+            "openalex"
+          ],
+          "urls": [
+            "https://doi.org/10.1007/s12021-026-09784-3",
+            "https://openalex.org/W7213296168"
+          ],
+          "score": 0.7167
+        },
+        {
+          "title": "Hippocampal-cingulate dynamics in the human brain link reinforcement-learning and memory",
+          "authors": [
+            "Ariane E. Rhone",
+            "Brian J. Dlouhy",
+            "Christopher Garcia",
+            "Christopher K. Kovach",
+            "Fedor E. Panov",
+            "Hiroto Kawasaki",
+            "Ignacio Sáez",
+            "Lizbeth Núñez",
+            "Salman E. Qasim",
+            "Xiaosi Gu"
+          ],
+          "year": 2026,
+          "published_date": "2026-09-12",
+          "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+          "doi": "10.64898/2026.09.10.750374",
+          "citation_count": 0,
+          "sources": [
+            "openalex"
+          ],
+          "urls": [
+            "https://doi.org/10.64898/2026.09.10.750374",
+            "https://openalex.org/W7212436683"
+          ],
+          "score": 0.7167
+        },
+        {
+          "title": "Attentional selection drives information convergence within macaque lateral prefrontal cortex",
+          "authors": [
+            "Cheshta Bhatia",
+            "Daniel J. Mitchell",
+            "John Duncan",
+            "Makoto Kusunoki A",
+            "Mark J. Buckley",
+            "Mikiko Kadohisa"
+          ],
+          "year": 2026,
+          "published_date": "2026-08-29",
+          "venue": "PNAS Nexus",
+          "doi": "10.1093/pnasnexus/pgag311",
+          "citation_count": 0,
+          "sources": [
+            "openalex"
+          ],
+          "urls": [
+            "https://doi.org/10.1093/pnasnexus/pgag311",
+            "https://openalex.org/W7213426216"
+          ],
+          "score": 0.7167
+        },
+        {
+          "title": "On track but too slow? The dynamics of EU decarbonization",
+          "authors": [
+            "Matteo Manera",
+            "Parisa Pakrooh"
+          ],
+          "year": 2026,
+          "published_date": "2026-08-21",
+          "venue": "Journal of Cleaner Production",
+          "doi": "10.1016/j.jclepro.2026.149232",
+          "citation_count": 0,
+          "sources": [
+            "openalex"
+          ],
+          "urls": [
+            "https://doi.org/10.1016/j.jclepro.2026.149232",
+            "https://openalex.org/W7154596324"
+          ],
+          "score": 0.7167
+        },
+        {
+          "title": "Concurrent category-selective neural activity across the ventral occipito-temporal cortex supports a non-hierarchical view of human visual recognition",
+          "authors": [
+            "Bruno Rossion",
+            "Corentin Jacques",
+            "Jacques Jonas",
+            "Sophie Colnat‐Coulbois"
+          ],
+          "year": 2026,
+          "published_date": "2026-08-04",
+          "venue": "eLife",
+          "doi": "10.7554/elife.109640.3",
+          "citation_count": 0,
+          "sources": [
+            "openalex"
+          ],
+          "urls": [
+            "https://doi.org/10.7554/elife.109640.3",
+            "https://openalex.org/W4412894900"
+          ],
+          "score": 0.7167
+        },
+        {
+          "title": "eLife Assessment: Concurrent category-selective neural activity across the ventral occipito-temporal cortex supports a non-hierarchical view of human visual recognition",
+          "authors": [
+            "Iris I. A. Groen"
+          ],
+          "year": 2026,
+          "published_date": "2026-08-04",
+          "venue": "eLife",
+          "doi": "10.7554/elife.109640.3.sa0",
+          "citation_count": 0,
+          "sources": [
+            "openalex"
+          ],
+          "urls": [
+            "https://doi.org/10.7554/elife.109640.3.sa0",
+            "https://openalex.org/W7172379592"
+          ],
+          "score": 0.7167
+        },
+        {
+          "title": "Reviewer #2 (Public review): Concurrent category-selective neural activity across the ventral occipito-temporal cortex supports a non-hierarchical view of human visual recognition",
+          "authors": [],
+          "year": 2026,
+          "published_date": "2026-08-04",
+          "venue": "eLife",
+          "doi": "10.7554/elife.109640.3.sa2",
+          "citation_count": 0,
+          "sources": [
+            "openalex"
+          ],
+          "urls": [
+            "https://doi.org/10.7554/elife.109640.3.sa2",
+            "https://openalex.org/W7172395391"
+          ],
+          "score": 0.7167
+        }
+      ],
+      "source_queries": [
+        {
+          "source": "openalex",
+          "url": "https://api.openalex.org/works?search=fMRI+mutual+information+estimation+Gaussian+copula&filter=has_abstract%3Atrue&sort=publication_date%3Adesc&per-page=8",
+          "result_count": 8
+        },
+        {
+          "source": "crossref",
+          "url": "https://api.crossref.org/works?query=fMRI+mutual+information+estimation+Gaussian+copula&rows=8&sort=published&order=desc&select=DOI%2Ctitle%2Cauthor%2Cpublished%2Cpublished-online%2Cpublished-print%2Ccontainer-title%2CURL%2Cis-referenced-by-count",
+          "result_count": 8
+        }
+      ],
+      "blocked_or_failed_urls": []
+    },
+    {
+      "query": "fMRI higher order information synergy redundancy",
+      "since": null,
+      "generated_at": "2026-10-28T23:49:52.224044+00:00",
+      "papers": [
+        {
+          "title": "Temporal resolution shapes inferred higher-order interactions and information representation in neural population activity: A data-driven approach using minimally complex models",
+          "authors": [
+            "Fariba Jangjoo"
+          ],
+          "year": 2026,
+          "published_date": "2026-10-26",
+          "venue": "PLoS ONE",
+          "doi": "10.1371/journal.pone.0322347",
+          "citation_count": 0,
+          "sources": [
+            "openalex"
+          ],
+          "urls": [
+            "https://doi.org/10.1371/journal.pone.0322347",
+            "https://openalex.org/W7223680841"
+          ],
+          "score": 0.7167
+        },
+        {
+          "title": "Acupuncture for vascular dementia: an overview of systematic reviews and meta-analysis",
+          "authors": [
+            "Nenggui Xu",
+            "Xiaorong Tang",
+            "Xin Li",
+            "Xue Li",
+            "Yichun Wang",
+            "Yihao Chen",
+            "Yuqing Fan",
+            "Zhennan Wu",
+            "林晖泽"
+          ],
+          "year": 2026,
+          "published_date": "2026-10-19",
+          "venue": "Frontiers in Neuroscience",
+          "doi": "10.3389/fnins.2026.1796611",
+          "citation_count": 0,
+          "sources": [
+            "openalex"
+          ],
+          "urls": [
+            "https://doi.org/10.3389/fnins.2026.1796611",
+            "https://openalex.org/W7222939364"
+          ],
+          "score": 0.7167
+        },
+        {
+          "title": "Multimodal deep learning with particle swarm guided feature refinement for automated pain detection",
+          "authors": [
+            "Abdullah Sawdi Alenzi",
+            "Adil Mahmoud Mohamed Mahmoud",
+            "Ahmed I. Taloba",
+            "Alameen Abdalrahman Eltoum",
+            "Fatma Al Zahraa Hamed Abdel Hameed",
+            "Ibrahim Rizqallah Alzahrani",
+            "Karim Gasmi",
+            "Osama R. Shahin",
+            "Sarah Almaghrabi"
+          ],
+          "year": 2026,
+          "published_date": "2026-10-14",
+          "venue": "Scientific Reports",
+          "doi": "10.1038/s41598-026-75973-4",
+          "citation_count": 0,
+          "sources": [
+            "openalex"
+          ],
+          "urls": [
+            "https://doi.org/10.1038/s41598-026-75973-4",
+            "https://openalex.org/W7222250727"
+          ],
+          "score": 0.7167
+        },
+        {
+          "title": "Psychedelics restructure information in the human brain",
+          "authors": [
+            "Alberto Liardi",
+            "Christopher Timmermann",
+            "George Blackburne",
+            "Jeremy I Skipper",
+            "Pablo Mallaroni",
+            "Pedro A. M. Mediano",
+            "Robin Lester Carhart-Harris",
+            "Rosalind G. McAlpine",
+            "Suresh D Muthukumaraswamy"
+          ],
+          "year": 2026,
+          "published_date": "2026-10-08",
+          "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+          "doi": "10.64898/2026.10.01.755915",
+          "citation_count": 0,
+          "sources": [
+            "openalex"
+          ],
+          "urls": [
+            "https://doi.org/10.64898/2026.10.01.755915",
+            "https://openalex.org/W7221029980"
+          ],
+          "score": 0.7167
+        },
+        {
+          "title": "Structure Guides Function: Beyond Pairwise Neural Interactions",
+          "authors": [
+            "Alexander Maier"
+          ],
+          "year": 2026,
+          "published_date": "2026-09-30",
+          "venue": "The Journal of Comparative Neurology",
+          "doi": "10.1002/cne.70213",
+          "citation_count": 0,
+          "sources": [
+            "openalex"
+          ],
+          "urls": [
+            "https://doi.org/10.1002/cne.70213",
+            "https://openalex.org/W7207727590"
+          ],
+          "score": 0.7167
+        },
+        {
+          "title": "Dynamic graph vector autoregression for characterizing cardiac electromechanical dynamics during incremental exercise from the joint phase space of electrocardiogram and phonocardiogram",
+          "authors": [
+            "QianYu Lin",
+            "Qiang Lü",
+            "Xiaohong Ye"
+          ],
+          "year": 2026,
+          "published_date": "2026-09-29",
+          "venue": "Frontiers in Physiology",
+          "doi": "10.3389/fphys.2026.1946312",
+          "citation_count": 0,
+          "sources": [
+            "openalex"
+          ],
+          "urls": [
+            "https://doi.org/10.3389/fphys.2026.1946312",
+            "https://openalex.org/W7214711153"
+          ],
+          "score": 0.7167
+        },
+        {
+          "title": "Higher-order interdependencies of the epileptogenic network in presurgical resting-state fMRI",
+          "authors": [
+            "Andrea Brovelli",
+            "Fabrice Bartoloméi",
+            "Hugo Dary",
+            "Jacob Knight",
+            "Jean‐Philippe Ranjeva",
+            "Julia Makhalova",
+            "Matteo Neri",
+            "Maxime Guye",
+            "Roy A.M. Haast",
+            "Samuel Médina Villalon"
+          ],
+          "year": 2026,
+          "published_date": "2026-09-29",
+          "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+          "doi": "10.64898/2026.09.24.753209",
+          "citation_count": 0,
+          "sources": [
+            "openalex"
+          ],
+          "urls": [
+            "https://doi.org/10.64898/2026.09.24.753209",
+            "https://openalex.org/W7214786365"
+          ],
+          "score": 0.7167
+        },
+        {
+          "title": "Dynamic reorganization of brain network information during emotion and identity recognition",
+          "authors": [
+            "Chunyu Liu",
+            "Dongxing Zhang",
+            "Fang Fang",
+            "Xiaoxu Fan",
+            "Yingying Wang"
+          ],
+          "year": 2026,
+          "published_date": "2026-09-24",
+          "venue": "NeuroImage",
+          "doi": "10.1016/j.neuroimage.2026.122259",
+          "citation_count": 0,
+          "sources": [
+            "openalex"
+          ],
+          "urls": [
+            "https://doi.org/10.1016/j.neuroimage.2026.122259",
+            "https://openalex.org/W7214208015"
+          ],
+          "score": 0.7167
+        }
+      ],
+      "source_queries": [
+        {
+          "source": "openalex",
+          "url": "https://api.openalex.org/works?search=fMRI+higher+order+information+synergy+redundancy&filter=has_abstract%3Atrue&sort=publication_date%3Adesc&per-page=8",
+          "result_count": 8
+        },
+        {
+          "source": "crossref",
+          "url": "https://api.crossref.org/works?query=fMRI+higher+order+information+synergy+redundancy&rows=8&sort=published&order=desc&select=DOI%2Ctitle%2Cauthor%2Cpublished%2Cpublished-online%2Cpublished-print%2Ccontainer-title%2CURL%2Cis-referenced-by-count",
+          "result_count": 0
+        }
+      ],
+      "blocked_or_failed_urls": [
+        {
+          "source": "crossref",
+          "url": "https://api.crossref.org/works?query=fMRI+higher+order+information+synergy+redundancy&rows=8&sort=published&order=desc&select=DOI%2Ctitle%2Cauthor%2Cpublished%2Cpublished-online%2Cpublished-print%2Ccontainer-title%2CURL%2Cis-referenced-by-count",
+          "reason": "permission gate: HTTP 429"
+        }
+      ]
+    },
+    {
+      "query": "fMRI transfer entropy estimation",
+      "since": null,
+      "generated_at": "2026-10-28T23:49:52.385589+00:00",
+      "papers": [
+        {
+          "title": "CHSRF Knowledge Transfer: Public Reporting: One Piece of the Quality Improvement Puzzle",
+          "authors": [
+            "Jennifer Thornhill",
+            "Kate Rexe",
+            "Steeve Vigneault"
+          ],
+          "year": 2088,
+          "venue": "Healthcare Quarterly",
+          "doi": "10.12927/hcq.2008.19491",
+          "citation_count": 2,
+          "sources": [
+            "crossref"
+          ],
+          "urls": [
+            "https://doi.org/10.12927/hcq.2008.19491"
+          ],
+          "score": 0.7197
+        },
+        {
+          "title": "Transient Formulations for a Heat-Generating Fin with a Temperature-Dependent Heat Transfer Coefficient and Thermal Conductivity",
+          "authors": [],
+          "year": 2029,
+          "venue": "Advances in Theoretical &amp; Computational Physics",
+          "doi": "10.33140/atcp.02.02.03",
+          "citation_count": 1,
+          "sources": [
+            "crossref"
+          ],
+          "urls": [
+            "https://doi.org/10.33140/atcp.02.02.03"
+          ],
+          "score": 0.7182
+        },
+        {
+          "title": "Transfer Learning for High-dimensional Regression with Compositional Covariates: Application to Microbiome Studies",
+          "authors": [
+            "Chencheng Ma",
+            "Qinqin Hu",
+            "Wang Zhou",
+            "Xiaojing Luo"
+          ],
+          "year": 2029,
+          "venue": "Statistica Sinica",
+          "doi": "10.5705/ss.202025.0314",
+          "citation_count": 0,
+          "sources": [
+            "crossref"
+          ],
+          "urls": [
+            "https://doi.org/10.5705/ss.202025.0314"
+          ],
+          "score": 0.7167
+        },
+        {
+          "title": "Precision Matrix Estimation for Multiple Compositional Vectors",
+          "authors": [
+            "Huaying Fang",
+            "Shen Zhang",
+            "Tao Hu"
+          ],
+          "year": 2029,
+          "venue": "Statistica Sinica",
+          "doi": "10.5705/ss.202026.0002",
+          "citation_count": 0,
+          "sources": [
+            "crossref"
+          ],
+          "urls": [
+            "https://doi.org/10.5705/ss.202026.0002"
+          ],
+          "score": 0.7167
+        },
+        {
+          "title": "Deconfounded-Debiased Distributed Estimation for High-Dimensional Multi-Site Data with Heterogeneous Pervasive Hidden Confounders",
+          "authors": [
+            "Chen Huang",
+            "Guoyou Qin",
+            "Zhaoyang Li",
+            "Zhongyi Zhu"
+          ],
+          "year": 2029,
+          "venue": "Statistica Sinica",
+          "doi": "10.5705/ss.202026.0052",
+          "citation_count": 0,
+          "sources": [
+            "crossref"
+          ],
+          "urls": [
+            "https://doi.org/10.5705/ss.202026.0052"
+          ],
+          "score": 0.7167
+        },
+        {
+          "title": "A General Approach to Maximum Likelihood Estimation of Semiparametric Models with Massive Sample Sizes",
+          "authors": [
+            "Danyu Lin",
+            "Donglin Zeng",
+            "Jianqiao Wang"
+          ],
+          "year": 2029,
+          "venue": "Statistica Sinica",
+          "doi": "10.5705/ss.202026.0289",
+          "citation_count": 0,
+          "sources": [
+            "crossref"
+          ],
+          "urls": [
+            "https://doi.org/10.5705/ss.202026.0289"
+          ],
+          "score": 0.7167
+        },
+        {
+          "title": "Simultaneous Estimation and Variable Selection for Linear Transformation Models in the Presence of Functional and Missing Covariates with the Application to Alzheimer’s Disease",
+          "authors": [
+            "Jianguo Sun",
+            "Mingyue Du",
+            "Yichen Lou"
+          ],
+          "year": 2029,
+          "venue": "Statistica Sinica",
+          "doi": "10.5705/ss.202026.0046",
+          "citation_count": 0,
+          "sources": [
+            "crossref"
+          ],
+          "urls": [
+            "https://doi.org/10.5705/ss.202026.0046"
+          ],
+          "score": 0.7167
+        },
+        {
+          "title": "Statistical Inference for High-dimensional Time Dependent Linear Models with Knowledge Transfer",
+          "authors": [
+            "Shengji Jia",
+            "Xiao Guo",
+            "Zongqi Liu"
+          ],
+          "year": 2029,
+          "venue": "Statistica Sinica",
+          "doi": "10.5705/ss.202025.0335",
+          "citation_count": 0,
+          "sources": [
+            "crossref"
+          ],
+          "urls": [
+            "https://doi.org/10.5705/ss.202025.0335"
+          ],
+          "score": 0.7167
+        },
+        {
+          "title": "Revisiting entropy and entropy-related magnitudes of a symbolic sequence and their estimation",
+          "authors": [
+            "Amanda Mollineda-Rodriguez",
+            "Ania Mesa-Rodríguez",
+            "Daniel Estévez-Moya",
+            "Efren Aragon-Perez",
+            "Ernesto Estevez Rams",
+            "Karel Garcia-Medina"
+          ],
+          "year": 2026,
+          "published_date": "2026-10-26",
+          "venue": "arXiv (Cornell University)",
+          "doi": "10.48550/arxiv.2610.35121",
+          "citation_count": 0,
+          "sources": [
+            "openalex"
+          ],
+          "urls": [
+            "https://doi.org/10.48550/arxiv.2610.35121",
+            "https://openalex.org/W7223889739"
+          ],
+          "score": 0.7167
+        },
+        {
+          "title": "Knowledge-distilled decentralized federated learning for privacy-preserving medical image analysis",
+          "authors": [
+            "Hyojeong Choi",
+            "Mitra Ghergherehchi",
+            "Muhammad Junaid",
+            "Shiraz Ali Wagan"
+          ],
+          "year": 2026,
+          "published_date": "2026-10-24",
+          "venue": "Ain Shams Engineering Journal",
+          "doi": "10.1016/j.asej.2026.104504",
+          "citation_count": 0,
+          "sources": [
+            "openalex"
+          ],
+          "urls": [
+            "https://doi.org/10.1016/j.asej.2026.104504",
+            "https://openalex.org/W7223266195"
+          ],
+          "score": 0.7167
+        },
+        {
+          "title": "When are population connectome harmonics adequate representations of individual brains?",
+          "authors": [
+            "Chun Hei Michael Chan",
+            "Dimitri Van De Ville",
+            "Jagruti H. Patel",
+            "Mikkel Schöttner",
+            "Patric Hagmann",
+            "Thomas A. W. Bolton"
+          ],
+          "year": 2026,
+          "published_date": "2026-10-24",
+          "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+          "doi": "10.64898/2026.10.19.760258",
+          "citation_count": 0,
+          "sources": [
+            "openalex"
+          ],
+          "urls": [
+            "https://doi.org/10.64898/2026.10.19.760258",
+            "https://openalex.org/W7223467318"
+          ],
+          "score": 0.7167
+        },
+        {
+          "title": "LVAERMIL: enhancing multiple instance learning robustness via latent variational autoencoders",
+          "authors": [
+            "Aggelos K. Katsaggelos",
+            "Francisco Javier Sáez-Maldonado",
+            "Jeffery A. Goldstein",
+            "Lee Cooper",
+            "Luz García",
+            "Rafael Molina"
+          ],
+          "year": 2026,
+          "published_date": "2026-10-24",
+          "venue": "Scientific Reports",
+          "doi": "10.1038/s41598-026-76226-0",
+          "citation_count": 0,
+          "sources": [
+            "openalex"
+          ],
+          "urls": [
+            "https://doi.org/10.1038/s41598-026-76226-0",
+            "https://openalex.org/W7223469596"
+          ],
+          "score": 0.7167
+        },
+        {
+          "title": "EigenGradCAM with AugSmooth: Enhancing Explainability and Precision in Multi-Stage Alzheimer's Disease Detection",
+          "authors": [
+            "Arsham Azam",
+            "Rasikh Ali",
+            "Sagar Ashraf",
+            "Sheeraz Akram",
+            "Tayyaba Farhat"
+          ],
+          "year": 2026,
+          "published_date": "2026-10-23",
+          "venue": "arXiv (Cornell University)",
+          "doi": "10.48550/arxiv.2610.32374",
+          "citation_count": 0,
+          "sources": [
+            "openalex"
+          ],
+          "urls": [
+            "https://arxiv.org/abs/2610.32374",
+            "https://doi.org/10.48550/arxiv.2610.32374",
+            "https://openalex.org/W7223690833"
+          ],
+          "score": 0.7167
+        },
+        {
+          "title": "Schizophrenia classification from multichannel EEG using EEGNet with SHAP and Grad-CAM",
+          "authors": [
+            "Manisha Pandey",
+            "Velmathi Guruviah"
+          ],
+          "year": 2026,
+          "published_date": "2026-10-22",
+          "venue": "Scientific Reports",
+          "doi": "10.1038/s41598-026-74415-5",
+          "citation_count": 0,
+          "sources": [
+            "openalex"
+          ],
+          "urls": [
+            "https://doi.org/10.1038/s41598-026-74415-5",
+            "https://openalex.org/W7223196377"
+          ],
+          "score": 0.7167
+        },
+        {
+          "title": "Deep Learning for Random Objects in Metric Spaces: Beyond Manifold Assumptions",
+          "authors": [
+            "Marcos Matabuena",
+            "Xiaokai Luo",
+            "Óscar Hernán"
+          ],
+          "year": 2026,
+          "published_date": "2026-10-22",
+          "venue": "arXiv (Cornell University)",
+          "doi": "10.13140/rg.2.2.23984.52481",
+          "citation_count": 0,
+          "sources": [
+            "openalex"
+          ],
+          "urls": [
+            "https://arxiv.org/abs/2610.31328",
+            "https://doi.org/10.13140/rg.2.2.23984.52481",
+            "https://openalex.org/W7223218559"
+          ],
+          "score": 0.7167
+        },
+        {
+          "title": "Neurophysiological dynamics related to perception, action, and language in schizophrenia",
+          "authors": [
+            "Alban Voppel",
+            "Dominic Boutet",
+            "Fatme Abboud",
+            "Fernando Gonzales-Aste",
+            "Hsi Tiana Wei",
+            "Jessica Ahrens",
+            "Lena K. Palaniyappan",
+            "Nadia Zeramdini",
+            "Rukun Dou",
+            "Sylvain Baillet"
+          ],
+          "year": 2026,
+          "published_date": "2026-10-21",
+          "venue": "Science Advances",
+          "doi": "10.1126/sciadv.aeh5819",
+          "citation_count": 0,
+          "sources": [
+            "openalex"
+          ],
+          "urls": [
+            "https://doi.org/10.1126/sciadv.aeh5819",
+            "https://openalex.org/W7223097686"
+          ],
+          "score": 0.7167
+        }
+      ],
+      "source_queries": [
+        {
+          "source": "openalex",
+          "url": "https://api.openalex.org/works?search=fMRI+transfer+entropy+estimation&filter=has_abstract%3Atrue&sort=publication_date%3Adesc&per-page=8",
+          "result_count": 8
+        },
+        {
+          "source": "crossref",
+          "url": "https://api.crossref.org/works?query=fMRI+transfer+entropy+estimation&rows=8&sort=published&order=desc&select=DOI%2Ctitle%2Cauthor%2Cpublished%2Cpublished-online%2Cpublished-print%2Ccontainer-title%2CURL%2Cis-referenced-by-count",
+          "result_count": 8
+        }
+      ],
+      "blocked_or_failed_urls": []
+    }
+  ],
+  "targeted_europe_pmc_metadata_query": {
+    "query_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Multivariate+Gaussian+Copula+Mutual+Information%22+OR+TITLE%3A%22Brain+entropy+mapping+using+fMRI%22+OR+TITLE%3A%22An+information+network+flow+approach%22+OR+TITLE%3A%22synergistic+core+for+human+brain%22+OR+TITLE%3A%22Structural+signatures+of+synergy%22&format=json&resultType=core&pageSize=20",
+    "version": "6.9",
+    "hitCount": 6,
+    "request": {
+      "queryString": "TITLE:\"Multivariate Gaussian Copula Mutual Information\" OR TITLE:\"Brain entropy mapping using fMRI\" OR TITLE:\"An information network flow approach\" OR TITLE:\"synergistic core for human brain\" OR TITLE:\"Structural signatures of synergy\"",
+      "resultType": "core",
+      "cursorMark": "*",
+      "pageSize": 20,
+      "sort": "",
+      "synonym": false
+    },
+    "resultList": {
+      "result": [
+        {
+          "id": "PPR1215934",
+          "source": "PPR",
+          "doi": "10.64898/2026.04.09.716459",
+          "title": "Structural signatures of synergy and redundancy in human brain function",
+          "authorString": "Barjuan L, Pope M, Serrano MÁ, Sporns O.",
+          "authorList": {
+            "author": [
+              {
+                "fullName": "Barjuan L",
+                "lastName": "Barjuan",
+                "firstName": "Laia",
+                "initials": "L"
+              },
+              {
+                "fullName": "Pope M",
+                "lastName": "Pope",
+                "firstName": "Maria",
+                "initials": "M"
+              },
+              {
+                "fullName": "Serrano MÁ",
+                "lastName": "Serrano",
+                "firstName": "Ángeles",
+                "initials": "MÁ"
+              },
+              {
+                "fullName": "Sporns O",
+                "lastName": "Sporns",
+                "firstName": "Olaf",
+                "initials": "O"
+              }
+            ]
+          },
+          "pubYear": "2026",
+          "abstractText": "A fundamental goal in neuroscience is to understand how the brain's physical architecture supports complex functional dynamics. While the relationship between structural connectivity and pairwise functional connectivity has been extensively studied, the anatomical basis of higher-order interactions remains poorly understood. In this study, we use multivariate information theory, specifically the O-information, to investigate how the human connectome constrains subsets of brain regions characterized by predominantly redundant or synergistic information sharing. By analyzing the topology and community embedding of these subsets, we reveal two different structural profiles. Redundant subsets are characterized by high internal connection density and strong weights. Their nodes have high clustering and occupy globally less central positions. In contrast, synergistic subsets consist of globally central nodes with high betweenness centrality. We further demonstrate that leveraging these structural features, in particular node centrality, significantly improves the identification of synergistic subsets compared to random sampling. Together, these results demonstrate that the human connectome imposes specific constraints on higher-order information sharing, extending structure-function relationships beyond pairwise interactions and providing new insight into the structural origins of multivariate functional organization.",
+          "pubTypeList": {
+            "pubType": [
+              "Preprint"
+            ]
+          },
+          "bookOrReportDetails": {
+            "publisher": "bioRxiv",
+            "yearOfPublication": 2026
+          },
+          "fullTextUrlList": {
+            "fullTextUrl": [
+              {
+                "availability": "Free",
+                "availabilityCode": "F",
+                "documentStyle": "doi",
+                "site": "DOI",
+                "url": "https://doi.org/10.64898/2026.04.09.716459"
+              }
+            ]
+          },
+          "isOpenAccess": "N",
+          "inEPMC": "N",
+          "inPMC": "N",
+          "citedByCount": 0,
+          "hasReferences": "N",
+          "hasTextMinedTerms": "Y",
+          "hasDbCrossReferences": "N",
+          "hasPDF": "N",
+          "hasBook": "N",
+          "hasSuppl": "N",
+          "hasLabsLinks": "N",
+          "hasData": "N",
+          "authMan": "N",
+          "epmcAuthMan": "N",
+          "nihAuthMan": "N",
+          "hasTMAccessionNumbers": "N",
+          "dateOfCreation": "2026-05-19",
+          "firstPublicationDate": "2026-04-10",
+          "firstIndexDate": "2026-05-19",
+          "hasEvaluations": "N"
+        },
+        {
+          "id": "35626516",
+          "source": "MED",
+          "pmid": "35626516",
+          "pmcid": "PMC9141633",
+          "fullTextIdList": {
+            "fullTextId": [
+              "PMC9141633"
+            ]
+          },
+          "doi": "10.3390/e24050631",
+          "title": "Multivariate Gaussian Copula Mutual Information to Estimate Functional Connectivity with Less Random Architecture.",
+          "authorString": "Ashrafi M, Soltanian-Zadeh H.",
+          "authorList": {
+            "author": [
+              {
+                "fullName": "Ashrafi M",
+                "lastName": "Ashrafi",
+                "firstName": "Mahnaz",
+                "initials": "M",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0003-2466-7689"
+                },
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "Control and Intelligent Processing Center of Excellence (CIPCE), School of Electrical and Computer Engineering, University of Tehran, Tehran 1439957131, Iran."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Soltanian-Zadeh H",
+                "lastName": "Soltanian-Zadeh",
+                "firstName": "Hamid",
+                "initials": "H",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0002-7302-6856"
+                },
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "Control and Intelligent Processing Center of Excellence (CIPCE), School of Electrical and Computer Engineering, University of Tehran, Tehran 1439957131, Iran."
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          "authorIdList": {
+            "authorId": [
+              {
+                "type": "ORCID",
+                "value": "0000-0002-7302-6856"
+              },
+              {
+                "type": "ORCID",
+                "value": "0000-0003-2466-7689"
+              }
+            ]
+          },
+          "journalInfo": {
+            "issue": "5",
+            "volume": "24",
+            "journalIssueId": 3364880,
+            "dateOfPublication": "2022 Apr",
+            "monthOfPublication": 4,
+            "yearOfPublication": 2022,
+            "journal": {
+              "medlineAbbreviation": "Entropy (Basel)",
+              "title": "Entropy (Basel, Switzerland)",
+              "essn": "1099-4300",
+              "issn": "1099-4300",
+              "isoabbreviation": "Entropy (Basel)",
+              "nlmid": "101243874"
+            },
+            "printPublicationDate": "2022-04-01"
+          },
+          "pubYear": "2022",
+          "pageInfo": "631",
+          "abstractText": "Recognition of a brain region's interaction is an important field in neuroscience. Most studies use the Pearson correlation to find the interaction between the regions. According to the experimental evidence, there is a nonlinear dependence between the activities of different brain regions that is ignored by Pearson correlation as a linear measure. Typically, the average activity of each region is used as input because it is a univariate measure. This dimensional reduction, i.e., averaging, leads to a loss of spatial information across voxels within the region. In this study, we propose using an information-theoretic measure, multivariate mutual information (mvMI), as a nonlinear dependence to find the interaction between regions. This measure, which has been recently proposed, simplifies the mutual information calculation complexity using the Gaussian copula. Using simulated data, we show that the using this measure overcomes the mentioned limitations. Additionally using the real resting-state fMRI data, we compare the level of significance and randomness of graphs constructed using different methods. Our results indicate that the proposed method estimates the functional connectivity more significantly and leads to a smaller number of random connections than the common measure, Pearson correlation. Moreover, we find that the similarity of the estimated functional networks of the individuals is higher when the proposed method is used.",
+          "affiliation": "Control and Intelligent Processing Center of Excellence (CIPCE), School of Electrical and Computer Engineering, University of Tehran, Tehran 1439957131, Iran.",
+          "publicationStatus": "epublish",
+          "language": "eng",
+          "pubModel": "Electronic",
+          "pubTypeList": {
+            "pubType": [
+              "research-article",
+              "Journal Article"
+            ]
+          },
+          "grantsList": {
+            "grant": [
+              {
+                "agency": "Cognitive Sciences and Technologies Council",
+                "grantId": "4776",
+                "orderIn": 0
+              },
+              {
+                "agency": "Iran National Science Foundation",
+                "grantId": "70145039",
+                "orderIn": 0
+              },
+              {
+                "agency": "Cognitive Sciences and Technologies Council",
+                "grantId": "70145039",
+                "orderIn": 0
+              },
+              {
+                "agency": "Iran National Science Foundation",
+                "grantId": "4776",
+                "orderIn": 0
+              }
+            ]
+          },
+          "keywordList": {
+            "keyword": [
+              "Linear correlation",
+              "Mutual information",
+              "Functional Connectivity",
+              "Resting-state Fmri"
+            ]
+          },
+          "fullTextUrlList": {
+            "fullTextUrl": [
+              {
+                "availability": "Open access",
+                "availabilityCode": "OA",
+                "documentStyle": "pdf",
+                "site": "Unpaywall",
+                "url": "https://www.mdpi.com/1099-4300/24/5/631/pdf?version=1653549031"
+              },
+              {
+                "availability": "Subscription required",
+                "availabilityCode": "S",
+                "documentStyle": "doi",
+                "site": "DOI",
+                "url": "https://doi.org/10.3390/e24050631"
+              },
+              {
+                "availability": "Open access",
+                "availabilityCode": "OA",
+                "documentStyle": "html",
+                "site": "Europe_PMC",
+                "url": "https://europepmc.org/articles/PMC9141633"
+              },
+              {
+                "availability": "Open access",
+                "availabilityCode": "OA",
+                "documentStyle": "pdf",
+                "site": "Europe_PMC",
+                "url": "https://europepmc.org/articles/PMC9141633?pdf=render"
+              }
+            ]
+          },
+          "isOpenAccess": "Y",
+          "inEPMC": "Y",
+          "inPMC": "Y",
+          "citedByCount": 7,
+          "hasReferences": "Y",
+          "hasTextMinedTerms": "Y",
+          "hasDbCrossReferences": "N",
+          "hasPDF": "Y",
+          "hasBook": "N",
+          "hasSuppl": "N",
+          "hasLabsLinks": "N",
+          "hasData": "N",
+          "license": "cc by",
+          "authMan": "N",
+          "epmcAuthMan": "N",
+          "nihAuthMan": "N",
+          "hasTMAccessionNumbers": "N",
+          "dateOfCreation": "2022-05-28",
+          "dateOfRevision": "2022-07-16",
+          "electronicPublicationDate": "2022-04-29",
+          "firstPublicationDate": "2022-04-29",
+          "firstIndexDate": "2022-05-28",
+          "fullTextReceivedDate": "2025-02-04",
+          "hasEvaluations": "N"
+        },
+        {
+          "id": "35618951",
+          "source": "MED",
+          "pmid": "35618951",
+          "pmcid": "PMC7614771",
+          "fullTextIdList": {
+            "fullTextId": [
+              "PMC7614771"
+            ]
+          },
+          "doi": "10.1038/s41593-022-01070-0",
+          "title": "A synergistic core for human brain evolution and cognition.",
+          "authorString": "Luppi AI, Mediano PAM, Rosas FE, Holland N, Fryer TD, O'Brien JT, Rowe JB, Menon DK, Bor D, Stamatakis EA.",
+          "authorList": {
+            "author": [
+              {
+                "fullName": "Luppi AI",
+                "lastName": "Luppi",
+                "firstName": "Andrea I",
+                "initials": "AI",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0002-3461-6431"
+                },
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "Division of Anaesthesia, School of Clinical Medicine, University of Cambridge, Cambridge, UK. al857@cam.ac.uk."
+                    },
+                    {
+                      "affiliation": "Department of Clinical Neurosciences, University of Cambridge, Cambridge, UK. al857@cam.ac.uk."
+                    },
+                    {
+                      "affiliation": "Leverhulme Centre for the Future of Intelligence, University of Cambridge, Cambridge, UK. al857@cam.ac.uk."
+                    },
+                    {
+                      "affiliation": "The Alan Turing Institute, London, UK. al857@cam.ac.uk."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Mediano PAM",
+                "lastName": "Mediano",
+                "firstName": "Pedro A M",
+                "initials": "PAM",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0003-1789-5894"
+                },
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "Department of Psychology, University of Cambridge, Cambridge, UK."
+                    },
+                    {
+                      "affiliation": "Department of Psychology, Queen Mary University of London, London, UK."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Rosas FE",
+                "lastName": "Rosas",
+                "firstName": "Fernando E",
+                "initials": "FE",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0001-7790-6183"
+                },
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "Center for Psychedelic Research, Department of Brain Science, Imperial College London, London, UK."
+                    },
+                    {
+                      "affiliation": "Data Science Institute, Imperial College London, London, UK."
+                    },
+                    {
+                      "affiliation": "Center for Complexity Science, Imperial College London, London, UK."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Holland N",
+                "lastName": "Holland",
+                "firstName": "Negin",
+                "initials": "N",
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "Department of Clinical Neurosciences, University of Cambridge, Cambridge, UK."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Fryer TD",
+                "lastName": "Fryer",
+                "firstName": "Tim D",
+                "initials": "TD",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0003-1555-9790"
+                },
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "Department of Clinical Neurosciences, University of Cambridge, Cambridge, UK."
+                    },
+                    {
+                      "affiliation": "Wolfson Brain Imaging Centre, University of Cambridge, Cambridge, UK."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "O'Brien JT",
+                "lastName": "O'Brien",
+                "firstName": "John T",
+                "initials": "JT",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0002-0837-5080"
+                },
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "Department of Psychiatry, University of Cambridge, Cambridge, UK."
+                    },
+                    {
+                      "affiliation": "Cambridge University Hospitals NHS Foundation Trust, Cambridge, UK."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Rowe JB",
+                "lastName": "Rowe",
+                "firstName": "James B",
+                "initials": "JB",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0001-7216-8679"
+                },
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "Department of Clinical Neurosciences, University of Cambridge, Cambridge, UK."
+                    },
+                    {
+                      "affiliation": "Cambridge University Hospitals NHS Foundation Trust, Cambridge, UK."
+                    },
+                    {
+                      "affiliation": "MRC Cognition and Brain Sciences Unit, University of Cambridge, Cambridge, UK."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Menon DK",
+                "lastName": "Menon",
+                "firstName": "David K",
+                "initials": "DK",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0002-3228-9692"
+                },
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "Division of Anaesthesia, School of Clinical Medicine, University of Cambridge, Cambridge, UK."
+                    },
+                    {
+                      "affiliation": "Wolfson Brain Imaging Centre, University of Cambridge, Cambridge, UK."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Bor D",
+                "lastName": "Bor",
+                "firstName": "Daniel",
+                "initials": "D",
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "Department of Psychology, University of Cambridge, Cambridge, UK."
+                    },
+                    {
+                      "affiliation": "Department of Psychology, Queen Mary University of London, London, UK."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Stamatakis EA",
+                "lastName": "Stamatakis",
+                "firstName": "Emmanuel A",
+                "initials": "EA",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0001-6955-9601"
+                },
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "Division of Anaesthesia, School of Clinical Medicine, University of Cambridge, Cambridge, UK."
+                    },
+                    {
+                      "affiliation": "Department of Clinical Neurosciences, University of Cambridge, Cambridge, UK."
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          "authorIdList": {
+            "authorId": [
+              {
+                "type": "ORCID",
+                "value": "0000-0001-6955-9601"
+              },
+              {
+                "type": "ORCID",
+                "value": "0000-0001-7216-8679"
+              },
+              {
+                "type": "ORCID",
+                "value": "0000-0001-7790-6183"
+              },
+              {
+                "type": "ORCID",
+                "value": "0000-0002-0837-5080"
+              },
+              {
+                "type": "ORCID",
+                "value": "0000-0002-3228-9692"
+              },
+              {
+                "type": "ORCID",
+                "value": "0000-0002-3461-6431"
+              },
+              {
+                "type": "ORCID",
+                "value": "0000-0003-1555-9790"
+              },
+              {
+                "type": "ORCID",
+                "value": "0000-0003-1789-5894"
+              }
+            ]
+          },
+          "dataLinksTagsList": {
+            "dataLinkstag": [
+              "altmetrics",
+              "supporting_data"
+            ]
+          },
+          "journalInfo": {
+            "issue": "6",
+            "volume": "25",
+            "journalIssueId": 3371754,
+            "dateOfPublication": "2022 Jun",
+            "monthOfPublication": 6,
+            "yearOfPublication": 2022,
+            "journal": {
+              "medlineAbbreviation": "Nat Neurosci",
+              "title": "Nature neuroscience",
+              "essn": "1546-1726",
+              "issn": "1097-6256",
+              "isoabbreviation": "Nat Neurosci",
+              "nlmid": "9809671"
+            },
+            "printPublicationDate": "2022-06-01"
+          },
+          "pubYear": "2022",
+          "pageInfo": "771-782",
+          "abstractText": "How does the organization of neural information processing enable humans' sophisticated cognition? Here we decompose functional interactions between brain regions into synergistic and redundant components, revealing their distinct information-processing roles. Combining functional and structural neuroimaging with meta-analytic results, we demonstrate that redundant interactions are predominantly associated with structurally coupled, modular sensorimotor processing. Synergistic interactions instead support integrative processes and complex cognition across higher-order brain networks. The human brain leverages synergistic information to a greater extent than nonhuman primates, with high-synergy association cortices exhibiting the highest degree of evolutionary cortical expansion. Synaptic density mapping from positron emission tomography and convergent molecular and metabolic evidence demonstrate that synergistic interactions are supported by receptor diversity and human-accelerated genes underpinning synaptic function. This information-resolved approach provides analytic tools to disentangle information integration from coupling, enabling richer, more accurate interpretations of functional connectivity, and illuminating how the human neurocognitive architecture navigates the trade-off between robustness and integration.",
+          "affiliation": "Division of Anaesthesia, School of Clinical Medicine, University of Cambridge, Cambridge, UK. al857@cam.ac.uk.",
+          "publicationStatus": "ppublish",
+          "language": "eng",
+          "pubModel": "Print-Electronic",
+          "pubTypeList": {
+            "pubType": [
+              "Research Support, Non-U.S. Gov't",
+              "research-article",
+              "Journal Article",
+              "Research Support, N.I.H., Extramural"
+            ]
+          },
+          "grantsList": {
+            "grant": [
+              {
+                "agency": "Canadian Institute for Advanced Research",
+                "grantId": "RCZB/072 RG93193",
+                "orderIn": 0
+              },
+              {
+                "agency": "Patrick Berthoud Charitable Trust",
+                "grantId": "RG99368",
+                "orderIn": 0
+              },
+              {
+                "agency": "Queens’ College Cambridge (Stephen Erskine Fellowship).",
+                "orderIn": 0
+              },
+              {
+                "agency": "Wellcome Trust",
+                "acronym": "WT_",
+                "grantId": "210920",
+                "orderIn": 0
+              },
+              {
+                "agency": "National Institute for Health Research (NIHR)",
+                "grantId": "Senior Investigator Award",
+                "orderIn": 0
+              },
+              {
+                "agency": "Cambridge University Centre for Parkinson-Plus",
+                "orderIn": 0
+              },
+              {
+                "agency": "Canadian Institute for Advanced Research",
+                "orderIn": 0
+              },
+              {
+                "agency": "Wellcome Trust",
+                "acronym": "WT_",
+                "grantId": "103838",
+                "orderIn": 0
+              },
+              {
+                "agency": "Wellcome Trust",
+                "acronym": "WT",
+                "grantId": "103838/Z/14/Z",
+                "orderIn": 0
+              },
+              {
+                "agency": "Wellcome Trust",
+                "acronym": "WT_",
+                "grantId": "210920/Z/18/Z",
+                "orderIn": 0
+              },
+              {
+                "agency": "NIMH NIH HHS",
+                "acronym": "MH",
+                "grantId": "U54 MH091657",
+                "orderIn": 0
+              },
+              {
+                "agency": "Wellcome Trust",
+                "acronym": "WT_",
+                "grantId": "WT091681MA",
+                "orderIn": 0
+              },
+              {
+                "agency": "Biotechnology and Biological Sciences Research Council",
+                "acronym": "BB_",
+                "grantId": "BB/J009849/1",
+                "orderIn": 0
+              },
+              {
+                "agency": "Engineering and Physical Sciences Research Council",
+                "grantId": "EP/N510129/1",
+                "orderIn": 0
+              },
+              {
+                "agency": "National Centre for the Replacement, Refinement and Reduction of Animals in Research",
+                "acronym": "NC3RS_",
+                "grantId": "NC/K000608/1",
+                "orderIn": 0
+              },
+              {
+                "agency": "Wellcome Trust",
+                "acronym": "WT_",
+                "grantId": "WT092606AIA",
+                "orderIn": 0
+              },
+              {
+                "agency": "National Institute for Health Research (NIHR)",
+                "acronym": "DH_",
+                "grantId": "146281",
+                "orderIn": 0
+              },
+              {
+                "agency": "Medical Research Council",
+                "acronym": "MRC_",
+                "grantId": "MR/M009041/1",
+                "orderIn": 0
+              },
+              {
+                "agency": "Gates Cambridge Trust",
+                "grantId": "OPP1144",
+                "orderIn": 0
+              },
+              {
+                "agency": "Ad Astra Chandaria Foundation",
+                "orderIn": 0
+              }
+            ]
+          },
+          "meshHeadingList": {
+            "meshHeading": [
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Brain",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "PH",
+                      "qualifierName": "physiology"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Neural Pathways",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "PH",
+                      "qualifierName": "physiology"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Animals"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Humans"
+              },
+              {
+                "majorTopic_YN": "Y",
+                "descriptorName": "Magnetic Resonance Imaging",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "MT",
+                      "qualifierName": "methods"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "Y",
+                "descriptorName": "Brain Mapping",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "MT",
+                      "qualifierName": "methods"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Cognition"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Neuroimaging"
+              }
+            ]
+          },
+          "subsetList": {
+            "subset": [
+              {
+                "code": "IM",
+                "name": "Index Medicus"
+              }
+            ]
+          },
+          "fullTextUrlList": {
+            "fullTextUrl": [
+              {
+                "availability": "Free",
+                "availabilityCode": "F",
+                "documentStyle": "html",
+                "site": "Unpaywall",
+                "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7614771"
+              },
+              {
+                "availability": "Subscription required",
+                "availabilityCode": "S",
+                "documentStyle": "doi",
+                "site": "DOI",
+                "url": "https://doi.org/10.1038/s41593-022-01070-0"
+              },
+              {
+                "availability": "Free",
+                "availabilityCode": "F",
+                "documentStyle": "html",
+                "site": "Europe_PMC",
+                "url": "https://europepmc.org/articles/PMC7614771"
+              },
+              {
+                "availability": "Free",
+                "availabilityCode": "F",
+                "documentStyle": "pdf",
+                "site": "Europe_PMC",
+                "url": "https://europepmc.org/articles/PMC7614771?pdf=render"
+              },
+              {
+                "availability": "Free",
+                "availabilityCode": "F",
+                "documentStyle": "doi",
+                "site": "DOI",
+                "url": "https://doi.org/10.1038/s41593-022-01070-0"
+              }
+            ]
+          },
+          "commentCorrectionList": {
+            "commentCorrection": [
+              {
+                "source": "PPR",
+                "id": "PPR217935",
+                "type": "Preprint in",
+                "note": "CrossRef Pre-print loader",
+                "orderIn": 10002
+              }
+            ]
+          },
+          "isOpenAccess": "N",
+          "inEPMC": "Y",
+          "inPMC": "Y",
+          "citedByCount": 244,
+          "hasReferences": "Y",
+          "hasTextMinedTerms": "Y",
+          "hasDbCrossReferences": "N",
+          "hasPDF": "Y",
+          "hasBook": "N",
+          "hasSuppl": "Y",
+          "hasLabsLinks": "Y",
+          "hasData": "Y",
+          "authMan": "Y",
+          "epmcAuthMan": "Y",
+          "nihAuthMan": "N",
+          "manuscriptId": "EMS177460",
+          "hasTMAccessionNumbers": "Y",
+          "tmAccessionTypeList": {
+            "accessionType": [
+              "doi"
+            ]
+          },
+          "dateOfCompletion": "2022-06-09",
+          "dateOfCreation": "2022-05-26",
+          "dateOfRevision": "2025-07-28",
+          "electronicPublicationDate": "2022-05-26",
+          "firstPublicationDate": "2022-05-26",
+          "firstIndexDate": "2022-05-27",
+          "fullTextReceivedDate": "2025-11-27",
+          "hasEvaluations": "N"
+        },
+        {
+          "id": "PPR217935",
+          "source": "PPR",
+          "doi": "10.1101/2020.09.22.308981",
+          "title": "A synergistic core for human brain evolution and cognition",
+          "authorString": "Luppi AI, Mediano PA, Rosas FE, Holland N, Fryer TD, O’Brien JT, Rowe JB, Menon DK, Bor D, Stamatakis EA.",
+          "authorList": {
+            "author": [
+              {
+                "fullName": "Luppi AI",
+                "lastName": "Luppi",
+                "firstName": "Andrea",
+                "initials": "AI"
+              },
+              {
+                "fullName": "Mediano PA",
+                "lastName": "Mediano",
+                "firstName": "Pedro A.M.",
+                "initials": "PA",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0003-1789-5894"
+                }
+              },
+              {
+                "fullName": "Rosas FE",
+                "lastName": "Rosas",
+                "firstName": "Fernando",
+                "initials": "FE"
+              },
+              {
+                "fullName": "Holland N",
+                "lastName": "Holland",
+                "firstName": "Negin",
+                "initials": "N",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0003-3813-0882"
+                }
+              },
+              {
+                "fullName": "Fryer TD",
+                "lastName": "Fryer",
+                "firstName": "Tim",
+                "initials": "TD",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0003-1555-9790"
+                }
+              },
+              {
+                "fullName": "O’Brien JT",
+                "lastName": "O’Brien",
+                "firstName": "John",
+                "initials": "JT"
+              },
+              {
+                "fullName": "Rowe JB",
+                "lastName": "Rowe",
+                "firstName": "James",
+                "initials": "JB",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0001-7216-8679"
+                }
+              },
+              {
+                "fullName": "Menon DK",
+                "lastName": "Menon",
+                "firstName": "David",
+                "initials": "DK",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0002-3228-9692"
+                }
+              },
+              {
+                "fullName": "Bor D",
+                "lastName": "Bor",
+                "firstName": "Daniel",
+                "initials": "D",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0002-0741-8157"
+                }
+              },
+              {
+                "fullName": "Stamatakis EA",
+                "lastName": "Stamatakis",
+                "firstName": "Emmanuel",
+                "initials": "EA",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0001-6955-9601"
+                }
+              }
+            ]
+          },
+          "authorIdList": {
+            "authorId": [
+              {
+                "type": "ORCID",
+                "value": "0000-0001-6955-9601"
+              },
+              {
+                "type": "ORCID",
+                "value": "0000-0001-7216-8679"
+              },
+              {
+                "type": "ORCID",
+                "value": "0000-0002-0741-8157"
+              },
+              {
+                "type": "ORCID",
+                "value": "0000-0002-0837-5080"
+              },
+              {
+                "type": "ORCID",
+                "value": "0000-0002-3228-9692"
+              },
+              {
+                "type": "ORCID",
+                "value": "0000-0003-1555-9790"
+              },
+              {
+                "type": "ORCID",
+                "value": "0000-0003-1789-5894"
+              },
+              {
+                "type": "ORCID",
+                "value": "0000-0003-3813-0882"
+              }
+            ]
+          },
+          "dataLinksTagsList": {
+            "dataLinkstag": [
+              "altmetrics"
+            ]
+          },
+          "pubYear": "2020",
+          "abstractText": "A fundamental question in neuroscience is how brain organisation gives rise to humans’ unique cognitive abilities. Although complex cognition is widely assumed to rely on frontal and parietal brain regions, the underlying mechanisms remain elusive: current approaches are unable to disentangle different forms of information processing in the brain. Here, we introduce a powerful framework to identify synergistic and redundant contributions to neural information processing and cognition. Leveraging multimodal data including functional MRI, PET, cytoarchitectonics and genetics, we reveal that synergistic interactions are the fundamental drivers of complex human cognition. Whereas redundant information dominates sensorimotor areas, synergistic activity is closely associated with the brain’s prefrontal-parietal and default networks; furthermore, meta-analytic results demonstrate a close relationship between high-level cognitive tasks and synergistic information. From an evolutionary perspective, the human brain exhibits higher prevalence of synergistic information than non-human primates. At the macroscale, we demonstrate that high-synergy regions underwent the highest degree of evolutionary cortical expansion. At the microscale, human-accelerated genes promote synergistic interactions by enhancing synaptic transmission. These convergent results provide critical insights that synergistic neural interactions underlie the evolution and functioning of humans’ sophisticated cognitive abilities, and demonstrate the power of our widely applicable information decomposition framework.",
+          "pubTypeList": {
+            "pubType": [
+              "Preprint"
+            ]
+          },
+          "bookOrReportDetails": {
+            "publisher": "bioRxiv",
+            "yearOfPublication": 2020
+          },
+          "fullTextUrlList": {
+            "fullTextUrl": [
+              {
+                "availability": "Open access",
+                "availabilityCode": "OA",
+                "documentStyle": "pdf",
+                "site": "Unpaywall",
+                "url": "https://www.biorxiv.org/content/biorxiv/early/2020/09/22/2020.09.22.308981.full.pdf"
+              },
+              {
+                "availability": "Free",
+                "availabilityCode": "F",
+                "documentStyle": "doi",
+                "site": "DOI",
+                "url": "https://doi.org/10.1101/2020.09.22.308981"
+              }
+            ]
+          },
+          "commentCorrectionList": {
+            "commentCorrection": [
+              {
+                "source": "MED",
+                "id": "35618951",
+                "reference": "Nature neuroscience. 2022 Jun;25(6):771-782",
+                "type": "Preprint of",
+                "note": "CrossRef Pre-print loader",
+                "orderIn": 10001
+              }
+            ]
+          },
+          "isOpenAccess": "N",
+          "inEPMC": "N",
+          "inPMC": "N",
+          "citedByCount": 5,
+          "hasReferences": "Y",
+          "hasTextMinedTerms": "Y",
+          "hasDbCrossReferences": "N",
+          "hasPDF": "N",
+          "hasBook": "N",
+          "hasSuppl": "N",
+          "hasLabsLinks": "Y",
+          "hasData": "N",
+          "license": "cc by",
+          "authMan": "N",
+          "epmcAuthMan": "N",
+          "nihAuthMan": "N",
+          "hasTMAccessionNumbers": "N",
+          "dateOfCreation": "2020-09-25",
+          "firstPublicationDate": "2020-09-22",
+          "firstIndexDate": "2020-09-25",
+          "hasEvaluations": "N"
+        },
+        {
+          "id": "24657999",
+          "source": "MED",
+          "pmid": "24657999",
+          "pmcid": "PMC3962327",
+          "fullTextIdList": {
+            "fullTextId": [
+              "PMC3962327"
+            ]
+          },
+          "doi": "10.1371/journal.pone.0089948",
+          "title": "Brain entropy mapping using fMRI.",
+          "authorString": "Wang Z, Li Y, Childress AR, Detre JA.",
+          "authorList": {
+            "author": [
+              {
+                "fullName": "Wang Z",
+                "lastName": "Wang",
+                "firstName": "Ze",
+                "initials": "Z",
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "Department of Psychiatry, Perelman School of Medicine, University of Pennsylvania, Philadelphia, Pennsylvania, United States of America; Department of Radiology, Perelman School of Medicine, University of Pennsylvania, Philadelphia, Pennsylvania, United States of America."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Li Y",
+                "lastName": "Li",
+                "firstName": "Yin",
+                "initials": "Y",
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "Department of Psychiatry, Perelman School of Medicine, University of Pennsylvania, Philadelphia, Pennsylvania, United States of America."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Childress AR",
+                "lastName": "Childress",
+                "firstName": "Anna Rose",
+                "initials": "AR",
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "Department of Psychiatry, Perelman School of Medicine, University of Pennsylvania, Philadelphia, Pennsylvania, United States of America."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Detre JA",
+                "lastName": "Detre",
+                "firstName": "John A",
+                "initials": "JA",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0002-8115-6343"
+                },
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "Department of Radiology, Perelman School of Medicine, University of Pennsylvania, Philadelphia, Pennsylvania, United States of America; Department of Neurology, Perelman School of Medicine, University of Pennsylvania, Philadelphia, Pennsylvania, United States of America."
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          "authorIdList": {
+            "authorId": [
+              {
+                "type": "ORCID",
+                "value": "0000-0002-8115-6343"
+              }
+            ]
+          },
+          "dataLinksTagsList": {
+            "dataLinkstag": [
+              "supporting_data"
+            ]
+          },
+          "journalInfo": {
+            "issue": "3",
+            "volume": "9",
+            "journalIssueId": 2135647,
+            "dateOfPublication": "2014 ",
+            "monthOfPublication": 0,
+            "yearOfPublication": 2014,
+            "journal": {
+              "medlineAbbreviation": "PLoS One",
+              "title": "PloS one",
+              "essn": "1932-6203",
+              "issn": "1932-6203",
+              "isoabbreviation": "PLoS One",
+              "nlmid": "101285081"
+            },
+            "printPublicationDate": "2014-01-01"
+          },
+          "pubYear": "2014",
+          "pageInfo": "e89948",
+          "abstractText": "Entropy is an important trait for life as well as the human brain. Characterizing brain entropy (BEN) may provide an informative tool to assess brain states and brain functions. Yet little is known about the distribution and regional organization of BEN in normal brain. The purpose of this study was to examine the whole brain entropy patterns using a large cohort of normal subjects. A series of experiments were first performed to validate an approximate entropy measure regarding its sensitivity, specificity, and reliability using synthetic data and fMRI data. Resting state fMRI data from a large cohort of normal subjects (n = 1049) from multi-sites were then used to derive a 3-dimensional BEN map, showing a sharp low-high entropy contrast between the neocortex and the rest of brain. The spatial heterogeneity of resting BEN was further studied using a data-driven clustering method, and the entire brain was found to be organized into 7 hierarchical regional BEN networks that are consistent with known structural and functional brain parcellations. These findings suggest BEN mapping as a physiologically and functionally meaningful measure for studying brain functions.",
+          "affiliation": "Department of Psychiatry, Perelman School of Medicine, University of Pennsylvania, Philadelphia, Pennsylvania, United States of America; Department of Radiology, Perelman School of Medicine, University of Pennsylvania, Philadelphia, Pennsylvania, United States of America.",
+          "publicationStatus": "epublish",
+          "language": "eng",
+          "pubModel": "Electronic-eCollection",
+          "pubTypeList": {
+            "pubType": [
+              "research-article",
+              "Evaluation Study",
+              "Journal Article",
+              "Research Support, N.I.H., Extramural"
+            ]
+          },
+          "grantsList": {
+            "grant": [
+              {
+                "agency": "NIDCD NIH HHS",
+                "acronym": "DC",
+                "grantId": "R21 DC011074",
+                "orderIn": 0
+              },
+              {
+                "agency": "NIDCD NIH HHS",
+                "acronym": "DC",
+                "grantId": "R21DC011074",
+                "orderIn": 0
+              },
+              {
+                "agency": "NIBIB NIH HHS",
+                "acronym": "EB",
+                "grantId": "8P41-EB015893",
+                "orderIn": 0
+              },
+              {
+                "agency": "NIDA NIH HHS",
+                "acronym": "DA",
+                "grantId": "R33 DA026114",
+                "orderIn": 0
+              },
+              {
+                "agency": "NIDA NIH HHS",
+                "acronym": "DA",
+                "grantId": "5R33DA026114-04",
+                "orderIn": 0
+              },
+              {
+                "agency": "NIBIB NIH HHS",
+                "acronym": "EB",
+                "grantId": "P41 EB015893",
+                "orderIn": 0
+              }
+            ]
+          },
+          "meshHeadingList": {
+            "meshHeading": [
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Brain",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "PH",
+                      "qualifierName": "physiology"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Humans"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Magnetic Resonance Imaging",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "MT",
+                      "qualifierName": "methods"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Brain Mapping",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "Y",
+                      "abbreviation": "MT",
+                      "qualifierName": "methods"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Analysis of Variance"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Sensitivity and Specificity"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Entropy"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Adult"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Female"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Male"
+              }
+            ]
+          },
+          "subsetList": {
+            "subset": [
+              {
+                "code": "IM",
+                "name": "Index Medicus"
+              }
+            ]
+          },
+          "fullTextUrlList": {
+            "fullTextUrl": [
+              {
+                "availability": "Subscription required",
+                "availabilityCode": "S",
+                "documentStyle": "doi",
+                "site": "DOI",
+                "url": "https://doi.org/10.1371/journal.pone.0089948"
+              },
+              {
+                "availability": "Open access",
+                "availabilityCode": "OA",
+                "documentStyle": "html",
+                "site": "Europe_PMC",
+                "url": "https://europepmc.org/articles/PMC3962327"
+              },
+              {
+                "availability": "Open access",
+                "availabilityCode": "OA",
+                "documentStyle": "pdf",
+                "site": "Europe_PMC",
+                "url": "https://europepmc.org/articles/PMC3962327?pdf=render"
+              }
+            ]
+          },
+          "isOpenAccess": "Y",
+          "inEPMC": "Y",
+          "inPMC": "Y",
+          "citedByCount": 161,
+          "hasReferences": "Y",
+          "hasTextMinedTerms": "Y",
+          "hasDbCrossReferences": "N",
+          "hasPDF": "Y",
+          "hasBook": "N",
+          "hasSuppl": "Y",
+          "hasLabsLinks": "Y",
+          "hasData": "Y",
+          "license": "cc by",
+          "authMan": "N",
+          "epmcAuthMan": "N",
+          "nihAuthMan": "N",
+          "hasTMAccessionNumbers": "N",
+          "dateOfCompletion": "2015-01-16",
+          "dateOfCreation": "2014-03-25",
+          "dateOfRevision": "2021-10-21",
+          "electronicPublicationDate": "2014-03-21",
+          "firstPublicationDate": "2014-03-21",
+          "firstIndexDate": "2014-03-25",
+          "fullTextReceivedDate": "2020-07-10",
+          "hasEvaluations": "N"
+        },
+        {
+          "id": "31286688",
+          "source": "MED",
+          "pmid": "31286688",
+          "pmcid": "PMC6710195",
+          "fullTextIdList": {
+            "fullTextId": [
+              "PMC6710195"
+            ]
+          },
+          "doi": "10.1002/brb3.1346",
+          "title": "An information network flow approach for measuring functional connectivity and predicting behavior.",
+          "authorString": "Kumar S, Yoo K, Rosenberg MD, Scheinost D, Constable RT, Zhang S, Li CR, Chun MM.",
+          "authorList": {
+            "author": [
+              {
+                "fullName": "Kumar S",
+                "lastName": "Kumar",
+                "firstName": "Sreejan",
+                "initials": "S",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0003-1769-5147"
+                },
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "Department of Psychology, Yale University, New Haven, Connecticut."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Yoo K",
+                "lastName": "Yoo",
+                "firstName": "Kwangsun",
+                "initials": "K",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0002-5213-4575"
+                },
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "Department of Psychology, Yale University, New Haven, Connecticut."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Rosenberg MD",
+                "lastName": "Rosenberg",
+                "firstName": "Monica D",
+                "initials": "MD",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0001-6179-4025"
+                },
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "Department of Psychology, Yale University, New Haven, Connecticut."
+                    },
+                    {
+                      "affiliation": "Department of Psychology, University of Chicago, Chicago, Illinois."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Scheinost D",
+                "lastName": "Scheinost",
+                "firstName": "Dustin",
+                "initials": "D",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0002-6301-1167"
+                },
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "Department of Radiology and Biomedical Imaging, Yale School of Medicine, New Haven, Connecticut."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Constable RT",
+                "lastName": "Constable",
+                "firstName": "R Todd",
+                "initials": "RT",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0001-5661-9521"
+                },
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "Department of Radiology and Biomedical Imaging, Yale School of Medicine, New Haven, Connecticut."
+                    },
+                    {
+                      "affiliation": "Interdepartmental Neuroscience Program, Yale University, New Haven, Connecticut."
+                    },
+                    {
+                      "affiliation": "Department of Neurosurgery, Yale School of Medicine, New Haven, Connecticut."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Zhang S",
+                "lastName": "Zhang",
+                "firstName": "Sheng",
+                "initials": "S",
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "Department of Psychiatry, Yale School of Medicine, New Haven, Connecticut."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Li CR",
+                "lastName": "Li",
+                "firstName": "Chiang-Shan R",
+                "initials": "CR",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0002-9393-1212"
+                },
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "Interdepartmental Neuroscience Program, Yale University, New Haven, Connecticut."
+                    },
+                    {
+                      "affiliation": "Department of Psychiatry, Yale School of Medicine, New Haven, Connecticut."
+                    },
+                    {
+                      "affiliation": "Department of Neuroscience, Yale School of Medicine, New Haven, Connecticut."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Chun MM",
+                "lastName": "Chun",
+                "firstName": "Marvin M",
+                "initials": "MM",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0003-1070-7993"
+                },
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "Department of Psychology, Yale University, New Haven, Connecticut."
+                    },
+                    {
+                      "affiliation": "Interdepartmental Neuroscience Program, Yale University, New Haven, Connecticut."
+                    },
+                    {
+                      "affiliation": "Department of Neuroscience, Yale School of Medicine, New Haven, Connecticut."
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          "authorIdList": {
+            "authorId": [
+              {
+                "type": "ORCID",
+                "value": "0000-0001-5661-9521"
+              },
+              {
+                "type": "ORCID",
+                "value": "0000-0001-6179-4025"
+              },
+              {
+                "type": "ORCID",
+                "value": "0000-0002-5213-4575"
+              },
+              {
+                "type": "ORCID",
+                "value": "0000-0002-6301-1167"
+              },
+              {
+                "type": "ORCID",
+                "value": "0000-0002-9393-1212"
+              },
+              {
+                "type": "ORCID",
+                "value": "0000-0003-1070-7993"
+              },
+              {
+                "type": "ORCID",
+                "value": "0000-0003-1769-5147"
+              }
+            ]
+          },
+          "dataLinksTagsList": {
+            "dataLinkstag": [
+              "altmetrics"
+            ]
+          },
+          "journalInfo": {
+            "issue": "8",
+            "volume": "9",
+            "journalIssueId": 2851809,
+            "dateOfPublication": "2019 Aug",
+            "monthOfPublication": 8,
+            "yearOfPublication": 2019,
+            "journal": {
+              "medlineAbbreviation": "Brain Behav",
+              "title": "Brain and behavior",
+              "essn": "2162-3279",
+              "issn": "2162-3279",
+              "isoabbreviation": "Brain Behav",
+              "nlmid": "101570837"
+            },
+            "printPublicationDate": "2019-08-01"
+          },
+          "pubYear": "2019",
+          "pageInfo": "e01346",
+          "abstractText": "<h4>Introduction</h4>Connectome-based predictive modeling (CPM) is a recently developed machine-learning-based framework to predict individual differences in behavior from functional brain connectivity (FC). In these models, FC was operationalized as Pearson's correlation between brain regions' fMRI time courses. However, Pearson's correlation is limited since it only captures linear relationships. We developed a more generalized metric of FC based on information flow. This measure represents FC by abstracting the brain as a flow network of nodes that send bits of information to each other, where bits are quantified through an information theory statistic called transfer entropy.<h4>Methods</h4>With a sample of individuals performing a sustained attention task and resting during functional magnetic resonance imaging (fMRI) (n = 25), we use the CPM framework to build machine-learning models that predict attention from FC patterns measured with information flow. Models trained on n - 1 participants' task-based patterns were applied to an unseen individual's resting-state pattern to predict task performance. For further validation, we applied our model to two independent datasets that included resting-state fMRI data and a measure of attention (Attention Network Task performance [n = 41] and stop-signal task performance [n = 72]).<h4>Results</h4>Our model significantly predicted individual differences in attention task performance across three different datasets.<h4>Conclusions</h4>Information flow may be a useful complement to Pearson's correlation as a measure of FC because of its advantages for nonlinear analysis and network structure characterization.",
+          "affiliation": "Department of Psychology, Yale University, New Haven, Connecticut.",
+          "publicationStatus": "ppublish",
+          "language": "eng",
+          "pubModel": "Print-Electronic",
+          "pubTypeList": {
+            "pubType": [
+              "research-article",
+              "Research Support, U.S. Gov't, Non-P.H.S.",
+              "Journal Article",
+              "Research Support, N.I.H., Extramural"
+            ]
+          },
+          "grantsList": {
+            "grant": [
+              {
+                "agency": "National Science Foundation",
+                "grantId": "BCS1309260",
+                "orderIn": 0
+              },
+              {
+                "agency": "NIMH NIH HHS",
+                "acronym": "MH",
+                "grantId": "R01 MH108591",
+                "orderIn": 0
+              },
+              {
+                "agency": "NIDA NIH HHS",
+                "acronym": "DA",
+                "grantId": "R01 DA023248",
+                "orderIn": 0
+              },
+              {
+                "agency": "NIDA NIH HHS",
+                "acronym": "DA",
+                "grantId": "K25 DA040032",
+                "orderIn": 0
+              },
+              {
+                "agency": "National Institutes of Health",
+                "grantId": "R01AA021449",
+                "orderIn": 0
+              },
+              {
+                "agency": "National Institutes of Health",
+                "grantId": "MH108591",
+                "orderIn": 0
+              },
+              {
+                "agency": "NIAAA NIH HHS",
+                "acronym": "AA",
+                "grantId": "R01 AA021449",
+                "orderIn": 0
+              },
+              {
+                "agency": "National Science Foundation",
+                "grantId": "BCS1558497",
+                "orderIn": 0
+              },
+              {
+                "agency": "NIDA NIH HHS",
+                "acronym": "DA",
+                "grantId": "R21 DA045743",
+                "orderIn": 0
+              },
+              {
+                "agency": "NCATS NIH HHS",
+                "acronym": "TR",
+                "grantId": "UL1 TR001863",
+                "orderIn": 0
+              },
+              {
+                "agency": "National Institutes of Health",
+                "grantId": "R01DA023248",
+                "orderIn": 0
+              }
+            ]
+          },
+          "meshHeadingList": {
+            "meshHeading": [
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Humans"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Magnetic Resonance Imaging",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "MT",
+                      "qualifierName": "methods"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "Y",
+                "descriptorName": "Individuality"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Task Performance and Analysis"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Attention",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "Y",
+                      "abbreviation": "PH",
+                      "qualifierName": "physiology"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Information Services"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Adult"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Female"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Male"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Connectome",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "Y",
+                      "abbreviation": "MT",
+                      "qualifierName": "methods"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Machine Learning"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Behavior Observation Techniques"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Neural Networks, Computer"
+              }
+            ]
+          },
+          "keywordList": {
+            "keyword": [
+              "Predictive model",
+              "Functional Connectivity",
+              "Sustained Attention",
+              "Information Flow",
+              "Resting-state Fmri Connectivity"
+            ]
+          },
+          "subsetList": {
+            "subset": [
+              {
+                "code": "IM",
+                "name": "Index Medicus"
+              }
+            ]
+          },
+          "fullTextUrlList": {
+            "fullTextUrl": [
+              {
+                "availability": "Open access",
+                "availabilityCode": "OA",
+                "documentStyle": "pdf",
+                "site": "Unpaywall",
+                "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/brb3.1346"
+              },
+              {
+                "availability": "Subscription required",
+                "availabilityCode": "S",
+                "documentStyle": "doi",
+                "site": "DOI",
+                "url": "https://doi.org/10.1002/brb3.1346"
+              },
+              {
+                "availability": "Open access",
+                "availabilityCode": "OA",
+                "documentStyle": "html",
+                "site": "Europe_PMC",
+                "url": "https://europepmc.org/articles/PMC6710195"
+              },
+              {
+                "availability": "Open access",
+                "availabilityCode": "OA",
+                "documentStyle": "pdf",
+                "site": "Europe_PMC",
+                "url": "https://europepmc.org/articles/PMC6710195?pdf=render"
+              }
+            ]
+          },
+          "isOpenAccess": "Y",
+          "inEPMC": "Y",
+          "inPMC": "Y",
+          "citedByCount": 13,
+          "hasReferences": "Y",
+          "hasTextMinedTerms": "Y",
+          "hasDbCrossReferences": "N",
+          "hasPDF": "Y",
+          "hasBook": "N",
+          "hasSuppl": "Y",
+          "hasLabsLinks": "Y",
+          "hasData": "Y",
+          "license": "cc by",
+          "authMan": "N",
+          "epmcAuthMan": "N",
+          "nihAuthMan": "N",
+          "hasTMAccessionNumbers": "N",
+          "dateOfCompletion": "2020-05-01",
+          "dateOfCreation": "2019-07-10",
+          "dateOfRevision": "2024-09-22",
+          "electronicPublicationDate": "2019-07-09",
+          "firstPublicationDate": "2019-07-09",
+          "firstIndexDate": "2019-07-10",
+          "fullTextReceivedDate": "2025-02-05",
+          "hasEvaluations": "N"
+        }
+      ]
+    }
+  },
+  "selected": [
+    {
+      "paper": "Hlinka2011",
+      "doi": "10.1016/j.neuroimage.2010.08.042",
+      "evidence": "abstract_and_methods_excerpts",
+      "method_locations": [
+        "Analysis",
+        "Statistical tests"
+      ],
+      "unverified": [
+        "full text unavailable on attempted routes"
+      ]
+    },
+    {
+      "paper": "GomezVerdejo2012",
+      "doi": "10.1016/j.media.2011.11.002",
+      "evidence": "abstract",
+      "unverified": [
+        "bandwidth",
+        "nearest_neighbour_count",
+        "empirical_scan_length"
+      ]
+    },
+    {
+      "paper": "Wang2014",
+      "doi": "10.1371/journal.pone.0089948",
+      "evidence": "relevant_full_text",
+      "source": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0089948"
+    },
+    {
+      "paper": "Ince2017",
+      "doi": "10.1002/hbm.23471",
+      "evidence": "relevant_full_text",
+      "pmcid": "PMC5324576"
+    },
+    {
+      "paper": "Kumar2019",
+      "doi": "10.1002/brb3.1346",
+      "evidence": "relevant_full_text",
+      "pmcid": "PMC6710195",
+      "unverified": [
+        "full estimator embedding and neighbour configuration"
+      ]
+    },
+    {
+      "paper": "Ashrafi2022",
+      "doi": "10.3390/e24050631",
+      "evidence": "relevant_full_text",
+      "pmcid": "PMC9141633",
+      "unverified": [
+        "empirical_frame_count"
+      ],
+      "notes": [
+        "reported total subjects 55 while sex counts sum to 45",
+        "500 simulated frames are not empirical metadata"
+      ]
+    },
+    {
+      "paper": "Luppi2022",
+      "doi": "10.1038/s41593-022-01070-0",
+      "evidence": "relevant_author_manuscript_full_text",
+      "source": "https://api.repository.cam.ac.uk/server/api/core/bitstreams/c893076d-e19f-4a23-beda-07a48ce3bd86/content",
+      "locations": [
+        "PDF pp34-35",
+        "PDF pp41-44"
+      ],
+      "unverified": [
+        "numerical_tau",
+        "exact institutional manuscript version"
+      ]
+    },
+    {
+      "paper": "Varley2023",
+      "doi": "10.1038/s42003-023-04843-w",
+      "evidence": "relevant_full_text",
+      "pmcid": "PMC10125999",
+      "notes": [
+        "population covariance",
+        "95 subjects x 4 runs x 1100 retained frames",
+        "200 nodes; optimization subset sizes 3-30"
+      ]
+    },
+    {
+      "paper": "Scagliarini2024",
+      "doi": "10.3389/fnetp.2023.1335808",
+      "evidence": "relevant_full_text",
+      "source": "https://www.frontiersin.org/journals/network-physiology/articles/10.3389/fnetp.2023.1335808/full",
+      "unverified": [
+        "full network signal extraction specification",
+        "empirical_T"
+      ],
+      "notes": [
+        "online 2024-01-09, volume 2023"
+      ]
+    },
+    {
+      "paper": "Roediger2024",
+      "doi": "10.3389/fneur.2024.1331365",
+      "evidence": "relevant_full_text",
+      "source": "https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2024.1331365/full"
+    },
+    {
+      "paper": "Gohil2026",
+      "arxiv": "2602.03240v1",
+      "evidence": "relevant_full_text_preprint",
+      "source": "https://arxiv.org/html/2602.03240v1",
+      "locations": [
+        "2.1-2.4"
+      ],
+      "notes": [
+        "nominal 333 regions but hemispheric counts 161+162=323, needs code verification",
+        "298 task frames and 1000 resting frames; cross-distribution estimand"
+      ]
+    },
+    {
+      "paper": "Cliff2021",
+      "doi": "10.1103/PhysRevResearch.3.013145",
+      "evidence": "abstract_and_publication_metadata",
+      "source": "https://arxiv.org/abs/2003.03887"
+    },
+    {
+      "paper": "Gohil2025",
+      "arxiv": "2507.15372",
+      "evidence": "definition_verified_with_Gohil2026_and_primary_record",
+      "source": "https://arxiv.org/abs/2507.15372"
+    }
+  ],
+  "access_limitations": [
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4139498/",
+      "reason": "CAPTCHA"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9141633/",
+      "reason": "CAPTCHA; alternate Europe PMC XML succeeded"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10803408/",
+      "reason": "CAPTCHA; alternate Frontiers full text succeeded"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10125999/",
+      "reason": "initial indexed text then CAPTCHA; alternate Europe PMC XML succeeded"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7614771/",
+      "reason": "initial indexed text then CAPTCHA; alternate Cambridge manuscript succeeded"
+    },
+    {
+      "url": "https://www.nature.com/articles/s42003-023-04843-w",
+      "reason": "identity redirect inaccessible; alternate Europe PMC XML succeeded"
+    },
+    {
+      "url": "https://www.nature.com/articles/s41593-022-01070-0",
+      "reason": "identity redirect inaccessible; alternate Cambridge manuscript succeeded"
+    },
+    {
+      "url": "https://www.mdpi.com/1099-4300/24/5/631",
+      "reason": "HTTP429; alternate Europe PMC XML succeeded"
+    },
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4139498/fullTextXML",
+      "reason": "HTTP500"
+    },
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7614771/fullTextXML",
+      "reason": "HTTP500"
+    },
+    {
+      "url": "https://restfmri.net/forum/sites/default/files/Functional%20connectivity%20in%20resting-state%20fMRI%20Is%20linear%20correlation%20sufficient-2010-%E4%BA%92%E4%BF%A1%E6%81%AF%E4%B8%8E%E7%9B%B8%E5%85%B3%E7%B3%BB%E6%95%B0.pdf",
+      "reason": "HTTP502"
+    },
+    {
+      "url": "https://ora.ox.ac.uk/objects/uuid:d89665d1-a54f-4fbf-921b-66a11f9d0b59/files/spc289m867",
+      "reason": "HTTP403"
+    }
+  ],
+  "notes": [
+    "Only primary research and methods sources support scientific claims",
+    "No Zotero imports, no local HCP experiments, no estimator modifications",
+    "Search ranking contained irrelevant items; all selected studies manually verified"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "status": "invalid_syn",
+  "method": "shared conditional neural TM with complete 3- and 6-body Fourier dictionary",
+  "n": 6,
+  "syn_tolerance_nats": 0.06931471805599453,
+  "seed": 101,
+  "channel_factorization": false,
+  "uses_planted_groups": false,
+  "fit_seconds": 5.245132583193481,
+  "fit_diagnostics": [
+    {
+      "train_count": 2620,
+      "validation_count": 656,
+      "best_epoch": 15,
+      "heldout_conditional_nll_nats": -4.8058977127075195,
+      "conditional_gain_nats": 13.43427810385252,
+      "conditional_gain_sem_nats": 0.1882404553657539,
+      "context_active": true,
+      "context_selection": "disabled",
+      "context_dimension": 162,
+      "target_dimension": 6,
+      "target_scaling": "per-dimension training statistics",
+      "target_min_scale": 1e-06,
+      "architecture": "conditional masked affine autoregressive flow",
+      "layers": 2,
+      "hidden_features": 64,
+      "epochs": 100,
+      "seed": 5101
+    }
+  ],
+  "samples": 4096,
+  "ei_all63_seconds": 8.173569583334029,
+  "audit": {
+    "minimum_syn_nats": -184.27218381423737,
+    "negative_within_tol": 0,
+    "negative_below_tol": 301,
+    "count": 301,
+    "threshold": -0.06931471805599453
+  },
+  "error": "minimum=-184.27218381423737, threshold=-0.06931471805599453, affected=301",
+  "elapsed_seconds": 13.488293750211596
+}

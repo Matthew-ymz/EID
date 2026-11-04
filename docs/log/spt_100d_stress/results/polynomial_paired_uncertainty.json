@@ -1,0 +1,26 @@
+[
+  {
+    "degree": 2,
+    "test_n": 1639,
+    "alpha": 10000,
+    "mean_test_nll_difference_nats": 0.0007186278151960934,
+    "sem_nats": 0.00036748637505082307,
+    "approx_95pct_interval_nats": [
+      -1.645479903519798e-06,
+      0.0014389011102957064
+    ],
+    "note": "paired test-sample uncertainty conditional on the fitted models; not a confidence interval across data or sketch seeds"
+  },
+  {
+    "degree": 3,
+    "test_n": 1639,
+    "alpha": 10000,
+    "mean_test_nll_difference_nats": 0.0008307704472272396,
+    "sem_nats": 0.0006515124150351081,
+    "approx_95pct_interval_nats": [
+      -0.0004461938862415722,
+      0.002107734780696051
+    ],
+    "note": "paired test-sample uncertainty conditional on the fitted models; not a confidence interval across data or sketch seeds"
+  }
+]
