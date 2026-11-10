@@ -1,0 +1,817 @@
+{
+  "records": [
+    {
+      "mechanism": "original",
+      "sigma": 0.1,
+      "seed": 20000,
+      "n": 8000,
+      "truth_bits": 2.964246,
+      "baseline_bits": 2.8168020269248473,
+      "new_bits": 2.872446609833557
+    },
+    {
+      "mechanism": "original",
+      "sigma": 0.1,
+      "seed": 20001,
+      "n": 8000,
+      "truth_bits": 2.964246,
+      "baseline_bits": 2.8433834360740464,
+      "new_bits": 2.916621240543502
+    },
+    {
+      "mechanism": "original",
+      "sigma": 0.1,
+      "seed": 20002,
+      "n": 8000,
+      "truth_bits": 2.964246,
+      "baseline_bits": 2.8244054035474,
+      "new_bits": 2.65456154432915
+    },
+    {
+      "mechanism": "original",
+      "sigma": 0.1,
+      "seed": 20003,
+      "n": 8000,
+      "truth_bits": 2.964246,
+      "baseline_bits": 2.8472890985280923,
+      "new_bits": 2.8924742343968117
+    },
+    {
+      "mechanism": "original",
+      "sigma": 0.1,
+      "seed": 20004,
+      "n": 8000,
+      "truth_bits": 2.964246,
+      "baseline_bits": 2.8136140422339198,
+      "new_bits": 2.849113915781305
+    },
+    {
+      "mechanism": "original",
+      "sigma": 0.1,
+      "seed": 20005,
+      "n": 8000,
+      "truth_bits": 2.964246,
+      "baseline_bits": 2.834236863709105,
+      "new_bits": 2.91567088813094
+    },
+    {
+      "mechanism": "original",
+      "sigma": 0.1,
+      "seed": 20006,
+      "n": 8000,
+      "truth_bits": 2.964246,
+      "baseline_bits": 2.8324024876126277,
+      "new_bits": 2.613010308571716
+    },
+    {
+      "mechanism": "original",
+      "sigma": 0.1,
+      "seed": 20007,
+      "n": 8000,
+      "truth_bits": 2.964246,
+      "baseline_bits": 2.837406131338416,
+      "new_bits": 2.8706583472822444
+    },
+    {
+      "mechanism": "original",
+      "sigma": 0.1,
+      "seed": 20008,
+      "n": 8000,
+      "truth_bits": 2.964246,
+      "baseline_bits": 2.81635395127099,
+      "new_bits": 2.8731738274587797
+    },
+    {
+      "mechanism": "original",
+      "sigma": 0.1,
+      "seed": 20009,
+      "n": 8000,
+      "truth_bits": 2.964246,
+      "baseline_bits": 2.8090814368591763,
+      "new_bits": 2.879480191507337
+    },
+    {
+      "mechanism": "original",
+      "sigma": 0.1,
+      "seed": 20010,
+      "n": 8000,
+      "truth_bits": 2.964246,
+      "baseline_bits": 2.7881374208025758,
+      "new_bits": 2.8695746635953236
+    },
+    {
+      "mechanism": "original",
+      "sigma": 0.1,
+      "seed": 20011,
+      "n": 8000,
+      "truth_bits": 2.964246,
+      "baseline_bits": 2.8032807916234947,
+      "new_bits": 2.592736812266591
+    },
+    {
+      "mechanism": "original",
+      "sigma": 0.1,
+      "seed": 20012,
+      "n": 8000,
+      "truth_bits": 2.964246,
+      "baseline_bits": 2.798960704435262,
+      "new_bits": 2.6104936232419247
+    },
+    {
+      "mechanism": "original",
+      "sigma": 0.1,
+      "seed": 20013,
+      "n": 8000,
+      "truth_bits": 2.964246,
+      "baseline_bits": 2.828470561286636,
+      "new_bits": 2.8769053856033744
+    },
+    {
+      "mechanism": "original",
+      "sigma": 0.1,
+      "seed": 20014,
+      "n": 8000,
+      "truth_bits": 2.964246,
+      "baseline_bits": 2.833129634506604,
+      "new_bits": 2.9037219804191636
+    },
+    {
+      "mechanism": "original",
+      "sigma": 0.1,
+      "seed": 20015,
+      "n": 8000,
+      "truth_bits": 2.964246,
+      "baseline_bits": 2.795671636199415,
+      "new_bits": 2.8332980506743146
+    },
+    {
+      "mechanism": "original",
+      "sigma": 0.1,
+      "seed": 20016,
+      "n": 8000,
+      "truth_bits": 2.964246,
+      "baseline_bits": 2.7931506784830544,
+      "new_bits": 2.849629266910987
+    },
+    {
+      "mechanism": "original",
+      "sigma": 0.1,
+      "seed": 20017,
+      "n": 8000,
+      "truth_bits": 2.964246,
+      "baseline_bits": 2.784418927212575,
+      "new_bits": 2.845242757511408
+    },
+    {
+      "mechanism": "original",
+      "sigma": 0.1,
+      "seed": 20018,
+      "n": 8000,
+      "truth_bits": 2.964246,
+      "baseline_bits": 2.8229905188865283,
+      "new_bits": 2.8873539184850108
+    },
+    {
+      "mechanism": "original",
+      "sigma": 0.1,
+      "seed": 20019,
+      "n": 8000,
+      "truth_bits": 2.964246,
+      "baseline_bits": 2.810251272037425,
+      "new_bits": 2.374900416390111
+    },
+    {
+      "mechanism": "original",
+      "sigma": 0.1,
+      "seed": 20020,
+      "n": 8000,
+      "truth_bits": 2.964246,
+      "baseline_bits": 2.8219594067776037,
+      "new_bits": 2.885213451550641
+    },
+    {
+      "mechanism": "original",
+      "sigma": 0.1,
+      "seed": 20021,
+      "n": 8000,
+      "truth_bits": 2.964246,
+      "baseline_bits": 2.790000532783922,
+      "new_bits": 2.856787166375357
+    },
+    {
+      "mechanism": "original",
+      "sigma": 0.1,
+      "seed": 20022,
+      "n": 8000,
+      "truth_bits": 2.964246,
+      "baseline_bits": 2.831376591798483,
+      "new_bits": 2.674398699936823
+    },
+    {
+      "mechanism": "original",
+      "sigma": 0.1,
+      "seed": 20023,
+      "n": 8000,
+      "truth_bits": 2.964246,
+      "baseline_bits": 2.8212615427872167,
+      "new_bits": 2.0976779582229472
+    },
+    {
+      "mechanism": "original",
+      "sigma": 0.1,
+      "seed": 20024,
+      "n": 8000,
+      "truth_bits": 2.964246,
+      "baseline_bits": 2.799355240747616,
+      "new_bits": 2.9018447970436037
+    },
+    {
+      "mechanism": "original",
+      "sigma": 0.1,
+      "seed": 20025,
+      "n": 8000,
+      "truth_bits": 2.964246,
+      "baseline_bits": 2.803912876067222,
+      "new_bits": 2.8916460918264866
+    },
+    {
+      "mechanism": "original",
+      "sigma": 0.1,
+      "seed": 20026,
+      "n": 8000,
+      "truth_bits": 2.964246,
+      "baseline_bits": 2.825773430565011,
+      "new_bits": 2.862616279054766
+    },
+    {
+      "mechanism": "original",
+      "sigma": 0.1,
+      "seed": 20027,
+      "n": 8000,
+      "truth_bits": 2.964246,
+      "baseline_bits": 2.840623919356077,
+      "new_bits": 2.8855171832519737
+    },
+    {
+      "mechanism": "original",
+      "sigma": 0.1,
+      "seed": 20028,
+      "n": 8000,
+      "truth_bits": 2.964246,
+      "baseline_bits": 2.7907779993995114,
+      "new_bits": 2.853257264691747
+    },
+    {
+      "mechanism": "original",
+      "sigma": 0.1,
+      "seed": 20029,
+      "n": 8000,
+      "truth_bits": 2.964246,
+      "baseline_bits": 2.8289158192197914,
+      "new_bits": 2.9025330772237483
+    },
+    {
+      "mechanism": "original",
+      "sigma": 0.3,
+      "seed": 20000,
+      "n": 8000,
+      "truth_bits": 1.547378822280678,
+      "baseline_bits": 1.58163988243092,
+      "new_bits": 1.5251853932757466
+    },
+    {
+      "mechanism": "original",
+      "sigma": 0.3,
+      "seed": 20001,
+      "n": 8000,
+      "truth_bits": 1.547378822280678,
+      "baseline_bits": 1.5901160014739388,
+      "new_bits": 1.557253155978131
+    },
+    {
+      "mechanism": "original",
+      "sigma": 0.3,
+      "seed": 20002,
+      "n": 8000,
+      "truth_bits": 1.547378822280678,
+      "baseline_bits": 1.593004403770376,
+      "new_bits": 1.5415585556717142
+    },
+    {
+      "mechanism": "original",
+      "sigma": 0.3,
+      "seed": 20003,
+      "n": 8000,
+      "truth_bits": 1.547378822280678,
+      "baseline_bits": 1.590188658891591,
+      "new_bits": 1.5516319395668665
+    },
+    {
+      "mechanism": "original",
+      "sigma": 0.3,
+      "seed": 20004,
+      "n": 8000,
+      "truth_bits": 1.547378822280678,
+      "baseline_bits": 1.576171229797603,
+      "new_bits": 1.5359609769504805
+    },
+    {
+      "mechanism": "original",
+      "sigma": 0.3,
+      "seed": 20005,
+      "n": 8000,
+      "truth_bits": 1.547378822280678,
+      "baseline_bits": 1.5983830071471554,
+      "new_bits": 1.5640957091156615
+    },
+    {
+      "mechanism": "original",
+      "sigma": 0.3,
+      "seed": 20006,
+      "n": 8000,
+      "truth_bits": 1.547378822280678,
+      "baseline_bits": 1.5832990130208642,
+      "new_bits": 1.5265433861160627
+    },
+    {
+      "mechanism": "original",
+      "sigma": 0.3,
+      "seed": 20007,
+      "n": 8000,
+      "truth_bits": 1.547378822280678,
+      "baseline_bits": 1.5876834994873237,
+      "new_bits": 1.5315631212761742
+    },
+    {
+      "mechanism": "original",
+      "sigma": 0.3,
+      "seed": 20008,
+      "n": 8000,
+      "truth_bits": 1.547378822280678,
+      "baseline_bits": 1.5818587659463936,
+      "new_bits": 1.5412100420165205
+    },
+    {
+      "mechanism": "original",
+      "sigma": 0.3,
+      "seed": 20009,
+      "n": 8000,
+      "truth_bits": 1.547378822280678,
+      "baseline_bits": 1.5623116026267843,
+      "new_bits": 1.5361068812912262
+    },
+    {
+      "mechanism": "original",
+      "sigma": 0.3,
+      "seed": 20010,
+      "n": 8000,
+      "truth_bits": 1.547378822280678,
+      "baseline_bits": 1.5417934220376033,
+      "new_bits": 1.5377782219334777
+    },
+    {
+      "mechanism": "original",
+      "sigma": 0.3,
+      "seed": 20011,
+      "n": 8000,
+      "truth_bits": 1.547378822280678,
+      "baseline_bits": 1.5522505967159879,
+      "new_bits": 1.5239743995762702
+    },
+    {
+      "mechanism": "original",
+      "sigma": 0.3,
+      "seed": 20012,
+      "n": 8000,
+      "truth_bits": 1.547378822280678,
+      "baseline_bits": 1.5563141298768455,
+      "new_bits": 1.503152060760875
+    },
+    {
+      "mechanism": "original",
+      "sigma": 0.3,
+      "seed": 20013,
+      "n": 8000,
+      "truth_bits": 1.547378822280678,
+      "baseline_bits": 1.5768750446969104,
+      "new_bits": 1.5253082382888334
+    },
+    {
+      "mechanism": "original",
+      "sigma": 0.3,
+      "seed": 20014,
+      "n": 8000,
+      "truth_bits": 1.547378822280678,
+      "baseline_bits": 1.5932435242350989,
+      "new_bits": 1.546816022368897
+    },
+    {
+      "mechanism": "original",
+      "sigma": 0.3,
+      "seed": 20015,
+      "n": 8000,
+      "truth_bits": 1.547378822280678,
+      "baseline_bits": 1.566545982422454,
+      "new_bits": 1.527204719897186
+    },
+    {
+      "mechanism": "original",
+      "sigma": 0.3,
+      "seed": 20016,
+      "n": 8000,
+      "truth_bits": 1.547378822280678,
+      "baseline_bits": 1.5561362412705804,
+      "new_bits": 1.4973978515673365
+    },
+    {
+      "mechanism": "original",
+      "sigma": 0.3,
+      "seed": 20017,
+      "n": 8000,
+      "truth_bits": 1.547378822280678,
+      "baseline_bits": 1.5450436599059405,
+      "new_bits": 1.5041671562043353
+    },
+    {
+      "mechanism": "original",
+      "sigma": 0.3,
+      "seed": 20018,
+      "n": 8000,
+      "truth_bits": 1.547378822280678,
+      "baseline_bits": 1.5746403862475948,
+      "new_bits": 1.5169645163394605
+    },
+    {
+      "mechanism": "original",
+      "sigma": 0.3,
+      "seed": 20019,
+      "n": 8000,
+      "truth_bits": 1.547378822280678,
+      "baseline_bits": 1.571438605406293,
+      "new_bits": 1.5223298048751388
+    },
+    {
+      "mechanism": "original",
+      "sigma": 0.3,
+      "seed": 20020,
+      "n": 8000,
+      "truth_bits": 1.547378822280678,
+      "baseline_bits": 1.5837849579627774,
+      "new_bits": 1.561779586855458
+    },
+    {
+      "mechanism": "original",
+      "sigma": 0.3,
+      "seed": 20021,
+      "n": 8000,
+      "truth_bits": 1.547378822280678,
+      "baseline_bits": 1.556382039090307,
+      "new_bits": 1.522409000942149
+    },
+    {
+      "mechanism": "original",
+      "sigma": 0.3,
+      "seed": 20022,
+      "n": 8000,
+      "truth_bits": 1.547378822280678,
+      "baseline_bits": 1.5864517205660071,
+      "new_bits": 1.5522872462343422
+    },
+    {
+      "mechanism": "original",
+      "sigma": 0.3,
+      "seed": 20023,
+      "n": 8000,
+      "truth_bits": 1.547378822280678,
+      "baseline_bits": 1.5714779909448724,
+      "new_bits": 1.5169245621902818
+    },
+    {
+      "mechanism": "original",
+      "sigma": 0.3,
+      "seed": 20024,
+      "n": 8000,
+      "truth_bits": 1.547378822280678,
+      "baseline_bits": 1.5787432558117267,
+      "new_bits": 1.5477131671776954
+    },
+    {
+      "mechanism": "original",
+      "sigma": 0.3,
+      "seed": 20025,
+      "n": 8000,
+      "truth_bits": 1.547378822280678,
+      "baseline_bits": 1.5632562927612457,
+      "new_bits": 1.5254612872005393
+    },
+    {
+      "mechanism": "original",
+      "sigma": 0.3,
+      "seed": 20026,
+      "n": 8000,
+      "truth_bits": 1.547378822280678,
+      "baseline_bits": 1.583623534431895,
+      "new_bits": 1.5330071724148295
+    },
+    {
+      "mechanism": "original",
+      "sigma": 0.3,
+      "seed": 20027,
+      "n": 8000,
+      "truth_bits": 1.547378822280678,
+      "baseline_bits": 1.6026598842579953,
+      "new_bits": 1.5368600966268482
+    },
+    {
+      "mechanism": "original",
+      "sigma": 0.3,
+      "seed": 20028,
+      "n": 8000,
+      "truth_bits": 1.547378822280678,
+      "baseline_bits": 1.5461395203641568,
+      "new_bits": 1.5013103475738259
+    },
+    {
+      "mechanism": "original",
+      "sigma": 0.3,
+      "seed": 20029,
+      "n": 8000,
+      "truth_bits": 1.547378822280678,
+      "baseline_bits": 1.5891858884479921,
+      "new_bits": 1.5522526069377534
+    },
+    {
+      "mechanism": "new",
+      "sigma": 0.3,
+      "seed": 20000,
+      "n": 8000,
+      "truth_bits": 1.6316541693533146,
+      "baseline_bits": 1.7478776552534572,
+      "new_bits": 1.6141964891289753
+    },
+    {
+      "mechanism": "new",
+      "sigma": 0.3,
+      "seed": 20001,
+      "n": 8000,
+      "truth_bits": 1.6316541693533146,
+      "baseline_bits": 1.7342853221865364,
+      "new_bits": 1.6154140291432695
+    },
+    {
+      "mechanism": "new",
+      "sigma": 0.3,
+      "seed": 20002,
+      "n": 8000,
+      "truth_bits": 1.6316541693533146,
+      "baseline_bits": 1.7472402982215218,
+      "new_bits": 1.6259172513433544
+    },
+    {
+      "mechanism": "new",
+      "sigma": 0.3,
+      "seed": 20003,
+      "n": 8000,
+      "truth_bits": 1.6316541693533146,
+      "baseline_bits": 1.7483874593048563,
+      "new_bits": 1.6407914941223236
+    },
+    {
+      "mechanism": "new",
+      "sigma": 0.3,
+      "seed": 20004,
+      "n": 8000,
+      "truth_bits": 1.6316541693533146,
+      "baseline_bits": 1.7432179200158133,
+      "new_bits": 1.623213037872707
+    },
+    {
+      "mechanism": "new",
+      "sigma": 0.3,
+      "seed": 20005,
+      "n": 8000,
+      "truth_bits": 1.6316541693533146,
+      "baseline_bits": 1.7726925919616416,
+      "new_bits": 1.6561122116718936
+    },
+    {
+      "mechanism": "new",
+      "sigma": 0.3,
+      "seed": 20006,
+      "n": 8000,
+      "truth_bits": 1.6316541693533146,
+      "baseline_bits": 1.7473793527221342,
+      "new_bits": 1.6075598348794342
+    },
+    {
+      "mechanism": "new",
+      "sigma": 0.3,
+      "seed": 20007,
+      "n": 8000,
+      "truth_bits": 1.6316541693533146,
+      "baseline_bits": 1.7359665592835143,
+      "new_bits": 1.6080008884056656
+    },
+    {
+      "mechanism": "new",
+      "sigma": 0.3,
+      "seed": 20008,
+      "n": 8000,
+      "truth_bits": 1.6316541693533146,
+      "baseline_bits": 1.7428602701090334,
+      "new_bits": 1.6114468804152629
+    },
+    {
+      "mechanism": "new",
+      "sigma": 0.3,
+      "seed": 20009,
+      "n": 8000,
+      "truth_bits": 1.6316541693533146,
+      "baseline_bits": 1.7219034924907386,
+      "new_bits": 1.6099071709349446
+    },
+    {
+      "mechanism": "new",
+      "sigma": 0.3,
+      "seed": 20010,
+      "n": 8000,
+      "truth_bits": 1.6316541693533146,
+      "baseline_bits": 1.7379371394227057,
+      "new_bits": 1.635608500658885
+    },
+    {
+      "mechanism": "new",
+      "sigma": 0.3,
+      "seed": 20011,
+      "n": 8000,
+      "truth_bits": 1.6316541693533146,
+      "baseline_bits": 1.7292339942897312,
+      "new_bits": 1.6077345741550504
+    },
+    {
+      "mechanism": "new",
+      "sigma": 0.3,
+      "seed": 20012,
+      "n": 8000,
+      "truth_bits": 1.6316541693533146,
+      "baseline_bits": 1.731656294025626,
+      "new_bits": 1.5873804047325093
+    },
+    {
+      "mechanism": "new",
+      "sigma": 0.3,
+      "seed": 20013,
+      "n": 8000,
+      "truth_bits": 1.6316541693533146,
+      "baseline_bits": 1.7413979115726073,
+      "new_bits": 1.607385780260507
+    },
+    {
+      "mechanism": "new",
+      "sigma": 0.3,
+      "seed": 20014,
+      "n": 8000,
+      "truth_bits": 1.6316541693533146,
+      "baseline_bits": 1.7433679691530366,
+      "new_bits": 1.6256881555796852
+    },
+    {
+      "mechanism": "new",
+      "sigma": 0.3,
+      "seed": 20015,
+      "n": 8000,
+      "truth_bits": 1.6316541693533146,
+      "baseline_bits": 1.7332829283847806,
+      "new_bits": 1.6173511730583627
+    },
+    {
+      "mechanism": "new",
+      "sigma": 0.3,
+      "seed": 20016,
+      "n": 8000,
+      "truth_bits": 1.6316541693533146,
+      "baseline_bits": 1.723475427214227,
+      "new_bits": 1.5964955542209487
+    },
+    {
+      "mechanism": "new",
+      "sigma": 0.3,
+      "seed": 20017,
+      "n": 8000,
+      "truth_bits": 1.6316541693533146,
+      "baseline_bits": 1.7264215124254771,
+      "new_bits": 1.5990579430263745
+    },
+    {
+      "mechanism": "new",
+      "sigma": 0.3,
+      "seed": 20018,
+      "n": 8000,
+      "truth_bits": 1.6316541693533146,
+      "baseline_bits": 1.7400750404306347,
+      "new_bits": 1.6205546544175646
+    },
+    {
+      "mechanism": "new",
+      "sigma": 0.3,
+      "seed": 20019,
+      "n": 8000,
+      "truth_bits": 1.6316541693533146,
+      "baseline_bits": 1.7533126081638133,
+      "new_bits": 1.6167363673894823
+    },
+    {
+      "mechanism": "new",
+      "sigma": 0.3,
+      "seed": 20020,
+      "n": 8000,
+      "truth_bits": 1.6316541693533146,
+      "baseline_bits": 1.7570485544782932,
+      "new_bits": 1.639567791846758
+    },
+    {
+      "mechanism": "new",
+      "sigma": 0.3,
+      "seed": 20021,
+      "n": 8000,
+      "truth_bits": 1.6316541693533146,
+      "baseline_bits": 1.7323689798335145,
+      "new_bits": 1.6028060756806104
+    },
+    {
+      "mechanism": "new",
+      "sigma": 0.3,
+      "seed": 20022,
+      "n": 8000,
+      "truth_bits": 1.6316541693533146,
+      "baseline_bits": 1.753269275889616,
+      "new_bits": 1.6502079588678198
+    },
+    {
+      "mechanism": "new",
+      "sigma": 0.3,
+      "seed": 20023,
+      "n": 8000,
+      "truth_bits": 1.6316541693533146,
+      "baseline_bits": 1.7298629112665584,
+      "new_bits": 1.5892807421450121
+    },
+    {
+      "mechanism": "new",
+      "sigma": 0.3,
+      "seed": 20024,
+      "n": 8000,
+      "truth_bits": 1.6316541693533146,
+      "baseline_bits": 1.763652982716533,
+      "new_bits": 1.6384965845782338
+    },
+    {
+      "mechanism": "new",
+      "sigma": 0.3,
+      "seed": 20025,
+      "n": 8000,
+      "truth_bits": 1.6316541693533146,
+      "baseline_bits": 1.7490179912506352,
+      "new_bits": 1.6349672682117187
+    },
+    {
+      "mechanism": "new",
+      "sigma": 0.3,
+      "seed": 20026,
+      "n": 8000,
+      "truth_bits": 1.6316541693533146,
+      "baseline_bits": 1.7350043275204408,
+      "new_bits": 1.5987986476002203
+    },
+    {
+      "mechanism": "new",
+      "sigma": 0.3,
+      "seed": 20027,
+      "n": 8000,
+      "truth_bits": 1.6316541693533146,
+      "baseline_bits": 1.7678562916904874,
+      "new_bits": 1.6256379274326345
+    },
+    {
+      "mechanism": "new",
+      "sigma": 0.3,
+      "seed": 20028,
+      "n": 8000,
+      "truth_bits": 1.6316541693533146,
+      "baseline_bits": 1.7140343523364552,
+      "new_bits": 1.6092405955724214
+    },
+    {
+      "mechanism": "new",
+      "sigma": 0.3,
+      "seed": 20029,
+      "n": 8000,
+      "truth_bits": 1.6316541693533146,
+      "baseline_bits": 1.761249054896079,
+      "new_bits": 1.6279796872450938
+    }
+  ],
+  "unit": "bits",
+  "purpose": "exploratory validation of scalar reader; training/heldout 50/50; baseline full sample",
+  "wall_seconds": 2.9464487498626113
+}

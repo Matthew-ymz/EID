@@ -1,0 +1,51 @@
+{
+  "task": 121,
+  "seed": 20001,
+  "n": 8000,
+  "rho": 0.5,
+  "estimated_copula_rho": 0.5153491394787495,
+  "truth_bits": 1.547378822280678,
+  "baseline": {
+    "rw": 1.532223198763731,
+    "mlp_original": 1.5129646198699043,
+    "true_weight": 1.5408284641660999,
+    "oracle_tm": 1.590116001473939
+  },
+  "reader_results": {
+    "knn": {
+      "ei_bits": 1.5116612656302282,
+      "density_train": 4000,
+      "density_eval": 4000,
+      "marginal_bandwidth": 0.19937758258442806,
+      "residual_bandwidth": 0.06544204784844976,
+      "ess_over_n": 0.5821513523642571,
+      "seconds": 0.02218287531286478
+    },
+    "copula": {
+      "ei_bits": 1.5301880604724027,
+      "density_train": 4000,
+      "density_eval": 4000,
+      "marginal_bandwidth": 0.24433452636318173,
+      "residual_bandwidth": 0.07885399535337123,
+      "assisted_bits": 1.502167690388672,
+      "assisted_note": "experimental score-regression correction; no double-robustness claim",
+      "ess_over_n": 0.2908062006041772,
+      "seconds": 0.04340920876711607
+    },
+    "known_ratio": {
+      "ei_bits": 1.5229218735336998,
+      "density_train": 4000,
+      "density_eval": 4000,
+      "marginal_bandwidth": 0.226450402018443,
+      "residual_bandwidth": 0.07411263104426888,
+      "ess_over_n": 0.3859160116782486,
+      "seconds": 0.023353000171482563
+    }
+  },
+  "unit": "bits",
+  "base_record_sha256": "f151786a1fb56cc10bd8b51583a37aa57280affa5bae0a2c28c151b3b4e53f98",
+  "algorithm_sha256": {
+    "run_compare.py": "6b5020c291792ab4d8f4b89bdef37b6fce943a0209faf9f289f7aee2d2aa4739",
+    "reader.py": "706231019a91daa63a1dfa8d5b85a90049cbb51d58a8e86c6589f62caa1cf81a"
+  }
+}
