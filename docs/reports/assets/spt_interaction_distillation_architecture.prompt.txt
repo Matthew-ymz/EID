@@ -1,0 +1,16 @@
+Create a minimalist wide 16:9 scientific architecture diagram on a pure white background. Clean flat publication figure, crisp thin lines, highly legible sans-serif labels, ample whitespace. Exactly four main boxes; no title, no footer slogan, no equations, no gradients, no shadows, no decorative illustrations, no numeric results.
+
+Upper row labeled "Training":
+Three boxes left to right:
+1. blue-gray box, label on two lines "Frozen teacher" and "Probabilistic predictions".
+2. pale blue-gray box, label on two lines "Shared interventions" and "TM marginalization".
+3. pale orange box, label "SPT decomposition", containing a very simple small binary tree glyph with four leaves, and small text "Node evidence".
+Connect these three boxes with solid thin dark gray right arrows. The first connection means query the frozen teacher under the same independent intervention ensemble and marginalize subsets.
+
+Lower row, with one box centered slightly right, colored pale teal, title "Student" and subtitle "Unary + interaction modules".
+Place an unboxed "Input" to its left and "Prediction" to its right; connect Input -> Student -> Prediction with solid teal arrows, forming an uninterrupted inference path. Below this path put small text "Student-only inference".
+Dashed orange arrow from SPT decomposition down to student, labeled "Node matching".
+Dashed blue-gray arrow from Frozen teacher down and around, to the left upper corner of Student, labeled "Output distillation". Do not cross any other arrows.
+Unboxed short text "True labels" below-left of student, with a short dashed gray arrow to bottom of Student labeled "Task loss".
+Inside Student, below subtitle, small text "Normalize output scores".
+All labels must be exactly as provided, no phantom labels. Training supervision is dashed, data flow is solid. Teacher and true labels are never on the inference path. Use muted blue-gray #56738A, teal #248B87, orange #D88C45, near-black #25313C; very light fills. Clear visual hierarchy. Arrow routing and labels must not overlap boxes or text.
