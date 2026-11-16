@@ -1,0 +1,33 @@
+{
+  "checker4": {
+    "direct_ei_bits": 0.9845233818370314,
+    "mass": 1.0,
+    "absolute_difference_bits": 3.6738036903738447e-06
+  },
+  "step_add": {
+    "direct_ei_bits": 1.3425440117183498,
+    "mass": 1.0,
+    "absolute_difference_bits": 9.831729230747044e-07
+  },
+  "linear_sum": {
+    "direct_ei_bits": 1.4984842864884542,
+    "mass": 0.9999999999999997,
+    "absolute_difference_bits": 4.0478345453287545e-07
+  },
+  "weighted_sin8": {
+    "seed": 51004,
+    "ess": 1581.3340271283473,
+    "direct_ei_bits": 1.5290678846289354,
+    "fast_ei_bits": 1.5290685119295087,
+    "mass": 1.0,
+    "absolute_difference_bits": 6.273005732637671e-07
+  },
+  "weighted_checker4": {
+    "seed": 51004,
+    "ess": 1581.3340271283473,
+    "direct_ei_bits": 0.9724953943842898,
+    "fast_ei_bits": 0.9724969692730021,
+    "mass": 1.0,
+    "absolute_difference_bits": 1.5748887123301358e-06
+  }
+}

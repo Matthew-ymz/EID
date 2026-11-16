@@ -1,0 +1,1333 @@
+{
+  "note": "Unweighted population observation-law diagnostic only; not an additional primary estimator.",
+  "method": "Scrambled Sobol input quadrature, Gaussian noise integrated on a common grid.",
+  "rho": 0.9,
+  "sigma": 0.3,
+  "target_ei_bits": 1.4847710683694564,
+  "grid_step": 0.003,
+  "target_truth_difference_bits": 1.40959187278078e-06,
+  "summary": [
+    {
+      "frequency": 1,
+      "signed_ei_difference_bits": 0.19270143183418104,
+      "scramble_sd_bits": 1.2846684969181891e-07,
+      "resolution_change_bits": 6.282054509920698e-08,
+      "output_total_variation": 0.2318684993578357,
+      "sine_covariance": 0.3647266475361478
+    },
+    {
+      "frequency": 2,
+      "signed_ei_difference_bits": 0.13276688961817468,
+      "scramble_sd_bits": 3.1589122627047324e-07,
+      "resolution_change_bits": 1.0109017682946586e-06,
+      "output_total_variation": 0.10965245242876634,
+      "sine_covariance": 0.16541221903544218
+    },
+    {
+      "frequency": 3,
+      "signed_ei_difference_bits": 0.0786520916829514,
+      "scramble_sd_bits": 1.6013869108087244e-06,
+      "resolution_change_bits": 2.141001501809736e-06,
+      "output_total_variation": 0.05700391317537314,
+      "sine_covariance": 0.08498214467363252
+    },
+    {
+      "frequency": 4,
+      "signed_ei_difference_bits": 0.054465167902021716,
+      "scramble_sd_bits": 1.014926626966283e-06,
+      "resolution_change_bits": 6.758801808781634e-07,
+      "output_total_variation": 0.03800019332872241,
+      "sine_covariance": 0.05616570905562472
+    },
+    {
+      "frequency": 5,
+      "signed_ei_difference_bits": 0.041252887542200356,
+      "scramble_sd_bits": 5.057014923173988e-06,
+      "resolution_change_bits": 7.97503291499746e-06,
+      "output_total_variation": 0.028302896003927006,
+      "sine_covariance": 0.04157560477934345
+    },
+    {
+      "frequency": 6,
+      "signed_ei_difference_bits": 0.03295160975955569,
+      "scramble_sd_bits": 3.6132354124459935e-06,
+      "resolution_change_bits": 1.917548256452628e-05,
+      "output_total_variation": 0.022403355926938925,
+      "sine_covariance": 0.03276014645189604
+    },
+    {
+      "frequency": 7,
+      "signed_ei_difference_bits": 0.02728772400262991,
+      "scramble_sd_bits": 7.053720430566955e-06,
+      "resolution_change_bits": 2.5750865110918397e-05,
+      "output_total_variation": 0.018456113090157725,
+      "sine_covariance": 0.02688395646467756
+    },
+    {
+      "frequency": 8,
+      "signed_ei_difference_bits": 0.023193493580958513,
+      "scramble_sd_bits": 1.0710132352266598e-05,
+      "resolution_change_bits": 1.1022570482022154e-05,
+      "output_total_variation": 0.015635384274722296,
+      "sine_covariance": 0.02270983692408815
+    },
+    {
+      "frequency": 9,
+      "signed_ei_difference_bits": 0.020106160013242447,
+      "scramble_sd_bits": 8.640979932807357e-06,
+      "resolution_change_bits": 1.1783804777565354e-05,
+      "output_total_variation": 0.013523685051806265,
+      "sine_covariance": 0.019594638619040067
+    },
+    {
+      "frequency": 10,
+      "signed_ei_difference_bits": 0.017702734886964944,
+      "scramble_sd_bits": 9.000239906651621e-06,
+      "resolution_change_bits": 1.9057839928449116e-05,
+      "output_total_variation": 0.011890146762400746,
+      "sine_covariance": 0.017194059296323328
+    },
+    {
+      "frequency": 11,
+      "signed_ei_difference_bits": 0.01578343512525565,
+      "scramble_sd_bits": 1.4871916022862732e-05,
+      "resolution_change_bits": 3.098025688830219e-05,
+      "output_total_variation": 0.010588377852419659,
+      "sine_covariance": 0.01528601993614058
+    },
+    {
+      "frequency": 12,
+      "signed_ei_difference_bits": 0.014212175333718213,
+      "scramble_sd_bits": 9.243082522229951e-06,
+      "resolution_change_bits": 1.0988038181725113e-05,
+      "output_total_variation": 0.009527824597645564,
+      "sine_covariance": 0.013733805486422633
+    },
+    {
+      "frequency": 16,
+      "signed_ei_difference_bits": 0.010073250674483947,
+      "scramble_sd_bits": 1.4334213386649291e-05,
+      "resolution_change_bits": 2.0759609820786284e-05,
+      "output_total_variation": 0.0067490982073486255,
+      "sine_covariance": 0.009674222678484395
+    },
+    {
+      "frequency": 24,
+      "signed_ei_difference_bits": 0.006234804706779229,
+      "scramble_sd_bits": 2.3131813360876293e-05,
+      "resolution_change_bits": 2.1558665093068807e-05,
+      "output_total_variation": 0.004174982034630349,
+      "sine_covariance": 0.005959947578153576
+    },
+    {
+      "frequency": 32,
+      "signed_ei_difference_bits": 0.004430666902296043,
+      "scramble_sd_bits": 1.550478757214858e-05,
+      "resolution_change_bits": 7.699231179170152e-05,
+      "output_total_variation": 0.002967697790480606,
+      "sine_covariance": 0.004232215114025438
+    }
+  ],
+  "records": [
+    {
+      "power": 18,
+      "seed": 61000,
+      "frequency": 1,
+      "observational_ei_bits": 1.6774717676714375,
+      "signed_ei_difference_bits": 0.19270069930198108,
+      "output_total_variation": 0.2318700496779444,
+      "sine_covariance": 0.36472716536797395,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 18,
+      "seed": 61000,
+      "frequency": 2,
+      "observational_ei_bits": 1.6175396718831039,
+      "signed_ei_difference_bits": 0.1327686035136475,
+      "output_total_variation": 0.10964833813667112,
+      "sine_covariance": 0.1654159851825115,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 18,
+      "seed": 61000,
+      "frequency": 3,
+      "observational_ei_bits": 1.5634260077691429,
+      "signed_ei_difference_bits": 0.07865493939968649,
+      "output_total_variation": 0.05700483685443722,
+      "sine_covariance": 0.08498605117683468,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 18,
+      "seed": 61000,
+      "frequency": 4,
+      "observational_ei_bits": 1.539241360399353,
+      "signed_ei_difference_bits": 0.05447029202989673,
+      "output_total_variation": 0.03800755234019618,
+      "sine_covariance": 0.05616177791752422,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 18,
+      "seed": 61000,
+      "frequency": 5,
+      "observational_ei_bits": 1.5260220448025008,
+      "signed_ei_difference_bits": 0.04125097643304443,
+      "output_total_variation": 0.02831032621533419,
+      "sine_covariance": 0.04158415254422919,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 18,
+      "seed": 61000,
+      "frequency": 6,
+      "observational_ei_bits": 1.5176873008933984,
+      "signed_ei_difference_bits": 0.032916232523942046,
+      "output_total_variation": 0.022386267333175017,
+      "sine_covariance": 0.032728097180829946,
+      "normalization_error": 1.1102230246251565e-16
+    },
+    {
+      "power": 18,
+      "seed": 61000,
+      "frequency": 7,
+      "observational_ei_bits": 1.5120912428369968,
+      "signed_ei_difference_bits": 0.027320174467540426,
+      "output_total_variation": 0.018470912406101433,
+      "sine_covariance": 0.02692088942285035,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 18,
+      "seed": 61000,
+      "frequency": 8,
+      "observational_ei_bits": 1.5079729906733887,
+      "signed_ei_difference_bits": 0.023201922303932365,
+      "output_total_variation": 0.015636773001923534,
+      "sine_covariance": 0.02269746790955627,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 18,
+      "seed": 61000,
+      "frequency": 9,
+      "observational_ei_bits": 1.504823184707354,
+      "signed_ei_difference_bits": 0.02005211633789772,
+      "output_total_variation": 0.013486119847009224,
+      "sine_covariance": 0.01957287876334179,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 18,
+      "seed": 61000,
+      "frequency": 10,
+      "observational_ei_bits": 1.502533922139736,
+      "signed_ei_difference_bits": 0.01776285377027964,
+      "output_total_variation": 0.011890169239716964,
+      "sine_covariance": 0.017192333167432638,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 18,
+      "seed": 61000,
+      "frequency": 11,
+      "observational_ei_bits": 1.5005710742344431,
+      "signed_ei_difference_bits": 0.015800005864986755,
+      "output_total_variation": 0.010567381560302472,
+      "sine_covariance": 0.015303427788974491,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 18,
+      "seed": 61000,
+      "frequency": 12,
+      "observational_ei_bits": 1.4989646762011206,
+      "signed_ei_difference_bits": 0.014193607831664234,
+      "output_total_variation": 0.00950035124494575,
+      "sine_covariance": 0.013730840412764012,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 18,
+      "seed": 61000,
+      "frequency": 16,
+      "observational_ei_bits": 1.4948428785750145,
+      "signed_ei_difference_bits": 0.01007181020555814,
+      "output_total_variation": 0.006781043505432943,
+      "sine_covariance": 0.009644479938094207,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 18,
+      "seed": 61000,
+      "frequency": 24,
+      "observational_ei_bits": 1.4911327998153856,
+      "signed_ei_difference_bits": 0.00636173144592922,
+      "output_total_variation": 0.0042546923720441655,
+      "sine_covariance": 0.006011881455386477,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 18,
+      "seed": 61000,
+      "frequency": 32,
+      "observational_ei_bits": 1.4891352709991772,
+      "signed_ei_difference_bits": 0.004364202629720815,
+      "output_total_variation": 0.0029161292316202845,
+      "sine_covariance": 0.004352104043784782,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 18,
+      "seed": 61001,
+      "frequency": 1,
+      "observational_ei_bits": 1.6774729559943122,
+      "signed_ei_difference_bits": 0.19270188762485585,
+      "output_total_variation": 0.2318676219368395,
+      "sine_covariance": 0.3647269588409714,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 18,
+      "seed": 61001,
+      "frequency": 2,
+      "observational_ei_bits": 1.6175387176522231,
+      "signed_ei_difference_bits": 0.13276764928276674,
+      "output_total_variation": 0.10965606114537355,
+      "sine_covariance": 0.16541752911061267,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 18,
+      "seed": 61001,
+      "frequency": 3,
+      "observational_ei_bits": 1.563418867283043,
+      "signed_ei_difference_bits": 0.07864779891358653,
+      "output_total_variation": 0.05699971016837421,
+      "sine_covariance": 0.08497763889446541,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 18,
+      "seed": 61001,
+      "frequency": 4,
+      "observational_ei_bits": 1.539239068041214,
+      "signed_ei_difference_bits": 0.05446799967175764,
+      "output_total_variation": 0.038011604659670156,
+      "sine_covariance": 0.05616651482604226,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 18,
+      "seed": 61001,
+      "frequency": 5,
+      "observational_ei_bits": 1.5260285590746192,
+      "signed_ei_difference_bits": 0.041257490705162825,
+      "output_total_variation": 0.02831260670418296,
+      "sine_covariance": 0.041588899107280745,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 18,
+      "seed": 61001,
+      "frequency": 6,
+      "observational_ei_bits": 1.517691589520707,
+      "signed_ei_difference_bits": 0.03292052115125066,
+      "output_total_variation": 0.022382479152649307,
+      "sine_covariance": 0.03274079622921579,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 18,
+      "seed": 61001,
+      "frequency": 7,
+      "observational_ei_bits": 1.5120662849203226,
+      "signed_ei_difference_bits": 0.027295216550866197,
+      "output_total_variation": 0.018460335101283608,
+      "sine_covariance": 0.026894778881065534,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 18,
+      "seed": 61001,
+      "frequency": 8,
+      "observational_ei_bits": 1.5079785941258639,
+      "signed_ei_difference_bits": 0.0232075257564075,
+      "output_total_variation": 0.015644445048256257,
+      "sine_covariance": 0.02272393279230824,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 18,
+      "seed": 61001,
+      "frequency": 9,
+      "observational_ei_bits": 1.504867672856178,
+      "signed_ei_difference_bits": 0.02009660448672168,
+      "output_total_variation": 0.013515885135820327,
+      "sine_covariance": 0.019578104458015198,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 18,
+      "seed": 61001,
+      "frequency": 10,
+      "observational_ei_bits": 1.5024852978530936,
+      "signed_ei_difference_bits": 0.01771422948363721,
+      "output_total_variation": 0.011891623450575138,
+      "sine_covariance": 0.017198467260552068,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 18,
+      "seed": 61001,
+      "frequency": 11,
+      "observational_ei_bits": 1.5005130363228303,
+      "signed_ei_difference_bits": 0.015741967953373903,
+      "output_total_variation": 0.010560654657044387,
+      "sine_covariance": 0.015254475853666722,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 18,
+      "seed": 61001,
+      "frequency": 12,
+      "observational_ei_bits": 1.4989421035901591,
+      "signed_ei_difference_bits": 0.014171035220702732,
+      "output_total_variation": 0.009492040008508427,
+      "sine_covariance": 0.013726466035475348,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 18,
+      "seed": 61001,
+      "frequency": 16,
+      "observational_ei_bits": 1.494829543823837,
+      "signed_ei_difference_bits": 0.010058475454380655,
+      "output_total_variation": 0.006801142090481541,
+      "sine_covariance": 0.009679509877075007,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 18,
+      "seed": 61001,
+      "frequency": 24,
+      "observational_ei_bits": 1.49100004036699,
+      "signed_ei_difference_bits": 0.006228971997533694,
+      "output_total_variation": 0.004143788130117912,
+      "sine_covariance": 0.006001233410960332,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 18,
+      "seed": 61001,
+      "frequency": 32,
+      "observational_ei_bits": 1.4893091139371577,
+      "signed_ei_difference_bits": 0.004538045567701321,
+      "output_total_variation": 0.0029997164774748725,
+      "sine_covariance": 0.004297908807926407,
+      "normalization_error": 1.1102230246251565e-16
+    },
+    {
+      "power": 18,
+      "seed": 61002,
+      "frequency": 1,
+      "observational_ei_bits": 1.6774726379361717,
+      "signed_ei_difference_bits": 0.19270156956671536,
+      "output_total_variation": 0.2318671227996168,
+      "sine_covariance": 0.3647269063350039,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 18,
+      "seed": 61002,
+      "frequency": 2,
+      "observational_ei_bits": 1.6175340805490517,
+      "signed_ei_difference_bits": 0.1327630121795953,
+      "output_total_variation": 0.10965650671862576,
+      "sine_covariance": 0.16540980559129298,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 18,
+      "seed": 61002,
+      "frequency": 3,
+      "observational_ei_bits": 1.563436046265099,
+      "signed_ei_difference_bits": 0.07866497789564253,
+      "output_total_variation": 0.0570170767454066,
+      "sine_covariance": 0.08499687201203937,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 18,
+      "seed": 61002,
+      "frequency": 4,
+      "observational_ei_bits": 1.539234493106876,
+      "signed_ei_difference_bits": 0.05446342473741961,
+      "output_total_variation": 0.03799575950555308,
+      "sine_covariance": 0.05615576660208018,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 18,
+      "seed": 61002,
+      "frequency": 5,
+      "observational_ei_bits": 1.5260432271971973,
+      "signed_ei_difference_bits": 0.041272158827740935,
+      "output_total_variation": 0.028294975542892356,
+      "sine_covariance": 0.041576894607754586,
+      "normalization_error": 1.1102230246251565e-16
+    },
+    {
+      "power": 18,
+      "seed": 61002,
+      "frequency": 6,
+      "observational_ei_bits": 1.5176930774377884,
+      "signed_ei_difference_bits": 0.03292200906833198,
+      "output_total_variation": 0.02240119928841177,
+      "sine_covariance": 0.03274726510338817,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 18,
+      "seed": 61002,
+      "frequency": 7,
+      "observational_ei_bits": 1.512118759083095,
+      "signed_ei_difference_bits": 0.027347690713638517,
+      "output_total_variation": 0.018493552882617302,
+      "sine_covariance": 0.026925481500210457,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 18,
+      "seed": 61002,
+      "frequency": 8,
+      "observational_ei_bits": 1.507983717446553,
+      "signed_ei_difference_bits": 0.023212649077096525,
+      "output_total_variation": 0.0156539604667949,
+      "sine_covariance": 0.02273011867869913,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 18,
+      "seed": 61002,
+      "frequency": 9,
+      "observational_ei_bits": 1.504899962325329,
+      "signed_ei_difference_bits": 0.020128893955872584,
+      "output_total_variation": 0.013539969308454244,
+      "sine_covariance": 0.019625620953099648,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 18,
+      "seed": 61002,
+      "frequency": 10,
+      "observational_ei_bits": 1.5024591608917464,
+      "signed_ei_difference_bits": 0.017688092522289978,
+      "output_total_variation": 0.011891018541538931,
+      "sine_covariance": 0.017161682864819224,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 18,
+      "seed": 61002,
+      "frequency": 11,
+      "observational_ei_bits": 1.5005193247399193,
+      "signed_ei_difference_bits": 0.015748256370462954,
+      "output_total_variation": 0.010593871852309608,
+      "sine_covariance": 0.015280084433416668,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 18,
+      "seed": 61002,
+      "frequency": 12,
+      "observational_ei_bits": 1.4990638744967695,
+      "signed_ei_difference_bits": 0.014292806127313096,
+      "output_total_variation": 0.00957022009543213,
+      "sine_covariance": 0.0137769871886823,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 18,
+      "seed": 61002,
+      "frequency": 16,
+      "observational_ei_bits": 1.4948852353870015,
+      "signed_ei_difference_bits": 0.010114167017545084,
+      "output_total_variation": 0.006826490126549823,
+      "sine_covariance": 0.00966478404287474,
+      "normalization_error": 1.1102230246251565e-16
+    },
+    {
+      "power": 18,
+      "seed": 61002,
+      "frequency": 24,
+      "observational_ei_bits": 1.4911145185871202,
+      "signed_ei_difference_bits": 0.006343450217663804,
+      "output_total_variation": 0.004303015470027406,
+      "sine_covariance": 0.0060670879897490775,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 18,
+      "seed": 61002,
+      "frequency": 32,
+      "observational_ei_bits": 1.4894120409781235,
+      "signed_ei_difference_bits": 0.004640972608667138,
+      "output_total_variation": 0.003078450489872802,
+      "sine_covariance": 0.004359150786293277,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 18,
+      "seed": 61003,
+      "frequency": 1,
+      "observational_ei_bits": 1.6774728904948086,
+      "signed_ei_difference_bits": 0.19270182212535225,
+      "output_total_variation": 0.23186757036104405,
+      "sine_covariance": 0.364727355498513,
+      "normalization_error": 2.220446049250313e-16
+    },
+    {
+      "power": 18,
+      "seed": 61003,
+      "frequency": 2,
+      "observational_ei_bits": 1.6175434054732187,
+      "signed_ei_difference_bits": 0.13277233710376235,
+      "output_total_variation": 0.10965801790217657,
+      "sine_covariance": 0.16541696516205,
+      "normalization_error": 1.1102230246251565e-16
+    },
+    {
+      "power": 18,
+      "seed": 61003,
+      "frequency": 3,
+      "observational_ei_bits": 1.5634202828983537,
+      "signed_ei_difference_bits": 0.07864921452889728,
+      "output_total_variation": 0.05701178844701826,
+      "sine_covariance": 0.08498350809169071,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 18,
+      "seed": 61003,
+      "frequency": 4,
+      "observational_ei_bits": 1.5392327270591928,
+      "signed_ei_difference_bits": 0.0544616586897364,
+      "output_total_variation": 0.0379957392311363,
+      "sine_covariance": 0.056173684042989856,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 18,
+      "seed": 61003,
+      "frequency": 5,
+      "observational_ei_bits": 1.5260338927039696,
+      "signed_ei_difference_bits": 0.041262824334513226,
+      "output_total_variation": 0.028312696276523892,
+      "sine_covariance": 0.041574173710624024,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 18,
+      "seed": 61003,
+      "frequency": 6,
+      "observational_ei_bits": 1.5177420427338963,
+      "signed_ei_difference_bits": 0.032970974364439964,
+      "output_total_variation": 0.022425420096530993,
+      "sine_covariance": 0.03278043936227165,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 18,
+      "seed": 61003,
+      "frequency": 7,
+      "observational_ei_bits": 1.5120618861083746,
+      "signed_ei_difference_bits": 0.02729081773891817,
+      "output_total_variation": 0.018435567608335868,
+      "sine_covariance": 0.026875602482860392,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 18,
+      "seed": 61003,
+      "frequency": 8,
+      "observational_ei_bits": 1.5079670358377821,
+      "signed_ei_difference_bits": 0.02319596746832575,
+      "output_total_variation": 0.015645229730100484,
+      "sine_covariance": 0.022718435213604577,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 18,
+      "seed": 61003,
+      "frequency": 9,
+      "observational_ei_bits": 1.504870958422824,
+      "signed_ei_difference_bits": 0.020099890053367542,
+      "output_total_variation": 0.013515759899656489,
+      "sine_covariance": 0.01958463031748788,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 18,
+      "seed": 61003,
+      "frequency": 10,
+      "observational_ei_bits": 1.5024930635008231,
+      "signed_ei_difference_bits": 0.01772199513136674,
+      "output_total_variation": 0.011902191713955297,
+      "sine_covariance": 0.01722239809497402,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 18,
+      "seed": 61003,
+      "frequency": 11,
+      "observational_ei_bits": 1.5004906576541022,
+      "signed_ei_difference_bits": 0.015719589284645785,
+      "output_total_variation": 0.010509785312717275,
+      "sine_covariance": 0.015255246725644113,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 18,
+      "seed": 61003,
+      "frequency": 12,
+      "observational_ei_bits": 1.499006272677376,
+      "signed_ei_difference_bits": 0.014235204307919691,
+      "output_total_variation": 0.00954549391109357,
+      "sine_covariance": 0.013720612422577966,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 18,
+      "seed": 61003,
+      "frequency": 16,
+      "observational_ei_bits": 1.4949026568291914,
+      "signed_ei_difference_bits": 0.010131588459735053,
+      "output_total_variation": 0.006803814105351363,
+      "sine_covariance": 0.009740605300470315,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 18,
+      "seed": 61003,
+      "frequency": 24,
+      "observational_ei_bits": 1.4908623681958189,
+      "signed_ei_difference_bits": 0.006091299826362473,
+      "output_total_variation": 0.004174623815839439,
+      "sine_covariance": 0.0059575623609175515,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 18,
+      "seed": 61003,
+      "frequency": 32,
+      "observational_ei_bits": 1.489258484419718,
+      "signed_ei_difference_bits": 0.0044874160502617055,
+      "output_total_variation": 0.002916900355025274,
+      "sine_covariance": 0.004263542089031012,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 20,
+      "seed": 61000,
+      "frequency": 1,
+      "observational_ei_bits": 1.6774726250008969,
+      "signed_ei_difference_bits": 0.1927015566314405,
+      "output_total_variation": 0.23186840573814893,
+      "sine_covariance": 0.36472681783440924,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 20,
+      "seed": 61000,
+      "frequency": 2,
+      "observational_ei_bits": 1.617537870061853,
+      "signed_ei_difference_bits": 0.13276680169239663,
+      "output_total_variation": 0.1096513605020368,
+      "sine_covariance": 0.16541227927220398,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 20,
+      "seed": 61000,
+      "frequency": 3,
+      "observational_ei_bits": 1.563422544811086,
+      "signed_ei_difference_bits": 0.07865147644162951,
+      "output_total_variation": 0.0570037149784933,
+      "sine_covariance": 0.08498013856789272,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 20,
+      "seed": 61000,
+      "frequency": 4,
+      "observational_ei_bits": 1.5392356085841599,
+      "signed_ei_difference_bits": 0.05446454021470348,
+      "output_total_variation": 0.038000408767115704,
+      "sine_covariance": 0.05616642127824457,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 20,
+      "seed": 61000,
+      "frequency": 5,
+      "observational_ei_bits": 1.526022105912706,
+      "signed_ei_difference_bits": 0.04125103754324955,
+      "output_total_variation": 0.028301478093141708,
+      "sine_covariance": 0.04157443851971762,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 20,
+      "seed": 61000,
+      "frequency": 6,
+      "observational_ei_bits": 1.517718785049537,
+      "signed_ei_difference_bits": 0.032947716680080674,
+      "output_total_variation": 0.0224012860108256,
+      "sine_covariance": 0.03275789278532812,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 20,
+      "seed": 61000,
+      "frequency": 7,
+      "observational_ei_bits": 1.5120581293310364,
+      "signed_ei_difference_bits": 0.027287060961580067,
+      "output_total_variation": 0.018456390702066137,
+      "sine_covariance": 0.026882760417680382,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 20,
+      "seed": 61000,
+      "frequency": 8,
+      "observational_ei_bits": 1.5079666270216594,
+      "signed_ei_difference_bits": 0.02319555865220302,
+      "output_total_variation": 0.015633214892227115,
+      "sine_covariance": 0.02271056536354527,
+      "normalization_error": 1.1102230246251565e-16
+    },
+    {
+      "power": 20,
+      "seed": 61000,
+      "frequency": 9,
+      "observational_ei_bits": 1.5048694088032202,
+      "signed_ei_difference_bits": 0.020098340433763795,
+      "output_total_variation": 0.013525149852587924,
+      "sine_covariance": 0.019592428060078524,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 20,
+      "seed": 61000,
+      "frequency": 10,
+      "observational_ei_bits": 1.5024743750302274,
+      "signed_ei_difference_bits": 0.017703306660771023,
+      "output_total_variation": 0.01188993367295562,
+      "sine_covariance": 0.01719775622735741,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 20,
+      "seed": 61000,
+      "frequency": 11,
+      "observational_ei_bits": 1.5005423954915755,
+      "signed_ei_difference_bits": 0.01577132712211915,
+      "output_total_variation": 0.010581978015069235,
+      "sine_covariance": 0.015277947439513603,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 20,
+      "seed": 61000,
+      "frequency": 12,
+      "observational_ei_bits": 1.4989917846849388,
+      "signed_ei_difference_bits": 0.014220716315482385,
+      "output_total_variation": 0.009531543020773504,
+      "sine_covariance": 0.013739612450635107,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 20,
+      "seed": 61000,
+      "frequency": 16,
+      "observational_ei_bits": 1.4948246726822305,
+      "signed_ei_difference_bits": 0.010053604312774134,
+      "output_total_variation": 0.006733559686271696,
+      "sine_covariance": 0.00966084882956097,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 20,
+      "seed": 61000,
+      "frequency": 24,
+      "observational_ei_bits": 1.4910077322014856,
+      "signed_ei_difference_bits": 0.0062366638320292545,
+      "output_total_variation": 0.004206055291523296,
+      "sine_covariance": 0.005963127127594218,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 20,
+      "seed": 61000,
+      "frequency": 32,
+      "observational_ei_bits": 1.4891899563495292,
+      "signed_ei_difference_bits": 0.004418887980072839,
+      "output_total_variation": 0.002955410474331263,
+      "sine_covariance": 0.004224060557711952,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 20,
+      "seed": 61001,
+      "frequency": 1,
+      "observational_ei_bits": 1.6774724108190417,
+      "signed_ei_difference_bits": 0.19270134244958537,
+      "output_total_variation": 0.23186856812414408,
+      "sine_covariance": 0.3647264947257043,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 20,
+      "seed": 61001,
+      "frequency": 2,
+      "observational_ei_bits": 1.6175375575620348,
+      "signed_ei_difference_bits": 0.13276648919257839,
+      "output_total_variation": 0.10965205426701484,
+      "sine_covariance": 0.1654115774185036,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 20,
+      "seed": 61001,
+      "frequency": 3,
+      "observational_ei_bits": 1.5634255504629648,
+      "signed_ei_difference_bits": 0.07865448209350845,
+      "output_total_variation": 0.0570040969437513,
+      "sine_covariance": 0.08498387998129442,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 20,
+      "seed": 61001,
+      "frequency": 4,
+      "observational_ei_bits": 1.5392358791590317,
+      "signed_ei_difference_bits": 0.054464810789575324,
+      "output_total_variation": 0.038000188698655915,
+      "sine_covariance": 0.05616555522869747,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 20,
+      "seed": 61001,
+      "frequency": 5,
+      "observational_ei_bits": 1.5260177226481753,
+      "signed_ei_difference_bits": 0.041246654278718875,
+      "output_total_variation": 0.02830042875748814,
+      "sine_covariance": 0.041572564928821575,
+      "normalization_error": 1.1102230246251565e-16
+    },
+    {
+      "power": 20,
+      "seed": 61001,
+      "frequency": 6,
+      "observational_ei_bits": 1.517723209485937,
+      "signed_ei_difference_bits": 0.03295214111648059,
+      "output_total_variation": 0.022405175525401992,
+      "sine_covariance": 0.03275945784360827,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 20,
+      "seed": 61001,
+      "frequency": 7,
+      "observational_ei_bits": 1.5120535948259073,
+      "signed_ei_difference_bits": 0.027282526456450906,
+      "output_total_variation": 0.018454230288857468,
+      "sine_covariance": 0.02688146395126697,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 20,
+      "seed": 61001,
+      "frequency": 8,
+      "observational_ei_bits": 1.5079694400836232,
+      "signed_ei_difference_bits": 0.023198371714166832,
+      "output_total_variation": 0.015635225252968378,
+      "sine_covariance": 0.022714166770059305,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 20,
+      "seed": 61001,
+      "frequency": 9,
+      "observational_ei_bits": 1.5048708220903482,
+      "signed_ei_difference_bits": 0.02009975372089179,
+      "output_total_variation": 0.013521018312827078,
+      "sine_covariance": 0.01958914413446395,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 20,
+      "seed": 61001,
+      "frequency": 10,
+      "observational_ei_bits": 1.502478881057365,
+      "signed_ei_difference_bits": 0.017707812687908664,
+      "output_total_variation": 0.011887643448671676,
+      "sine_covariance": 0.017194798513623356,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 20,
+      "seed": 61001,
+      "frequency": 11,
+      "observational_ei_bits": 1.5005667513690941,
+      "signed_ei_difference_bits": 0.01579568299963774,
+      "output_total_variation": 0.010593062008501507,
+      "sine_covariance": 0.015294546061975849,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 20,
+      "seed": 61001,
+      "frequency": 12,
+      "observational_ei_bits": 1.4989795344788657,
+      "signed_ei_difference_bits": 0.01420846610940929,
+      "output_total_variation": 0.009525630665517638,
+      "sine_covariance": 0.013729210152459979,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 20,
+      "seed": 61001,
+      "frequency": 16,
+      "observational_ei_bits": 1.4948557629802817,
+      "signed_ei_difference_bits": 0.010084694610825284,
+      "output_total_variation": 0.006764278821227576,
+      "sine_covariance": 0.009686292903408809,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 20,
+      "seed": 61001,
+      "frequency": 24,
+      "observational_ei_bits": 1.4910314023403528,
+      "signed_ei_difference_bits": 0.006260333970896426,
+      "output_total_variation": 0.004180897820452528,
+      "sine_covariance": 0.0059787648592301255,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 20,
+      "seed": 61001,
+      "frequency": 32,
+      "observational_ei_bits": 1.489222063168772,
+      "signed_ei_difference_bits": 0.004450994799315655,
+      "output_total_variation": 0.002976795772365282,
+      "sine_covariance": 0.004248880362280082,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 20,
+      "seed": 61002,
+      "frequency": 1,
+      "observational_ei_bits": 1.6774725950144245,
+      "signed_ei_difference_bits": 0.1927015266449681,
+      "output_total_variation": 0.23186831206451014,
+      "sine_covariance": 0.3647265307822433,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 20,
+      "seed": 61002,
+      "frequency": 2,
+      "observational_ei_bits": 1.6175382797734577,
+      "signed_ei_difference_bits": 0.13276721140400127,
+      "output_total_variation": 0.10965383379388365,
+      "sine_covariance": 0.1654124955278528,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 20,
+      "seed": 61002,
+      "frequency": 3,
+      "observational_ei_bits": 1.563422160390379,
+      "signed_ei_difference_bits": 0.07865109202092269,
+      "output_total_variation": 0.057003715300595434,
+      "sine_covariance": 0.0849823428215014,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 20,
+      "seed": 61002,
+      "frequency": 4,
+      "observational_ei_bits": 1.5392377494044835,
+      "signed_ei_difference_bits": 0.054466681035027165,
+      "output_total_variation": 0.03800101748412971,
+      "sine_covariance": 0.05616602148674453,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 20,
+      "seed": 61002,
+      "frequency": 5,
+      "observational_ei_bits": 1.5260270555863247,
+      "signed_ei_difference_bits": 0.041255987216868295,
+      "output_total_variation": 0.028303160605490454,
+      "sine_covariance": 0.0415760770392547,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 20,
+      "seed": 61002,
+      "frequency": 6,
+      "observational_ei_bits": 1.5177273654344663,
+      "signed_ei_difference_bits": 0.03295629706500991,
+      "output_total_variation": 0.022407729096740714,
+      "sine_covariance": 0.032765391167834175,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 20,
+      "seed": 61002,
+      "frequency": 7,
+      "observational_ei_bits": 1.5120544894933439,
+      "signed_ei_difference_bits": 0.027283421123887486,
+      "output_total_variation": 0.01845296622991062,
+      "sine_covariance": 0.026878702054352242,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 20,
+      "seed": 61002,
+      "frequency": 8,
+      "observational_ei_bits": 1.507973172484964,
+      "signed_ei_difference_bits": 0.023202104115507716,
+      "output_total_variation": 0.01564791102691366,
+      "sine_covariance": 0.02271736125350198,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 20,
+      "seed": 61002,
+      "frequency": 9,
+      "observational_ei_bits": 1.5048811299728644,
+      "signed_ei_difference_bits": 0.020110061603408003,
+      "output_total_variation": 0.013524687002567629,
+      "sine_covariance": 0.019596209796216704,
+      "normalization_error": 1.1102230246251565e-16
+    },
+    {
+      "power": 20,
+      "seed": 61002,
+      "frequency": 10,
+      "observational_ei_bits": 1.5024609549187773,
+      "signed_ei_difference_bits": 0.01768988654932091,
+      "output_total_variation": 0.011891033575165135,
+      "sine_covariance": 0.01719307090848727,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 20,
+      "seed": 61002,
+      "frequency": 11,
+      "observational_ei_bits": 1.5005408892298375,
+      "signed_ei_difference_bits": 0.015769820860381145,
+      "output_total_variation": 0.010582103306808492,
+      "sine_covariance": 0.015280701927863882,
+      "normalization_error": 1.1102230246251565e-16
+    },
+    {
+      "power": 20,
+      "seed": 61002,
+      "frequency": 12,
+      "observational_ei_bits": 1.4989897138828818,
+      "signed_ei_difference_bits": 0.014218645513425443,
+      "output_total_variation": 0.009530441585524895,
+      "sine_covariance": 0.013742858380348442,
+      "normalization_error": 1.1102230246251565e-16
+    },
+    {
+      "power": 20,
+      "seed": 61002,
+      "frequency": 16,
+      "observational_ei_bits": 1.4948541572384906,
+      "signed_ei_difference_bits": 0.010083088869034196,
+      "output_total_variation": 0.006747685065726711,
+      "sine_covariance": 0.009676600825719774,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 20,
+      "seed": 61002,
+      "frequency": 24,
+      "observational_ei_bits": 1.4910091344228138,
+      "signed_ei_difference_bits": 0.006238066053357416,
+      "output_total_variation": 0.00415434169547742,
+      "sine_covariance": 0.005940914722469466,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 20,
+      "seed": 61002,
+      "frequency": 32,
+      "observational_ei_bits": 1.4892056059185446,
+      "signed_ei_difference_bits": 0.00443453754908818,
+      "output_total_variation": 0.002965706098498151,
+      "sine_covariance": 0.004242949440147762,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 20,
+      "seed": 61003,
+      "frequency": 1,
+      "observational_ei_bits": 1.6774723699801866,
+      "signed_ei_difference_bits": 0.19270130161073018,
+      "output_total_variation": 0.23186871150453967,
+      "sine_covariance": 0.36472674680223427,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 20,
+      "seed": 61003,
+      "frequency": 2,
+      "observational_ei_bits": 1.6175381245531788,
+      "signed_ei_difference_bits": 0.13276705618372242,
+      "output_total_variation": 0.10965256115213004,
+      "sine_covariance": 0.1654125239232083,
+      "normalization_error": 2.220446049250313e-16
+    },
+    {
+      "power": 20,
+      "seed": 61003,
+      "frequency": 3,
+      "observational_ei_bits": 1.5634223845452013,
+      "signed_ei_difference_bits": 0.07865131617574495,
+      "output_total_variation": 0.05700412547865256,
+      "sine_covariance": 0.08498221732384152,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 20,
+      "seed": 61003,
+      "frequency": 4,
+      "observational_ei_bits": 1.5392357079382373,
+      "signed_ei_difference_bits": 0.05446463956878089,
+      "output_total_variation": 0.037999158364988336,
+      "sine_covariance": 0.056164838228812304,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 20,
+      "seed": 61003,
+      "frequency": 5,
+      "observational_ei_bits": 1.526028939499421,
+      "signed_ei_difference_bits": 0.04125787112996471,
+      "output_total_variation": 0.028306516559587706,
+      "sine_covariance": 0.0415793386295799,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 20,
+      "seed": 61003,
+      "frequency": 6,
+      "observational_ei_bits": 1.517721352546108,
+      "signed_ei_difference_bits": 0.03295028417665158,
+      "output_total_variation": 0.02239923307478739,
+      "sine_covariance": 0.03275784401081357,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 20,
+      "seed": 61003,
+      "frequency": 7,
+      "observational_ei_bits": 1.5120689558380576,
+      "signed_ei_difference_bits": 0.02729788746860118,
+      "output_total_variation": 0.018460865139796678,
+      "sine_covariance": 0.02689289943541065,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 20,
+      "seed": 61003,
+      "frequency": 8,
+      "observational_ei_bits": 1.5079490082114129,
+      "signed_ei_difference_bits": 0.023177939841956485,
+      "output_total_variation": 0.01562518592678004,
+      "sine_covariance": 0.022697254309246052,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 20,
+      "seed": 61003,
+      "frequency": 9,
+      "observational_ei_bits": 1.5048875526643626,
+      "signed_ei_difference_bits": 0.0201164842949062,
+      "output_total_variation": 0.013523885039242428,
+      "sine_covariance": 0.01960077248540108,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 20,
+      "seed": 61003,
+      "frequency": 10,
+      "observational_ei_bits": 1.5024810020193156,
+      "signed_ei_difference_bits": 0.017709933649859178,
+      "output_total_variation": 0.01189197635281055,
+      "sine_covariance": 0.017190611535825275,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 20,
+      "seed": 61003,
+      "frequency": 11,
+      "observational_ei_bits": 1.500567977888341,
+      "signed_ei_difference_bits": 0.015796909518884572,
+      "output_total_variation": 0.010596368079299402,
+      "sine_covariance": 0.015290884315208978,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 20,
+      "seed": 61003,
+      "frequency": 12,
+      "observational_ei_bits": 1.4989719417660121,
+      "signed_ei_difference_bits": 0.014200873396555735,
+      "output_total_variation": 0.009523683118766219,
+      "sine_covariance": 0.013723540962247007,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 20,
+      "seed": 61003,
+      "frequency": 16,
+      "observational_ei_bits": 1.4948426832747586,
+      "signed_ei_difference_bits": 0.010071614905302173,
+      "output_total_variation": 0.006750869256168521,
+      "sine_covariance": 0.009673148155248027,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 20,
+      "seed": 61003,
+      "frequency": 24,
+      "observational_ei_bits": 1.4909752233402902,
+      "signed_ei_difference_bits": 0.0062041549708338195,
+      "output_total_variation": 0.0041586333310681504,
+      "sine_covariance": 0.005956983603320497,
+      "normalization_error": 0.0
+    },
+    {
+      "power": 20,
+      "seed": 61003,
+      "frequency": 32,
+      "observational_ei_bits": 1.4891893156501639,
+      "signed_ei_difference_bits": 0.004418247280707499,
+      "output_total_variation": 0.002972878816727727,
+      "sine_covariance": 0.004212970095961953,
+      "normalization_error": 2.220446049250313e-16
+    }
+  ]
+}
