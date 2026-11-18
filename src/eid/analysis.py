@@ -12,7 +12,7 @@ import numpy as np
 
 from .discrete import _validate_system_tpm, discrete_effective_information
 from .estimators.analytic import dynamics_jacobian, linear_gaussian_ei
-from .estimators.api import check_intervention, sample_evaluator
+from .estimators.api import check_intervention, intervention_metadata, sample_evaluator
 from .estimators.api import source_groups as _source_groups
 from .estimators.core import EstimatorConfig, covariance, json_safe, resolve_config, samples
 from .interventions import IndependentEmpirical, IndependentGaussian, UniformBox
@@ -420,7 +420,7 @@ def analyze_samples(
     x,
     y,
     *,
-    intervention,
+    intervention=None,
     syn_tolerance: float,
     estimator: str | EstimatorConfig = "tm_polynomial",
     estimator_options=None,
@@ -441,10 +441,12 @@ def analyze_samples(
     partition raw input coordinates into independent players; source_transforms
     act on each player separately. Targets, samples and fitting split stay fixed.
 
-    With estimator="rw_ei", supply the full-source intervention-to-observation
-    density ratio as sample_weight and explicitly set assume_identified=True in
-    estimator_options. Every subset uses the same weights and target. Estimated
-    weights do not guarantee independence, support coverage, or nonnegative Syn.
+    With estimator="rw_ei", the toolbox estimates one full-source density ratio
+    and reuses it for every subset. If intervention is omitted, the target is
+    the product of the observed source-block marginals. Causal interpretation
+    requires support coverage and an identified interventional response. The
+    sample_weight override requires a declared intervention and
+    assume_identified=True in estimator_options.
     """
     _analysis_options(unit, syn_tolerance, exact_max_size, search)
     config = resolve_config(estimator, estimator_options)
@@ -454,7 +456,9 @@ def analyze_samples(
     if source_groups is None:
         source_groups = getattr(intervention, "source_groups", None)
     groups = _source_groups(x.shape[1], source_groups)
-    check_intervention(intervention, x.shape[1], groups)
+    is_reweighted = config.method == "rw_ei"
+    if intervention is not None or not is_reweighted:
+        check_intervention(intervention, x.shape[1], groups)
     source_indices = _indices(sources, len(groups), "sources")
     target_indices = _indices(targets, y.shape[1], "targets")
     evaluator, detail = sample_evaluator(
@@ -468,11 +472,10 @@ def analyze_samples(
         seed=seed,
         source_transforms=source_transforms,
     )
-    is_reweighted = config.method == "rw_ei"
     options = {k: v for k, v in config.options.items() if not is_reweighted or k != "sample_weight"}
     metadata = {
         "system_kind": "reweighted-observations" if is_reweighted else "intervention-samples",
-        **intervention.metadata(),
+        **intervention_metadata(intervention),
         "source_dimension": x.shape[1],
         "target_dimension": y.shape[1],
         "sample_count": len(x),

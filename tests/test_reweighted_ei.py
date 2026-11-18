@@ -63,6 +63,60 @@ def test_known_density_ratio_recovers_joint_singleton_and_syn(observational_chan
     assert scaled.value == pytest.approx(result.ei / np.log(2), abs=1e-12)
 
 
+@pytest.mark.parametrize("declare_intervention", [False, True])
+def test_automatic_density_ratio_recovers_ei_and_spt(observational_channel, declare_intervention):
+    x, y, prior, _ = observational_channel
+    kwargs = {"intervention": prior} if declare_intervention else {}
+    options = {"degree": 1, "ridge": 0}
+    result = analyze_samples(
+        x, y, estimator="rw_ei", estimator_options=options, syn_tolerance=1e-12, **kwargs
+    )
+    standalone = estimate_ei(x, y, estimator="rw_ei", estimator_options=options, **kwargs)
+    joint, single = 0.5 * np.log(3), 0.5 * np.log(1.5)
+    observed = estimate_mi(x, y, estimator_options=options).value
+    assert standalone.value == pytest.approx(result.ei, abs=1e-12)
+    assert result.ei == pytest.approx(joint, abs=0.03)
+    assert abs(result.ei - joint) < abs(observed - joint)
+    assert list(result.singleton_ei.values()) == pytest.approx([single, single], abs=0.06)
+    assert result.tree.root.syn_value == pytest.approx(joint - 2 * single, abs=0.08)
+    assert result.tree.closure_error == pytest.approx(0, abs=1e-12)
+    assert result.metadata["intervention"] == (
+        prior.metadata()["intervention"] if declare_intervention else "product-of-observed-source-block-marginals"
+    )
+    details = result.metadata["reweighting"]
+    assert details["weight_source"] == "estimated-full-source-density-ratio"
+    assert details["identification"] == "unverified"
+    assert details["weight_neighbors"] == 20
+    assert 1 < details["effective_sample_size"] < len(x)
+    assert '"sample_weight"' not in json.dumps(result.to_dict(), allow_nan=False)
+
+
+def test_automatic_weights_use_full_source_blocks(observational_channel):
+    x, y, _, _ = observational_channel
+    x = np.column_stack((x, 2 * x[:, 0] + np.random.default_rng(49).normal(0, 0.6, size=len(x))))
+    options = {"degree": 1, "weight_neighbors": 30, "weight_seed": 23}
+    kwargs = {
+        "estimator": "rw_ei",
+        "estimator_options": options,
+        "source_groups": [(2, 0), (1,)],
+        "syn_tolerance": 1e-12,
+    }
+    full = analyze_samples(x, y, **kwargs)
+    single = analyze_samples(x, y, sources=[1], **kwargs)
+    assert single.ei == pytest.approx(full.singleton_ei[1], abs=1e-12)
+    assert single.metadata["reweighting"] == full.metadata["reweighting"]
+    assert full.metadata["reweighting"]["weight_neighbors"] == 30
+    assert full.metadata["reweighting"]["weight_seed"] == 23
+
+
+def test_univariate_default_target_uses_identity_weights():
+    x = np.linspace(-2, 2, 60)
+    y = x + np.random.default_rng(5).normal(0, 0.25, size=len(x))
+    result = estimate_ei(x, y, estimator="rw_ei")
+    assert result.value == pytest.approx(estimate_mi(x, y).value, abs=1e-12)
+    assert result.diagnostics["protocol"]["reweighting"]["effective_sample_size"] == pytest.approx(len(x))
+
+
 def test_misspecified_weights_do_not_project_negative_xi(observational_channel):
     x, y, prior, _ = observational_channel
     with pytest.raises(SPTNonnegativityError, match=r"minimum=-.*threshold=-1e-12, affected_count=1"):

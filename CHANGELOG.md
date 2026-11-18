@@ -2,10 +2,16 @@
 
 This is the version history for EID. Add the newest version first, with its date, main improvements and fixes, and any compatibility or migration notes. Keep source synchronization and package publication status separate.
 
+## Unreleased
+
+- RW-EI now estimates one full-source density ratio from paired observations using leave-one-out kNN. This lets callers compute EI and SPT without supplying weights. The default target is the product of observed source-block marginals. A declared uniform box or independent Gaussian overrides that target. Manual weights remain available for reproducing previous runs. Diagnostics report the weight source, effective sample size and whether identification was assumed.
+- The default preserves observed marginal shapes. For the maximum-entropy interventions in the manuscript (Methods, Eqs. 5–8 and 10–12, Zotero `4A3Q7YYM / VY7ZYPAM`; Supplement S1.2 and S4, `R68U4QXB / UTEBTIWV`), declare the support or Gaussian moments explicitly. The attachment dates do not establish a common draft version.
+
 ## 0.3.1 — Unreleased, 2026-11-17
 
 - Added opt-in RW-EI to let callers compute EI and SPT from reweighted observations without fitting a transition model. `estimate_ei` and `analyze_samples` accept `estimator="rw_ei"` with `estimator_options={"sample_weight": w, "assume_identified": True}`. The caller supplies the full-source density ratio for a declared `UniformBox` or `IndependentGaussian`; the library reuses it for every subset and reports effective sample size. The existing Syn checks, units and default search policy are unchanged.
 - Added the scalar marginal TM reader with known additive Gaussian response noise to reproduce the original frequency experiment. Use `estimate_ei` with `tm_marginal`, or select `readout="marginal_tm"` under `rw_ei`. This entropy subtraction is for the full input only; it does not supply singleton EI or SPT.
+- Method boundary: the shared-distribution and SPT rules were checked against Zotero `4A3Q7YYM / VY7ZYPAM` (Methods, Eqs. 5–12; added 2026-10-30) and `R68U4QXB / UTEBTIWV` (S1.2 and S4; added 2026-10-25). No explicit draft version establishes that these attachments match. RW-EI is a toolbox extension, not a protocol described in those attachments.
 
 ## 0.3.0 — Unreleased, 2026-11-04
 

@@ -53,3 +53,23 @@ def test_marginal_rw_full_input_only_and_retains_signed_estimates():
             estimator_options=weighted_opts,
             syn_tolerance=1e-12,
         )
+
+
+def test_marginal_rw_estimates_weights_for_declared_box():
+    rng = np.random.default_rng(56)
+    x = rng.uniform(-2, 2, size=4000)
+    y = x + rng.normal(0, 0.25, size=len(x))
+    inside = np.abs(x) <= 0.5
+    options = {"response_noise_std": 0.25, "readout": "marginal_tm"}
+    result = estimate_ei(
+        x, y, estimator="rw_ei", intervention=UniformBox([[-0.5, 0.5]]), estimator_options=options
+    )
+    reference = estimate_ei(
+        x[inside],
+        y[inside],
+        estimator="tm_marginal",
+        intervention=UniformBox([[-0.5, 0.5]]),
+        estimator_options={"response_noise_std": 0.25},
+    )
+    assert result.value == pytest.approx(reference.value, abs=0.035)
+    assert result.diagnostics["reweighting"]["zero_weight_count"] == int((~inside).sum())

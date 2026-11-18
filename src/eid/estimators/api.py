@@ -5,6 +5,7 @@ from __future__ import annotations
 from dataclasses import replace
 
 import numpy as np
+from scipy.spatial import cKDTree
 
 from .analytic import dynamics_jacobian, linear_gaussian_ei, nis_ei
 from .core import EstimatorConfig, InformationEstimate, json_safe, resolve_config, samples, unit_scale
@@ -42,30 +43,99 @@ def check_intervention(intervention, dimension, groups=None):
         raise ValueError("Empirical source_groups must preserve the independently sampled blocks.")
 
 
-def _reweighted_samples(x, y, intervention, config):
+def intervention_metadata(intervention):
+    if intervention is None:
+        return {"intervention": "product-of-observed-source-block-marginals"}
+    return intervention.metadata()
+
+
+def _knn_density_ratio(x, intervention, groups, inside, *, weight_neighbors=None, weight_seed=0):
+    count = len(x)
+    neighbors = min(20, count - 1) if weight_neighbors is None else weight_neighbors
+    if (
+        isinstance(neighbors, (bool, np.bool_))
+        or not isinstance(neighbors, (int, np.integer))
+        or not 1 <= neighbors < count
+    ):
+        raise ValueError("rw_ei weight_neighbors must be an integer in [1, sample_count - 1].")
+    if (
+        isinstance(weight_seed, (bool, np.bool_))
+        or not isinstance(weight_seed, (int, np.integer))
+        or weight_seed < 0
+    ):
+        raise ValueError("rw_ei weight_seed must be a nonnegative integer.")
+    if intervention is None and len(groups) == 1:
+        # The product of one block marginal is the observed law itself.
+        return np.ones(count), {"weight_method": "single-block-identity"}
+
+    rng = np.random.default_rng(weight_seed)
+    if intervention is None:
+        reference = np.empty_like(x)
+        for group in groups:
+            rows = rng.permutation(count)
+            reference[:, group] = x[rows[:, None], group]
+    else:
+        reference = intervention.sample(count, rng)
+
+    points = x[inside]
+    observed_radius = cKDTree(x).query(points, k=[neighbors + 1])[0].ravel()
+    reference_radius = cKDTree(reference).query(points, k=[neighbors])[0].ravel()
+    radii = np.stack((observed_radius, reference_radius))
+    if not np.isfinite(radii).all() or np.any(radii <= 0):
+        raise ValueError("rw_ei kNN density ratios require finite positive neighbor radii.")
+    # Both density estimates use the same k and unit-ball volume. The sample
+    # count correction is constant across rows and cancels on normalization.
+    log_ratio = x.shape[1] * (np.log(observed_radius) - np.log(reference_radius))
+    weight = np.zeros(count)
+    weight[inside] = np.exp(log_ratio - log_ratio.max())
+    return weight, {
+        "weight_method": "leave-one-out-knn-density-ratio",
+        "weight_neighbors": int(neighbors),
+        "weight_seed": int(weight_seed),
+        "weight_reference_count": count,
+    }
+
+
+def _reweighted_samples(x, y, intervention, groups, config):
     """Prepare a single weighted empirical joint for all requested marginals."""
     from ..interventions import IndependentGaussian, UniformBox
 
-    if not isinstance(intervention, (UniformBox, IndependentGaussian)):
-        raise TypeError("rw_ei requires a continuous UniformBox or IndependentGaussian intervention.")
+    if intervention is not None and not isinstance(intervention, (UniformBox, IndependentGaussian)):
+        raise TypeError("Explicit rw_ei interventions must be UniformBox or IndependentGaussian.")
     options = dict(config.options)
-    if options.pop("assume_identified", False) is not True:
-        raise ValueError(
-            "rw_ei requires assume_identified=True: the target input law must be covered by the "
-            "observational input law, and the observed conditional response must identify the "
-            "interventional response."
-        )
-    weight = np.asarray(options.pop("sample_weight", None), dtype=float)
-    if weight.shape != (len(x),) or not np.isfinite(weight).all() or (weight < 0).any():
-        raise ValueError("rw_ei sample_weight must be one finite nonnegative density ratio per paired row.")
-    original_count = int(np.count_nonzero(weight))
-    if original_count < 4:
-        raise ValueError("rw_ei requires at least four positive-weight rows.")
+    identified = options.pop("assume_identified", False)
+    if not isinstance(identified, bool):
+        raise TypeError("rw_ei assume_identified must be a boolean.")
+    supplied = options.pop("sample_weight", None)
+    weight_options = {
+        name: options.pop(name) for name in ("weight_neighbors", "weight_seed") if name in options
+    }
+    inside = np.ones(len(x), dtype=bool)
     if isinstance(intervention, UniformBox):
         low, high = np.asarray(intervention.bounds).T
-        outside = np.any((x < low) | (x > high), axis=1)
-        if np.any(outside & (weight > 0)):
+        inside = np.all((x >= low) & (x <= high), axis=1)
+    if supplied is None:
+        original_count = int(inside.sum())
+        if original_count < 4:
+            raise ValueError("rw_ei requires at least four observations inside the target support.")
+        weight, weight_detail = _knn_density_ratio(x, intervention, groups, inside, **weight_options)
+        weight_detail["weight_source"] = "estimated-full-source-density-ratio"
+    else:
+        if not identified:
+            raise ValueError("rw_ei with sample_weight requires assume_identified=True.")
+        if intervention is None:
+            raise TypeError("rw_ei with sample_weight requires a declared UniformBox or IndependentGaussian.")
+        if weight_options:
+            raise ValueError("rw_ei weight_neighbors and weight_seed apply only to estimated weights.")
+        weight = np.asarray(supplied, dtype=float)
+        if weight.shape != (len(x),) or not np.isfinite(weight).all() or (weight < 0).any():
+            raise ValueError("rw_ei sample_weight must be one finite nonnegative density ratio per paired row.")
+        original_count = int(np.count_nonzero(weight))
+        if original_count < 4:
+            raise ValueError("rw_ei requires at least four positive-weight rows.")
+        if np.any(~inside & (weight > 0)):
             raise ValueError("rw_ei requires zero weight for rows outside the UniformBox intervention.")
+        weight_detail = {"weight_source": "caller-supplied-full-source-density-ratio"}
     # Normalize before summing to avoid overflow for proportionally equivalent weights.
     weight = weight / weight.max()
     weight /= weight.sum()
@@ -84,8 +154,8 @@ def _reweighted_samples(x, y, intervention, config):
         "maximum_normalized_weight": float(weight.max()),
         "zero_weight_count": len(x) - original_count,
         "underflow_weight_count": original_count - count,
-        "weight_source": "caller-supplied-full-source-density-ratio",
-        "identification": "assumed-by-caller",
+        **weight_detail,
+        "identification": "assumed-by-caller" if identified else "unverified",
         "weight_clipping": "none",
     }
     fit_config = EstimatorConfig("tm_polynomial", {**options, "sample_weight": weight})
@@ -104,7 +174,7 @@ def sample_evaluator(
         config = EstimatorConfig(method, {k: v for k, v in config.options.items() if k != "readout"})
         if train_fraction != 1.0:
             raise ValueError("rw_ei supports only same-sample fitting and evaluation (train_fraction=1).")
-        x, y, config, reweighting = _reweighted_samples(x, y, intervention, config)
+        x, y, config, reweighting = _reweighted_samples(x, y, intervention, groups, config)
     elif config.options.get("sample_weight") is not None:
         raise ValueError(
             "Weighted MI changes the intervention distribution; use estimate_mi for weighted diagnostics."
@@ -223,9 +293,14 @@ def estimate_ei(
     """Select EI method explicitly.
 
     Sample backends: data=X and target=Y from a declared intervention ensemble.
-    rw_ei: paired observations with estimator_options containing sample_weight
-    (the full-source q_do / p_obs density ratio, up to a constant) and
-    assume_identified=True. The caller establishes overlap and identification.
+    rw_ei: paired observations with automatically estimated full-source density
+    ratios. If intervention is omitted, the target uses the product of observed
+    coordinate marginals. Set a UniformBox or IndependentGaussian for a different
+    target. Optional weight_neighbors and weight_seed control the kNN estimate
+    (default min(20, n - 1) neighbors and seed 0). Causal interpretation requires
+    target support coverage and an identified interventional response. Supplying
+    sample_weight overrides estimation and requires a declared intervention
+    and assume_identified=True.
     With readout="marginal_tm", use a scalar target and known response_noise_std
     in estimator_options. tm_marginal applies the same reader to unweighted
     intervention samples. Both marginal readers estimate full-input EI only.
@@ -301,16 +376,20 @@ def estimate_ei(
     if method != "rw_ei" and options.get("sample_weight") is not None:
         raise ValueError("Weighted MI needs a separately verified intervention; use estimate_mi.")
     x, y = samples(data), samples(target)
-    check_intervention(intervention, x.shape[1])
+    if intervention is not None or method != "rw_ei":
+        check_intervention(intervention, x.shape[1])
     if len(x) != len(y):
         raise ValueError("Source and target sample counts must match.")
     reader = options.pop("readout", "polynomial_tm") if method == "rw_ei" else None
     if method == "rw_ei" and reader not in ("polynomial_tm", "marginal_tm"):
         raise ValueError("rw_ei readout must be 'polynomial_tm' or 'marginal_tm'.")
     if method == "tm_marginal" or reader == "marginal_tm":
-        meta = intervention.metadata()
+        meta = intervention_metadata(intervention)
         if method == "rw_ei":
-            _, y, fit, reweighting = _reweighted_samples(x, y, intervention, EstimatorConfig(method, options))
+            groups = source_groups(x.shape[1])
+            _, y, fit, reweighting = _reweighted_samples(
+                x, y, intervention, groups, EstimatorConfig(method, options)
+            )
             options = dict(fit.options)
             meta["reweighting"] = reweighting
         result = marginal_gaussian_ei(y, unit=unit, **options)
@@ -320,7 +399,7 @@ def estimate_ei(
         evaluator, detail = sample_evaluator(x, y, intervention, groups, config, unit=unit)
         value = evaluator(tuple(range(len(groups))))
         return InformationEstimate(
-            value, unit, method, {**json_safe(detail), **intervention.metadata()}, "ei"
+            value, unit, method, {**json_safe(detail), **intervention_metadata(intervention)}, "ei"
         )
     result = estimate_mi(x, y, estimator=config, unit=unit)
     return replace(result, quantity="ei", diagnostics={**result.diagnostics, **intervention.metadata()})

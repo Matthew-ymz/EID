@@ -43,7 +43,7 @@ class InformationEstimate:
 _METHODS = {
     "discrete": "Exact finite-state TPM; uniform registered inputs",
     "tm_polynomial": "Polynomial autoregressive triangular densities",
-    "rw_ei": "Weighted polynomial TM with one supplied full-source intervention density ratio",
+    "rw_ei": "Weighted polynomial TM with one estimated or supplied full-source density ratio",
     "tm_marginal": "Scalar marginal TM and known additive Gaussian noise, full-input EI only",
     "tm_affine": "Affine Gaussian TM; optional Wishart correction",
     "tm_affine_lifted": "S1.2 scalar/two-scalar feature lifts and corrected affine TM",
