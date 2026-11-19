@@ -1,0 +1,69 @@
+{
+  "task": 847,
+  "role": "reproduce",
+  "mechanism": "original",
+  "seed": 7,
+  "n": 8000,
+  "rho": 0.5,
+  "unit": "bits",
+  "truth": 1.547378822280678,
+  "estimates": {
+    "rw": 1.5775166264680616,
+    "equal": 1.4455298582059177,
+    "clipped50": 1.4540129489934945,
+    "observed": 1.4455298582059177,
+    "oracle_tm": 1.5722594602712578,
+    "true_weight": 1.5988257515563375,
+    "mlp_original": 1.6156996349882515,
+    "mlp_known_noise": 1.6172746309645907
+  },
+  "diagnostics": {
+    "rw": {
+      "ess": 4971.434347780301,
+      "ess_ratio": 0.6214292934725376,
+      "max_weight": 0.0026372269567340504,
+      "weighted_source_corr": 0.02716932866124343,
+      "target_moment_error": 0.016318639391013506
+    },
+    "equal": {
+      "ess": 8000.000000000014,
+      "ess_ratio": 1.0000000000000018,
+      "max_weight": 0.000125,
+      "weighted_source_corr": 0.4866280253940876,
+      "target_moment_error": 0.0044157843033254505
+    },
+    "clipped50": {
+      "ess": 7518.764016392392,
+      "ess_ratio": 0.9398455020490489,
+      "max_weight": 0.0001476062959657419,
+      "weighted_source_corr": 0.34869870851427914,
+      "target_moment_error": 0.050096636590151095
+    }
+  },
+  "timings_seconds": {
+    "rw_weight": 0.032802244648337364,
+    "rw": 0.0176770044490695,
+    "equal": 0.01712005864828825,
+    "clipped50": 0.01707213744521141,
+    "observed": 0.01697826012969017,
+    "oracle_tm": 0.017127200961112976,
+    "true_weight": 0.017054402269423008,
+    "original_mlp_fit": 1.2914238767698407,
+    "mlp_original": 0.01781293284147978,
+    "mlp_known_noise": 0.017393359914422035
+  },
+  "elapsed_seconds": 1.4653627956286073,
+  "software": {
+    "python": "3.11.18",
+    "numpy": "1.26.4",
+    "scipy": "1.11.4",
+    "pandas": "2.1.4",
+    "torch": "2.4.1+cpu",
+    "scikit-learn": "1.5.2"
+  },
+  "source_sha256": {
+    "run.py": "d043c17ff819c7c806a31f341be0b571640f78926d81c158fda624dc909a4e97",
+    "legacy/rw_ei/reweighted_ei_experiment.py": "698761c23edfc9640f37748c15866a28b791902db363e573d3492a033c994dcf",
+    "legacy/rw_ei/transport_map_density.py": "285ec46c9282e6e98cd0af47c0addce6ee9bfd115de0285a3b5e9d908bc5c259"
+  }
+}
