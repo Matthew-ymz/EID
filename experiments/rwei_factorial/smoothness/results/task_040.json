@@ -1,0 +1,22 @@
+{
+  "name": "sin4",
+  "rho": 0.0,
+  "seed": 41000,
+  "estimates": {
+    "rw": 0.0879869082056767,
+    "rw_known": 0.09138386190464594,
+    "mlp": 0.10564674414126711,
+    "oracle": 0.09115102141611384
+  },
+  "mlp_target_rmse": 0.1740305186353319,
+  "mlp_observed_rmse": 0.18102888168544937,
+  "ess_n": 0.9065829287160451,
+  "residual_sd": 0.3664974276287853,
+  "index": 40,
+  "seconds": 2.96799954213202,
+  "source_sha256": {
+    "/Users/yangmingzhe/Desktop/code/github/EID/experiments/rwei_factorial/smoothness/run.py": "80dec7a3efc4dd0efb9aab301209fa969a9e4cf61ae4761e4cc48727b6c3a90c",
+    "/Users/yangmingzhe/Desktop/code/github/EID/experiments/rwei_factorial/legacy/rw_ei/reweighted_ei_experiment.py": "698761c23edfc9640f37748c15866a28b791902db363e573d3492a033c994dcf",
+    "/Users/yangmingzhe/Desktop/code/github/EID/experiments/rwei_factorial/legacy/rw_ei/transport_map_density.py": "285ec46c9282e6e98cd0af47c0addce6ee9bfd115de0285a3b5e9d908bc5c259"
+  }
+}

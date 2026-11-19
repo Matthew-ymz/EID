@@ -1,0 +1,22 @@
+{
+  "name": "step",
+  "rho": 0.9,
+  "seed": 41008,
+  "estimates": {
+    "rw": 1.440013563416229,
+    "rw_known": 1.5044685953117236,
+    "mlp": 1.353861095038172,
+    "oracle": 1.3446656816524456
+  },
+  "mlp_target_rmse": 0.12196554357249195,
+  "mlp_observed_rmse": 0.11521488619987792,
+  "ess_n": 0.23454373338166065,
+  "residual_sd": 0.3160908446735517,
+  "index": 98,
+  "seconds": 3.046816916204989,
+  "source_sha256": {
+    "/Users/yangmingzhe/Desktop/code/github/EID/experiments/rwei_factorial/smoothness/run.py": "80dec7a3efc4dd0efb9aab301209fa969a9e4cf61ae4761e4cc48727b6c3a90c",
+    "/Users/yangmingzhe/Desktop/code/github/EID/experiments/rwei_factorial/legacy/rw_ei/reweighted_ei_experiment.py": "698761c23edfc9640f37748c15866a28b791902db363e573d3492a033c994dcf",
+    "/Users/yangmingzhe/Desktop/code/github/EID/experiments/rwei_factorial/legacy/rw_ei/transport_map_density.py": "285ec46c9282e6e98cd0af47c0addce6ee9bfd115de0285a3b5e9d908bc5c259"
+  }
+}

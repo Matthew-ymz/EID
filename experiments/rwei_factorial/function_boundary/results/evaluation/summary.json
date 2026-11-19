@@ -1,0 +1,607 @@
+{
+  "n_seeds": 30,
+  "bootstrap_draws": 100000,
+  "practical_margin_bits": 0.05,
+  "by_function": {
+    "linear_sum": {
+      "truth_bits": 1.4984846912719088,
+      "rw": {
+        "mae_bits": 0.07088137752789783,
+        "signed_bias_bits": 0.07088137752789783,
+        "max_abs_error_bits": 0.09481655166842207,
+        "mae_ci95_bits": [
+          0.06617901398351723,
+          0.07530322242837376
+        ],
+        "design_reader_error": {
+          "mae_bits": 0.005280050622175477,
+          "signed_bias_bits": -0.0004840335450447523,
+          "max_abs_error_bits": 0.01199632777928139
+        },
+        "design_vs_truth": {
+          "mae_bits": 0.07136541107294257,
+          "signed_bias_bits": 0.07136541107294257,
+          "max_abs_error_bits": 0.10221269586265969
+        }
+      },
+      "mlp": {
+        "mae_bits": 0.02583351410977932,
+        "signed_bias_bits": 0.00801166879055913,
+        "max_abs_error_bits": 0.08412523208165545,
+        "mae_ci95_bits": [
+          0.019372628024823514,
+          0.03302494681578557
+        ],
+        "design_reader_error": {
+          "mae_bits": 0.004784933775539154,
+          "signed_bias_bits": 0.002297762459576839,
+          "max_abs_error_bits": 0.012387748804932874
+        },
+        "design_vs_truth": {
+          "mae_bits": 0.02630882746088515,
+          "signed_bias_bits": 0.005713906330982291,
+          "max_abs_error_bits": 0.07173748327672258
+        }
+      },
+      "paired_mae_difference_rw_minus_mlp_bits": 0.045047863418118506,
+      "paired_mae_difference_family95_ci_bits": [
+        0.03226374631963414,
+        0.056518395932316966
+      ],
+      "reader_pass": true,
+      "verdict": "unresolved",
+      "target_function_rmse": 0.04305322357776111,
+      "observational_function_rmse": 0.03791911884535066
+    },
+    "linear_diff": {
+      "truth_bits": 1.4984846912719088,
+      "rw": {
+        "mae_bits": 0.5953143859794313,
+        "signed_bias_bits": -0.5953143859794313,
+        "max_abs_error_bits": 0.6521357228329236,
+        "mae_ci95_bits": [
+          0.5819664751028563,
+          0.6082479677384796
+        ],
+        "design_reader_error": {
+          "mae_bits": 0.021119997540942553,
+          "signed_bias_bits": -0.011461900957846449,
+          "max_abs_error_bits": 0.06423355676543352
+        },
+        "design_vs_truth": {
+          "mae_bits": 0.5838524850215847,
+          "signed_bias_bits": -0.5838524850215847,
+          "max_abs_error_bits": 0.6451543631829131
+        }
+      },
+      "mlp": {
+        "mae_bits": 0.35772182871247754,
+        "signed_bias_bits": -0.35772182871247754,
+        "max_abs_error_bits": 0.4551093912848303,
+        "mae_ci95_bits": [
+          0.33595015282547697,
+          0.3790713833947642
+        ],
+        "design_reader_error": {
+          "mae_bits": 0.007282446308456877,
+          "signed_bias_bits": 0.004896480835679514,
+          "max_abs_error_bits": 0.019183614000467974
+        },
+        "design_vs_truth": {
+          "mae_bits": 0.36261830954815705,
+          "signed_bias_bits": -0.36261830954815705,
+          "max_abs_error_bits": 0.4495403123615678
+        }
+      },
+      "paired_mae_difference_rw_minus_mlp_bits": 0.23759255726695364,
+      "paired_mae_difference_family95_ci_bits": [
+        0.21170351476816118,
+        0.26200178782805705
+      ],
+      "reader_pass": true,
+      "verdict": "MLP-EI",
+      "target_function_rmse": 0.24016282805549122,
+      "observational_function_rmse": 0.028413113153430796
+    },
+    "sin1": {
+      "truth_bits": 1.4847696587775836,
+      "rw": {
+        "mae_bits": 0.13408519290236862,
+        "signed_bias_bits": 0.13408519290236862,
+        "max_abs_error_bits": 0.1490662679720396,
+        "mae_ci95_bits": [
+          0.13097768196349738,
+          0.13717495504653163
+        ],
+        "design_reader_error": {
+          "mae_bits": 0.004329983676251192,
+          "signed_bias_bits": -0.0024253304644508145,
+          "max_abs_error_bits": 0.02035149069603981
+        },
+        "design_vs_truth": {
+          "mae_bits": 0.13651052336681946,
+          "signed_bias_bits": 0.13651052336681946,
+          "max_abs_error_bits": 0.14827050158093336
+        }
+      },
+      "mlp": {
+        "mae_bits": 0.027311154964197205,
+        "signed_bias_bits": -0.007912578428949813,
+        "max_abs_error_bits": 0.08347368790647836,
+        "mae_ci95_bits": [
+          0.019314155109429625,
+          0.03595138343803388
+        ],
+        "design_reader_error": {
+          "mae_bits": 0.00517419861121855,
+          "signed_bias_bits": 0.0024075016438150983,
+          "max_abs_error_bits": 0.011985790980129973
+        },
+        "design_vs_truth": {
+          "mae_bits": 0.029523461754388233,
+          "signed_bias_bits": -0.010320080072764911,
+          "max_abs_error_bits": 0.0845073044601381
+        }
+      },
+      "paired_mae_difference_rw_minus_mlp_bits": 0.10677403793817142,
+      "paired_mae_difference_family95_ci_bits": [
+        0.09376153577366718,
+        0.11800380414362596
+      ],
+      "reader_pass": true,
+      "verdict": "MLP-EI",
+      "target_function_rmse": 0.20126424600206402,
+      "observational_function_rmse": 0.06352467293256925
+    },
+    "sin2": {
+      "truth_bits": 1.4847696587775836,
+      "rw": {
+        "mae_bits": 0.01586493657563399,
+        "signed_bias_bits": 0.005969181388870555,
+        "max_abs_error_bits": 0.05026537147134813,
+        "mae_ci95_bits": [
+          0.012387672354431027,
+          0.019758372560022955
+        ],
+        "design_reader_error": {
+          "mae_bits": 0.01148568694410977,
+          "signed_bias_bits": -0.008533321628476627,
+          "max_abs_error_bits": 0.032130878237175864
+        },
+        "design_vs_truth": {
+          "mae_bits": 0.017132694321216224,
+          "signed_bias_bits": 0.014502503017347183,
+          "max_abs_error_bits": 0.0424340926440705
+        }
+      },
+      "mlp": {
+        "mae_bits": 0.05060067643853369,
+        "signed_bias_bits": -0.03362661200533696,
+        "max_abs_error_bits": 0.13956872989369673,
+        "mae_ci95_bits": [
+          0.03841184886215458,
+          0.06321828502408249
+        ],
+        "design_reader_error": {
+          "mae_bits": 0.00580155127927009,
+          "signed_bias_bits": -0.0003167316544280189,
+          "max_abs_error_bits": 0.01766486557612823
+        },
+        "design_vs_truth": {
+          "mae_bits": 0.04749507038386562,
+          "signed_bias_bits": -0.03330988035090894,
+          "max_abs_error_bits": 0.12765350674865883
+        }
+      },
+      "paired_mae_difference_rw_minus_mlp_bits": -0.0347357398628997,
+      "paired_mae_difference_family95_ci_bits": [
+        -0.05475916164859575,
+        -0.015440694006463754
+      ],
+      "reader_pass": true,
+      "verdict": "unresolved",
+      "target_function_rmse": 0.21878802206566814,
+      "observational_function_rmse": 0.08359891150454316
+    },
+    "sin4": {
+      "truth_bits": 1.4847696587775836,
+      "rw": {
+        "mae_bits": 0.012590398131464823,
+        "signed_bias_bits": 0.004406272423683796,
+        "max_abs_error_bits": 0.035104549599976664,
+        "mae_ci95_bits": [
+          0.009153349165530367,
+          0.01625909831636222
+        ],
+        "design_reader_error": {
+          "mae_bits": 0.009540518240211087,
+          "signed_bias_bits": -0.0069240988706935035,
+          "max_abs_error_bits": 0.036187069809244354
+        },
+        "design_vs_truth": {
+          "mae_bits": 0.012457765911101305,
+          "signed_bias_bits": 0.011330371294377299,
+          "max_abs_error_bits": 0.03342013230931684
+        }
+      },
+      "mlp": {
+        "mae_bits": 0.06684187077460453,
+        "signed_bias_bits": -0.05598363728826097,
+        "max_abs_error_bits": 0.10718872960345727,
+        "mae_ci95_bits": [
+          0.0576294049780936,
+          0.07567572951078422
+        ],
+        "design_reader_error": {
+          "mae_bits": 0.004409579893916067,
+          "signed_bias_bits": -0.0010257138079510452,
+          "max_abs_error_bits": 0.013593737776719461
+        },
+        "design_vs_truth": {
+          "mae_bits": 0.06591948251813225,
+          "signed_bias_bits": -0.05495792348030993,
+          "max_abs_error_bits": 0.10425187175568484
+        }
+      },
+      "paired_mae_difference_rw_minus_mlp_bits": -0.0542514726431397,
+      "paired_mae_difference_family95_ci_bits": [
+        -0.06741374038137134,
+        -0.04015925661110088
+      ],
+      "reader_pass": true,
+      "verdict": "unresolved",
+      "target_function_rmse": 0.3494639982601306,
+      "observational_function_rmse": 0.12472779818245756
+    },
+    "sin8": {
+      "truth_bits": 1.4847696587775836,
+      "rw": {
+        "mae_bits": 0.015015097435675766,
+        "signed_bias_bits": -0.003753854484425112,
+        "max_abs_error_bits": 0.04232300741294859,
+        "mae_ci95_bits": [
+          0.01129177808838217,
+          0.019046641233522833
+        ],
+        "design_reader_error": {
+          "mae_bits": 0.011678528742235857,
+          "signed_bias_bits": -0.005917353717179681,
+          "max_abs_error_bits": 0.03488622315289658
+        },
+        "design_vs_truth": {
+          "mae_bits": 0.010588378655012994,
+          "signed_bias_bits": 0.0021634992327545697,
+          "max_abs_error_bits": 0.027587146880375446
+        }
+      },
+      "mlp": {
+        "mae_bits": 0.7377517485868433,
+        "signed_bias_bits": -0.7377517485868433,
+        "max_abs_error_bits": 1.4024866675393979,
+        "mae_ci95_bits": [
+          0.6490634765380445,
+          0.8346502292379805
+        ],
+        "design_reader_error": {
+          "mae_bits": 0.011561686407672505,
+          "signed_bias_bits": 0.008526101706574047,
+          "max_abs_error_bits": 0.03372545613395528
+        },
+        "design_vs_truth": {
+          "mae_bits": 0.7462778502934173,
+          "signed_bias_bits": -0.7462778502934173,
+          "max_abs_error_bits": 1.4157681449383928
+        }
+      },
+      "paired_mae_difference_rw_minus_mlp_bits": -0.7227366511511675,
+      "paired_mae_difference_family95_ci_bits": [
+        -0.8650077417736307,
+        -0.5990406565075846
+      ],
+      "reader_pass": true,
+      "verdict": "RW-EI",
+      "target_function_rmse": 0.7313459125685163,
+      "observational_function_rmse": 0.665406259890116
+    },
+    "tent_sine": {
+      "truth_bits": 1.4847696587775836,
+      "rw": {
+        "mae_bits": 0.017673465003004145,
+        "signed_bias_bits": 0.01746742420496348,
+        "max_abs_error_bits": 0.03852557946265622,
+        "mae_ci95_bits": [
+          0.013645118534037467,
+          0.021787069044948183
+        ],
+        "design_reader_error": {
+          "mae_bits": 0.005933311058900914,
+          "signed_bias_bits": -0.002815314256836802,
+          "max_abs_error_bits": 0.019057242617565917
+        },
+        "design_vs_truth": {
+          "mae_bits": 0.02028273846180028,
+          "signed_bias_bits": 0.02028273846180028,
+          "max_abs_error_bits": 0.03712544455246136
+        }
+      },
+      "mlp": {
+        "mae_bits": 0.076460510234803,
+        "signed_bias_bits": -0.07526459806695422,
+        "max_abs_error_bits": 0.18442447311310994,
+        "mae_ci95_bits": [
+          0.06086631201805615,
+          0.09260912721531442
+        ],
+        "design_reader_error": {
+          "mae_bits": 0.004753633136388413,
+          "signed_bias_bits": -0.00037402662694618893,
+          "max_abs_error_bits": 0.015391690165840854
+        },
+        "design_vs_truth": {
+          "mae_bits": 0.07661674141691126,
+          "signed_bias_bits": -0.07489057144000805,
+          "max_abs_error_bits": 0.18423915751084952
+        }
+      },
+      "paired_mae_difference_rw_minus_mlp_bits": -0.05878704523179887,
+      "paired_mae_difference_family95_ci_bits": [
+        -0.08384913774479423,
+        -0.03478979798964279
+      ],
+      "reader_pass": true,
+      "verdict": "unresolved",
+      "target_function_rmse": 0.2433108664392045,
+      "observational_function_rmse": 0.0850936366110489
+    },
+    "swapped_sine": {
+      "truth_bits": 1.4847696587775836,
+      "rw": {
+        "mae_bits": 0.06694360623164738,
+        "signed_bias_bits": 0.06694360623164738,
+        "max_abs_error_bits": 0.11688900179210915,
+        "mae_ci95_bits": [
+          0.06171924853083073,
+          0.07267705298682495
+        ],
+        "design_reader_error": {
+          "mae_bits": 0.010332932492196563,
+          "signed_bias_bits": -0.0033788161774254365,
+          "max_abs_error_bits": 0.025413214614045332
+        },
+        "design_vs_truth": {
+          "mae_bits": 0.07032242240907281,
+          "signed_bias_bits": 0.07032242240907281,
+          "max_abs_error_bits": 0.09931706147046326
+        }
+      },
+      "mlp": {
+        "mae_bits": 0.03574477086943107,
+        "signed_bias_bits": 0.029083291384377055,
+        "max_abs_error_bits": 0.10816008122331389,
+        "mae_ci95_bits": [
+          0.027202308160904864,
+          0.04519766943632378
+        ],
+        "design_reader_error": {
+          "mae_bits": 0.005092580423798846,
+          "signed_bias_bits": 0.0006670892620432929,
+          "max_abs_error_bits": 0.014345455260811546
+        },
+        "design_vs_truth": {
+          "mae_bits": 0.03380241201846453,
+          "signed_bias_bits": 0.028416202122333763,
+          "max_abs_error_bits": 0.10078195419019886
+        }
+      },
+      "paired_mae_difference_rw_minus_mlp_bits": 0.031198835362216317,
+      "paired_mae_difference_family95_ci_bits": [
+        0.014990834760608569,
+        0.045585557597090876
+      ],
+      "reader_pass": true,
+      "verdict": "unresolved",
+      "target_function_rmse": 0.28181575058996494,
+      "observational_function_rmse": 0.16026768025040886
+    },
+    "abs_sum": {
+      "truth_bits": 1.4984846912719088,
+      "rw": {
+        "mae_bits": 0.05730167952377383,
+        "signed_bias_bits": -0.05730167952377383,
+        "max_abs_error_bits": 0.09823839124111533,
+        "mae_ci95_bits": [
+          0.05198598694187877,
+          0.06277388677677023
+        ],
+        "design_reader_error": {
+          "mae_bits": 0.007239514891772251,
+          "signed_bias_bits": -0.0039887715622314674,
+          "max_abs_error_bits": 0.025452803182107075
+        },
+        "design_vs_truth": {
+          "mae_bits": 0.05331290796154236,
+          "signed_bias_bits": -0.05331290796154236,
+          "max_abs_error_bits": 0.07760108251877051
+        }
+      },
+      "mlp": {
+        "mae_bits": 0.12011776931709774,
+        "signed_bias_bits": -0.12011776931709774,
+        "max_abs_error_bits": 0.2224935616331314,
+        "mae_ci95_bits": [
+          0.10862448403135905,
+          0.13230112499768568
+        ],
+        "design_reader_error": {
+          "mae_bits": 0.005770590969498331,
+          "signed_bias_bits": 0.0014973534705615761,
+          "max_abs_error_bits": 0.012883566176009387
+        },
+        "design_vs_truth": {
+          "mae_bits": 0.1216151227876593,
+          "signed_bias_bits": -0.1216151227876593,
+          "max_abs_error_bits": 0.21443142645184254
+        }
+      },
+      "paired_mae_difference_rw_minus_mlp_bits": -0.06281608979332388,
+      "paired_mae_difference_family95_ci_bits": [
+        -0.08030547662746378,
+        -0.0459228053524801
+      ],
+      "reader_pass": true,
+      "verdict": "unresolved",
+      "target_function_rmse": 0.2404279472046883,
+      "observational_function_rmse": 0.0706894519896873
+    },
+    "step_add": {
+      "truth_bits": 1.3425449948912729,
+      "rw": {
+        "mae_bits": 0.09551224300180357,
+        "signed_bias_bits": 0.09551224300180357,
+        "max_abs_error_bits": 0.11695711757466665,
+        "mae_ci95_bits": [
+          0.09171188396504867,
+          0.09931963307604885
+        ],
+        "design_reader_error": {
+          "mae_bits": 0.009579136426699416,
+          "signed_bias_bits": 0.004463668191277281,
+          "max_abs_error_bits": 0.026446336501804835
+        },
+        "design_vs_truth": {
+          "mae_bits": 0.09104857481052629,
+          "signed_bias_bits": 0.09104857481052629,
+          "max_abs_error_bits": 0.0934623358923874
+        }
+      },
+      "mlp": {
+        "mae_bits": 0.023865518583394637,
+        "signed_bias_bits": 0.022824545542694693,
+        "max_abs_error_bits": 0.049003603571579735,
+        "mae_ci95_bits": [
+          0.018867960049234887,
+          0.028741678511317197
+        ],
+        "design_reader_error": {
+          "mae_bits": 0.009384296152737096,
+          "signed_bias_bits": 0.008800171748720668,
+          "max_abs_error_bits": 0.01851144065375343
+        },
+        "design_vs_truth": {
+          "mae_bits": 0.018377576025320426,
+          "signed_bias_bits": 0.014024373793974025,
+          "max_abs_error_bits": 0.036346169726415134
+        }
+      },
+      "paired_mae_difference_rw_minus_mlp_bits": 0.07164672441840893,
+      "paired_mae_difference_family95_ci_bits": [
+        0.06318838292761812,
+        0.07991179229355473
+      ],
+      "reader_pass": true,
+      "verdict": "MLP-EI",
+      "target_function_rmse": 0.09074059818629357,
+      "observational_function_rmse": 0.08180106258605319
+    },
+    "product": {
+      "truth_bits": 1.4932905678993138,
+      "rw": {
+        "mae_bits": 0.4384376721488427,
+        "signed_bias_bits": -0.4384376721488427,
+        "max_abs_error_bits": 0.4989266294900834,
+        "mae_ci95_bits": [
+          0.42817886403151845,
+          0.4486495538209213
+        ],
+        "design_reader_error": {
+          "mae_bits": 0.01754037560474029,
+          "signed_bias_bits": -0.0005206913345676763,
+          "max_abs_error_bits": 0.07377628551484317
+        },
+        "design_vs_truth": {
+          "mae_bits": 0.43791698081427494,
+          "signed_bias_bits": -0.43791698081427494,
+          "max_abs_error_bits": 0.48599986529448524
+        }
+      },
+      "mlp": {
+        "mae_bits": 0.21718411417525538,
+        "signed_bias_bits": -0.21718411417525538,
+        "max_abs_error_bits": 0.36024976343376136,
+        "mae_ci95_bits": [
+          0.19083025131686682,
+          0.24333566011947905
+        ],
+        "design_reader_error": {
+          "mae_bits": 0.006891469659991678,
+          "signed_bias_bits": 0.002812017890207367,
+          "max_abs_error_bits": 0.022957243418022077
+        },
+        "design_vs_truth": {
+          "mae_bits": 0.2199961320654627,
+          "signed_bias_bits": -0.2199961320654627,
+          "max_abs_error_bits": 0.3626417729142326
+        }
+      },
+      "paired_mae_difference_rw_minus_mlp_bits": 0.22125355797358734,
+      "paired_mae_difference_family95_ci_bits": [
+        0.18713027359970674,
+        0.2558166003621692
+      ],
+      "reader_pass": true,
+      "verdict": "MLP-EI",
+      "target_function_rmse": 0.22024559412452038,
+      "observational_function_rmse": 0.04747802498449674
+    },
+    "checker4": {
+      "truth_bits": 0.9845270556407217,
+      "rw": {
+        "mae_bits": 0.017047637945387786,
+        "signed_bias_bits": 0.011345438435066184,
+        "max_abs_error_bits": 0.05976656459081853,
+        "mae_ci95_bits": [
+          0.01236555148065542,
+          0.022373387037508997
+        ],
+        "design_reader_error": {
+          "mae_bits": 0.017141728242738297,
+          "signed_bias_bits": 0.011616927518680738,
+          "max_abs_error_bits": 0.06060083411475903
+        },
+        "design_vs_truth": {
+          "mae_bits": 0.0002919441236839404,
+          "signed_bias_bits": -0.00027148908361455487,
+          "max_abs_error_bits": 0.0015011494752430465
+        }
+      },
+      "mlp": {
+        "mae_bits": 0.18102951734009115,
+        "signed_bias_bits": -0.1772409509546722,
+        "max_abs_error_bits": 0.3229864299418419,
+        "mae_ci95_bits": [
+          0.14582049698492827,
+          0.21579717650421498
+        ],
+        "design_reader_error": {
+          "mae_bits": 0.007976122208069262,
+          "signed_bias_bits": 0.006675603640430087,
+          "max_abs_error_bits": 0.022433893088619428
+        },
+        "design_vs_truth": {
+          "mae_bits": 0.1869205211016435,
+          "signed_bias_bits": -0.18391655459510234,
+          "max_abs_error_bits": 0.33680995438610983
+        }
+      },
+      "paired_mae_difference_rw_minus_mlp_bits": -0.16398187939470335,
+      "paired_mae_difference_family95_ci_bits": [
+        -0.2134085666429995,
+        -0.11240304192505711
+      ],
+      "reader_pass": true,
+      "verdict": "RW-EI",
+      "target_function_rmse": 0.7324536833123898,
+      "observational_function_rmse": 0.5830599184449
+    }
+  }
+}

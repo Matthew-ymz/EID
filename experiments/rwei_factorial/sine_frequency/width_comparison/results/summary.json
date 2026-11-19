@@ -1,0 +1,3626 @@
+{
+  "n_seeds": 60,
+  "frequency_grid": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    16
+  ],
+  "source_sha256": {
+    "sine_frequency/run_frequency.py": "76a783b45a51ecc5aafcde61ef6d4a930f9a78ce4d1db8c0e05122ccdede81cc",
+    "function_boundary/run.py": "f89e9049c33179cf9f5404a72a144c2b384e2635eb6df575740da0db4d57ab97",
+    "sine_frequency/PROTOCOL.md": "3d7d9c37bb3350e054824b7b8ef961345ce4a164a6aa881b775df209544e677c",
+    "sine_frequency/width_comparison/run_widths.py": "e94eef7efc332ebbc6217a0f670152991d6dfb135ebc52067618b18d46c20261",
+    "sine_frequency/width_comparison/PROTOCOL.md": "b9b6f31f1e8e6496852584e653b54e3fb1e15b5cba690965e3ae66b279bd823a",
+    "sine_frequency/results/primary/records.json": "0023124990a82370d67acb1594888d86dfe317158b046771a9377fed1d396699"
+  },
+  "n_bootstrap": 100000,
+  "practical_margin_bits": 0.05,
+  "truth_ei_bits": 1.4847696587775836,
+  "counts": {
+    "32": 1185,
+    "64": 4417,
+    "128": 17025
+  },
+  "wall_seconds_new_widths": 1129.108170332387,
+  "timings_by_width": {
+    "32": {
+      "fit_count": 780,
+      "median_fit_seconds": 1.7124658129177988,
+      "total_fit_seconds_across_workers": 1385.322258040309,
+      "run_context": "cached baseline"
+    },
+    "64": {
+      "fit_count": 780,
+      "median_fit_seconds": 2.396937436889857,
+      "total_fit_seconds_across_workers": 1822.6367634618655,
+      "run_context": "new shared run"
+    },
+    "128": {
+      "fit_count": 780,
+      "median_fit_seconds": 3.211275520734489,
+      "total_fit_seconds_across_workers": 2563.9172116238624,
+      "run_context": "new shared run"
+    }
+  },
+  "compatibility_smoke_differences": {
+    "mlp": 0.0,
+    "mlp_design": 0.0,
+    "target_function_rmse": 0.0,
+    "observational_function_rmse": 0.0,
+    "predicted_target_signal_variance": 0.0
+  },
+  "by_frequency": {
+    "1": {
+      "routes": {
+        "rw": {
+          "mae_bits": 0.13300585330858544,
+          "signed_bias_bits": 0.13300585330858544,
+          "signed_error_sd_bits": 0.010042770351286645,
+          "signed_error_q05_q50_q95_bits": [
+            0.11748683459024126,
+            0.13192653185766567,
+            0.14953336529091088
+          ],
+          "absolute_error_q05_q50_q95_bits": [
+            0.11748683459024126,
+            0.13192653185766567,
+            0.14953336529091088
+          ],
+          "mean_ei_bits": 1.6177755120861688,
+          "mae_ci95_bits": [
+            0.13050107097540004,
+            0.13554437566999658
+          ],
+          "reader_vs_design": {
+            "mae_bits": 0.005031249651406185,
+            "signed_bias_bits": -0.0019722753843128458,
+            "signed_error_sd_bits": 0.006054790909167229,
+            "signed_error_q05_q50_q95_bits": [
+              -0.012507186587912066,
+              -0.0009482899396643374,
+              0.00845815816918086
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.00038934914168984317,
+              0.004202169013531432,
+              0.012507186587912065
+            ]
+          },
+          "design_vs_truth": {
+            "mae_bits": 0.1349781286928983,
+            "signed_bias_bits": 0.1349781286928983,
+            "signed_error_sd_bits": 0.006771615040794243,
+            "signed_error_q05_q50_q95_bits": [
+              0.12625102467775415,
+              0.13464266343365372,
+              0.1443387320610035
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.12625102467775415,
+              0.13464266343365372,
+              0.1443387320610035
+            ]
+          },
+          "negative_ei_count": 0,
+          "max_grid_gap_bits": 2.055288097935204e-06,
+          "reader_check": "passed"
+        },
+        "32": {
+          "mae_bits": 0.03339869151434181,
+          "signed_bias_bits": -0.012634565327096607,
+          "signed_error_sd_bits": 0.03891388942020287,
+          "signed_error_q05_q50_q95_bits": [
+            -0.07686679455584278,
+            -0.019284666670743023,
+            0.05651610955315403
+          ],
+          "absolute_error_q05_q50_q95_bits": [
+            0.005144654256217952,
+            0.026165813175282104,
+            0.08420659351189055
+          ],
+          "mean_ei_bits": 1.472135093450487,
+          "mae_ci95_bits": [
+            0.02773929921189766,
+            0.03936488327089724
+          ],
+          "reader_vs_design": {
+            "mae_bits": 0.004843245796938967,
+            "signed_bias_bits": 0.0003973079869595867,
+            "signed_error_sd_bits": 0.006197833434537837,
+            "signed_error_q05_q50_q95_bits": [
+              -0.008781515233783,
+              -0.00031468180230587173,
+              0.011883130113325212
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.00015779912674978027,
+              0.004072658892135483,
+              0.011883130113325212
+            ]
+          },
+          "design_vs_truth": {
+            "mae_bits": 0.03332012708574284,
+            "signed_bias_bits": -0.013031873314056194,
+            "signed_error_sd_bits": 0.039224844851779815,
+            "signed_error_q05_q50_q95_bits": [
+              -0.07740139159543144,
+              -0.01773556935191334,
+              0.060772037962014545
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.003795545685200552,
+              0.025452206665088184,
+              0.0836013680894005
+            ]
+          },
+          "negative_ei_count": 0,
+          "max_grid_gap_bits": 1.1682878549024167e-06,
+          "reader_check": "passed",
+          "mean_observational_function_rmse": 0.061387360912295394,
+          "mean_target_function_rmse": 0.19455197630423324,
+          "mean_observed_signal_variance": 1.1063182913487617,
+          "mean_weighted_observed_signal_variance": 0.8836050712250307,
+          "mean_target_signal_variance": 0.6406137838061772,
+          "mean_predicted_target_signal_variance": 0.6381116721999898,
+          "mean_fit_seconds": 1.8284161567687989,
+          "mean_elapsed_seconds": 1.8620336471125483,
+          "mean_mlp_design_ei_variance_upper_bound_bits": 1.5067993499030596,
+          "parameter_count": 1185
+        },
+        "64": {
+          "mae_bits": 0.0340117079062446,
+          "signed_bias_bits": -0.01995688077555087,
+          "signed_error_sd_bits": 0.03597306926925667,
+          "signed_error_q05_q50_q95_bits": [
+            -0.07802187556893728,
+            -0.02437247962094191,
+            0.03378110835122916
+          ],
+          "absolute_error_q05_q50_q95_bits": [
+            0.0021569902407513218,
+            0.03112744593665151,
+            0.07802187556893728
+          ],
+          "mean_ei_bits": 1.4648127780020326,
+          "mae_ci95_bits": [
+            0.0284193380758991,
+            0.039808807993725395
+          ],
+          "reader_vs_design": {
+            "mae_bits": 0.004687963818196339,
+            "signed_bias_bits": 0.0004406237468933464,
+            "signed_error_sd_bits": 0.005860169056192909,
+            "signed_error_q05_q50_q95_bits": [
+              -0.007157990684392301,
+              -0.0009637134465177999,
+              0.010771006256073464
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.0007061994211621903,
+              0.004438903634582325,
+              0.010794201246076348
+            ]
+          },
+          "design_vs_truth": {
+            "mae_bits": 0.034277602430474105,
+            "signed_bias_bits": -0.020397504522444217,
+            "signed_error_sd_bits": 0.03647086503348559,
+            "signed_error_q05_q50_q95_bits": [
+              -0.08181467191719617,
+              -0.026313381031788485,
+              0.0405904169755974
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.0024876750560287376,
+              0.032235871819377704,
+              0.08181467191719617
+            ]
+          },
+          "negative_ei_count": 0,
+          "max_grid_gap_bits": 1.1998481284081208e-06,
+          "reader_check": "passed",
+          "mean_observational_function_rmse": 0.0673066245578345,
+          "mean_target_function_rmse": 0.182534855297427,
+          "mean_predicted_target_signal_variance": 0.6310356278386265,
+          "mean_fit_seconds": 2.396568616045018,
+          "mean_elapsed_seconds": 2.422592273571839,
+          "mean_mlp_design_ei_variance_upper_bound_bits": 1.4998918641637926,
+          "parameter_count": 4417
+        },
+        "128": {
+          "mae_bits": 0.03534847795501377,
+          "signed_bias_bits": -0.01924832975993228,
+          "signed_error_sd_bits": 0.03910735559497272,
+          "signed_error_q05_q50_q95_bits": [
+            -0.08095676630130205,
+            -0.022843101226880047,
+            0.036376650221462456
+          ],
+          "absolute_error_q05_q50_q95_bits": [
+            0.005523015641548457,
+            0.029374262528325423,
+            0.08436536501019334
+          ],
+          "mean_ei_bits": 1.4655213290176512,
+          "mae_ci95_bits": [
+            0.02922148995456139,
+            0.041804492456878665
+          ],
+          "reader_vs_design": {
+            "mae_bits": 0.004851857515239666,
+            "signed_bias_bits": 0.0004981500380184374,
+            "signed_error_sd_bits": 0.006101702574999644,
+            "signed_error_q05_q50_q95_bits": [
+              -0.0080575849090903,
+              -0.00026623735881803334,
+              0.011233198867590498
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.0005933371838472202,
+              0.0041128610677749755,
+              0.011233198867590498
+            ]
+          },
+          "design_vs_truth": {
+            "mae_bits": 0.036209897854090865,
+            "signed_bias_bits": -0.019746479797950713,
+            "signed_error_sd_bits": 0.03972196092974783,
+            "signed_error_q05_q50_q95_bits": [
+              -0.07988092217945596,
+              -0.02826696592003386,
+              0.03731261950405942
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.00390755180354726,
+              0.03307928733439569,
+              0.08729133368429139
+            ]
+          },
+          "negative_ei_count": 0,
+          "max_grid_gap_bits": 1.1340382048974362e-06,
+          "reader_check": "passed",
+          "mean_observational_function_rmse": 0.07865311517883168,
+          "mean_target_function_rmse": 0.19374602708700278,
+          "mean_predicted_target_signal_variance": 0.6328874547702544,
+          "mean_fit_seconds": 3.3320011847342053,
+          "mean_elapsed_seconds": 3.370337770894791,
+          "mean_mlp_design_ei_variance_upper_bound_bits": 1.5014645681688303,
+          "parameter_count": 17025
+        }
+      },
+      "adjacent_width_comparisons": {
+        "32_to_64": {
+          "mean_bits": 0.0006130163919027912,
+          "ci95_bits": [
+            -0.007426106864973872,
+            0.008404555491614285
+          ],
+          "design_reference": {
+            "mean_bits": 0.0009574753447312659,
+            "ci95_bits": [
+              -0.007064290457523132,
+              0.00851618312358054
+            ]
+          },
+          "reader_check": "passed",
+          "verdict": "unresolved"
+        },
+        "64_to_128": {
+          "mean_bits": 0.0013367700487691796,
+          "ci95_bits": [
+            -0.006978126022188906,
+            0.009769404336724687
+          ],
+          "design_reference": {
+            "mean_bits": 0.0019322954236167514,
+            "ci95_bits": [
+              -0.006624247125896499,
+              0.010804502252811996
+            ]
+          },
+          "reader_check": "passed",
+          "verdict": "unresolved"
+        }
+      }
+    },
+    "2": {
+      "routes": {
+        "rw": {
+          "mae_bits": 0.0163980806774236,
+          "signed_bias_bits": 0.007458033926981104,
+          "signed_error_sd_bits": 0.0185413635937432,
+          "signed_error_q05_q50_q95_bits": [
+            -0.021666672752427518,
+            0.008323297537063956,
+            0.03468080600945511
+          ],
+          "absolute_error_q05_q50_q95_bits": [
+            0.002118918784995938,
+            0.015272847649404508,
+            0.03468080600945511
+          ],
+          "mean_ei_bits": 1.4922276927045646,
+          "mae_ci95_bits": [
+            0.013622564788121636,
+            0.01928137454101821
+          ],
+          "reader_vs_design": {
+            "mae_bits": 0.009876577596282932,
+            "signed_bias_bits": -0.00615546454653475,
+            "signed_error_sd_bits": 0.01137697569032682,
+            "signed_error_q05_q50_q95_bits": [
+              -0.02623449187777186,
+              -0.005051014987812796,
+              0.008403315521849896
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.0005080269461109288,
+              0.007129019182447682,
+              0.026234491877771857
+            ]
+          },
+          "design_vs_truth": {
+            "mae_bits": 0.016262423832482425,
+            "signed_bias_bits": 0.013613498473515855,
+            "signed_error_sd_bits": 0.013429019983177614,
+            "signed_error_q05_q50_q95_bits": [
+              -0.011995539949480593,
+              0.01511052830168036,
+              0.03186637857482067
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.002342648463627817,
+              0.01511052830168036,
+              0.03186637857482067
+            ]
+          },
+          "negative_ei_count": 0,
+          "max_grid_gap_bits": 2.678428977276326e-06,
+          "reader_check": "passed"
+        },
+        "32": {
+          "mae_bits": 0.04154408104449243,
+          "signed_bias_bits": -0.013836442920395117,
+          "signed_error_sd_bits": 0.049408914076780545,
+          "signed_error_q05_q50_q95_bits": [
+            -0.08633269149221325,
+            -0.022145790318099157,
+            0.05988518131866921
+          ],
+          "absolute_error_q05_q50_q95_bits": [
+            0.006542608321407806,
+            0.03591368344268164,
+            0.1041799632719276
+          ],
+          "mean_ei_bits": 1.4709332158571884,
+          "mae_ci95_bits": [
+            0.03442756008487278,
+            0.0492698729361022
+          ],
+          "reader_vs_design": {
+            "mae_bits": 0.0037234600435722244,
+            "signed_bias_bits": 0.0005797249338142555,
+            "signed_error_sd_bits": 0.004516911777340611,
+            "signed_error_q05_q50_q95_bits": [
+              -0.006085378026171195,
+              0.001026861243418109,
+              0.00794404679290711
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.0005838550578964319,
+              0.0032803927890280304,
+              0.008410442958880278
+            ]
+          },
+          "design_vs_truth": {
+            "mae_bits": 0.041395948127054716,
+            "signed_bias_bits": -0.014416167854209372,
+            "signed_error_sd_bits": 0.04850151026040411,
+            "signed_error_q05_q50_q95_bits": [
+              -0.08992272673384875,
+              -0.02214952319561403,
+              0.06289196461359632
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.00878087901457889,
+              0.034539576593617394,
+              0.10432911308728941
+            ]
+          },
+          "negative_ei_count": 0,
+          "max_grid_gap_bits": 1.0808374282245126e-06,
+          "reader_check": "passed",
+          "mean_observational_function_rmse": 0.08446872538135879,
+          "mean_target_function_rmse": 0.23087593420483232,
+          "mean_observed_signal_variance": 0.8528990710427888,
+          "mean_weighted_observed_signal_variance": 0.6595496498511374,
+          "mean_target_signal_variance": 0.6397968342056566,
+          "mean_predicted_target_signal_variance": 0.6332180909870875,
+          "mean_fit_seconds": 1.777223934729894,
+          "mean_elapsed_seconds": 1.8106440700590611,
+          "mean_mlp_design_ei_variance_upper_bound_bits": 1.5012629199263274,
+          "parameter_count": 1185
+        },
+        "64": {
+          "mae_bits": 0.049745248498024544,
+          "signed_bias_bits": -0.04512208420356091,
+          "signed_error_sd_bits": 0.03672510505258356,
+          "signed_error_q05_q50_q95_bits": [
+            -0.10258775124381206,
+            -0.046111115566597305,
+            0.014072293447559017
+          ],
+          "absolute_error_q05_q50_q95_bits": [
+            0.006271947392501965,
+            0.04643422093665739,
+            0.10258775124381204
+          ],
+          "mean_ei_bits": 1.4396475745740225,
+          "mae_ci95_bits": [
+            0.04230899487357333,
+            0.05735580147739339
+          ],
+          "reader_vs_design": {
+            "mae_bits": 0.003683403174514451,
+            "signed_bias_bits": 0.0008045893530766679,
+            "signed_error_sd_bits": 0.004498661364346488,
+            "signed_error_q05_q50_q95_bits": [
+              -0.0055854725338475904,
+              0.0009904828234179597,
+              0.007199394960437341
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.00020943688321494182,
+              0.0031203311716291315,
+              0.009181276098259725
+            ]
+          },
+          "design_vs_truth": {
+            "mae_bits": 0.04983127735731469,
+            "signed_bias_bits": -0.04592667355663758,
+            "signed_error_sd_bits": 0.03587788790897641,
+            "signed_error_q05_q50_q95_bits": [
+              -0.10953234509517086,
+              -0.04649860357528113,
+              0.009652375717947458
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.00653542055183165,
+              0.047471912450012144,
+              0.10953234509517083
+            ]
+          },
+          "negative_ei_count": 0,
+          "max_grid_gap_bits": 1.0426764700532942e-06,
+          "reader_check": "passed",
+          "mean_observational_function_rmse": 0.09421174813282442,
+          "mean_target_function_rmse": 0.19026546967229196,
+          "mean_predicted_target_signal_variance": 0.5970872760753908,
+          "mean_fit_seconds": 2.3367218708619477,
+          "mean_elapsed_seconds": 2.3626285180915145,
+          "mean_mlp_design_ei_variance_upper_bound_bits": 1.4651558380845613,
+          "parameter_count": 4417
+        },
+        "128": {
+          "mae_bits": 0.06339305446867924,
+          "signed_bias_bits": -0.0627680395039401,
+          "signed_error_sd_bits": 0.03407361288857471,
+          "signed_error_q05_q50_q95_bits": [
+            -0.1165253526275239,
+            -0.059163698316394564,
+            -0.004092986199979734
+          ],
+          "absolute_error_q05_q50_q95_bits": [
+            0.01588673042574561,
+            0.059163698316394564,
+            0.11652535262752388
+          ],
+          "mean_ei_bits": 1.4220016192736435,
+          "mae_ci95_bits": [
+            0.0552867641661208,
+            0.07167839316207959
+          ],
+          "reader_vs_design": {
+            "mae_bits": 0.004014317086862518,
+            "signed_bias_bits": 0.0007580977666746628,
+            "signed_error_sd_bits": 0.004789289404825905,
+            "signed_error_q05_q50_q95_bits": [
+              -0.0060356928606069005,
+              0.00096310726909421,
+              0.008179010019326657
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.0001977815702351227,
+              0.0035106935158664143,
+              0.00935718737785065
+            ]
+          },
+          "design_vs_truth": {
+            "mae_bits": 0.06414435950771177,
+            "signed_bias_bits": -0.06352613727061476,
+            "signed_error_sd_bits": 0.03359214997395729,
+            "signed_error_q05_q50_q95_bits": [
+              -0.1257440811764479,
+              -0.06417795738689336,
+              -0.01113793214799608
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.012216855772655378,
+              0.06417795738689336,
+              0.1257440811764479
+            ]
+          },
+          "negative_ei_count": 0,
+          "max_grid_gap_bits": 1.065368837149805e-06,
+          "reader_check": "passed",
+          "mean_observational_function_rmse": 0.10670645667062417,
+          "mean_target_function_rmse": 0.18683060856886027,
+          "mean_predicted_target_signal_variance": 0.5784102422137403,
+          "mean_fit_seconds": 3.275274006292845,
+          "mean_elapsed_seconds": 3.3134031889339286,
+          "mean_mlp_design_ei_variance_upper_bound_bits": 1.4454040956425125,
+          "parameter_count": 17025
+        }
+      },
+      "adjacent_width_comparisons": {
+        "32_to_64": {
+          "mean_bits": 0.008201167453532117,
+          "ci95_bits": [
+            -0.006837603548943077,
+            0.02195619042201232
+          ],
+          "design_reference": {
+            "mean_bits": 0.008435329230259966,
+            "ci95_bits": [
+              -0.005761599288763613,
+              0.021663826216746992
+            ]
+          },
+          "reader_check": "passed",
+          "verdict": "unresolved"
+        },
+        "64_to_128": {
+          "mean_bits": 0.013647805970654703,
+          "ci95_bits": [
+            0.004582170664041689,
+            0.023107508189847383
+          ],
+          "design_reference": {
+            "mean_bits": 0.014313082150397087,
+            "ci95_bits": [
+              0.005567767516768346,
+              0.023459455861171975
+            ]
+          },
+          "reader_check": "passed",
+          "verdict": "unresolved"
+        }
+      }
+    },
+    "3": {
+      "routes": {
+        "rw": {
+          "mae_bits": 0.020532695209653038,
+          "signed_bias_bits": 0.01882751080827578,
+          "signed_error_sd_bits": 0.017803178075556307,
+          "signed_error_q05_q50_q95_bits": [
+            -0.01003918016766071,
+            0.01791696184905034,
+            0.04541613939522455
+          ],
+          "absolute_error_q05_q50_q95_bits": [
+            0.0025948936522049884,
+            0.01791696184905034,
+            0.04541613939522455
+          ],
+          "mean_ei_bits": 1.503597169585859,
+          "mae_ci95_bits": [
+            0.016741715864466832,
+            0.02463093550228843
+          ],
+          "reader_vs_design": {
+            "mae_bits": 0.010194034196850658,
+            "signed_bias_bits": -0.0016695170853126625,
+            "signed_error_sd_bits": 0.012831486844277089,
+            "signed_error_q05_q50_q95_bits": [
+              -0.020408245334125198,
+              -0.002076948562402592,
+              0.017486015398806024
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.0005299551183627682,
+              0.009961627846997279,
+              0.023568198634240776
+            ]
+          },
+          "design_vs_truth": {
+            "mae_bits": 0.021599515043653383,
+            "signed_bias_bits": 0.02049702789358844,
+            "signed_error_sd_bits": 0.013005814384638232,
+            "signed_error_q05_q50_q95_bits": [
+              -0.0029179533160774147,
+              0.023548575997590637,
+              0.0364204920903496
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.002547074960148821,
+              0.023548575997590637,
+              0.0364204920903496
+            ]
+          },
+          "negative_ei_count": 0,
+          "max_grid_gap_bits": 2.66776429658222e-06,
+          "reader_check": "passed"
+        },
+        "32": {
+          "mae_bits": 0.04974935698462645,
+          "signed_bias_bits": -0.039045173459865724,
+          "signed_error_sd_bits": 0.039850871109651936,
+          "signed_error_q05_q50_q95_bits": [
+            -0.08590060071862955,
+            -0.04385026745491971,
+            0.04824265828083974
+          ],
+          "absolute_error_q05_q50_q95_bits": [
+            0.007606729612756591,
+            0.05028932901379146,
+            0.08590060071862954
+          ],
+          "mean_ei_bits": 1.4457244853177176,
+          "mae_ci95_bits": [
+            0.04349600148743146,
+            0.056065332375388396
+          ],
+          "reader_vs_design": {
+            "mae_bits": 0.004409499708815315,
+            "signed_bias_bits": 0.0005746537492055115,
+            "signed_error_sd_bits": 0.005351453172272526,
+            "signed_error_q05_q50_q95_bits": [
+              -0.007756326262923297,
+              0.0008943557401035473,
+              0.008846662341432809
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.0004942153104687486,
+              0.004061304324845971,
+              0.009019855185433252
+            ]
+          },
+          "design_vs_truth": {
+            "mae_bits": 0.049385572680513926,
+            "signed_bias_bits": -0.039619827209071236,
+            "signed_error_sd_bits": 0.03910134535782974,
+            "signed_error_q05_q50_q95_bits": [
+              -0.08393776505849602,
+              -0.04672664046753783,
+              0.04628169407318045
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.004211399359221768,
+              0.04924272544220687,
+              0.08393776505849602
+            ]
+          },
+          "negative_ei_count": 0,
+          "max_grid_gap_bits": 1.0531956837755985e-06,
+          "reader_check": "passed",
+          "mean_observational_function_rmse": 0.10306711151485759,
+          "mean_target_function_rmse": 0.32469119148574244,
+          "mean_observed_signal_variance": 0.7464426084055736,
+          "mean_weighted_observed_signal_variance": 0.6668041600598797,
+          "mean_target_signal_variance": 0.6400947672821247,
+          "mean_predicted_target_signal_variance": 0.6005026373040092,
+          "mean_fit_seconds": 1.7740035042942812,
+          "mean_elapsed_seconds": 1.8073083110153676,
+          "mean_mlp_design_ei_variance_upper_bound_bits": 1.4686014640308682,
+          "parameter_count": 1185
+        },
+        "64": {
+          "mae_bits": 0.055562384535030894,
+          "signed_bias_bits": -0.05524797542161366,
+          "signed_error_sd_bits": 0.025889872827429262,
+          "signed_error_q05_q50_q95_bits": [
+            -0.09015950404162208,
+            -0.05555959227114182,
+            -0.017637330850079857
+          ],
+          "absolute_error_q05_q50_q95_bits": [
+            0.017637330850079846,
+            0.05555959227114182,
+            0.09015950404162207
+          ],
+          "mean_ei_bits": 1.4295216833559696,
+          "mae_ci95_bits": [
+            0.04927394704275462,
+            0.06189830164904677
+          ],
+          "reader_vs_design": {
+            "mae_bits": 0.004329906121838689,
+            "signed_bias_bits": 0.00029559071958763506,
+            "signed_error_sd_bits": 0.0053750860730346905,
+            "signed_error_q05_q50_q95_bits": [
+              -0.008429640334159372,
+              0.00028697905032049054,
+              0.008374594292965705
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.00042822356153454644,
+              0.00333196371537936,
+              0.009841103616714461
+            ]
+          },
+          "design_vs_truth": {
+            "mae_bits": 0.0559432688106227,
+            "signed_bias_bits": -0.05554356614120128,
+            "signed_error_sd_bits": 0.025572172083453755,
+            "signed_error_q05_q50_q95_bits": [
+              -0.09220496063434434,
+              -0.05509224243508881,
+              -0.013469378841836186
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.01356565061131768,
+              0.05509224243508881,
+              0.09220496063434434
+            ]
+          },
+          "negative_ei_count": 0,
+          "max_grid_gap_bits": 1.1015081573528818e-06,
+          "reader_check": "passed",
+          "mean_observational_function_rmse": 0.10842610726109152,
+          "mean_target_function_rmse": 0.2569980330778089,
+          "mean_predicted_target_signal_variance": 0.5838625839935727,
+          "mean_fit_seconds": 2.3363511410697053,
+          "mean_elapsed_seconds": 2.3623204972594976,
+          "mean_mlp_design_ei_variance_upper_bound_bits": 1.4516903261321117,
+          "parameter_count": 4417
+        },
+        "128": {
+          "mae_bits": 0.050687052688220886,
+          "signed_bias_bits": -0.04871559701393478,
+          "signed_error_sd_bits": 0.030446505583901006,
+          "signed_error_q05_q50_q95_bits": [
+            -0.08896476750340497,
+            -0.0493531086248884,
+            0.004486676717436321
+          ],
+          "absolute_error_q05_q50_q95_bits": [
+            0.01651574100583151,
+            0.0493531086248884,
+            0.08896476750340496
+          ],
+          "mean_ei_bits": 1.4360540617636488,
+          "mae_ci95_bits": [
+            0.044037232113650245,
+            0.05747459471866344
+          ],
+          "reader_vs_design": {
+            "mae_bits": 0.004391219179070468,
+            "signed_bias_bits": 5.957095527267716e-05,
+            "signed_error_sd_bits": 0.005396487213180662,
+            "signed_error_q05_q50_q95_bits": [
+              -0.00886943814607798,
+              0.00023747126325524004,
+              0.007760243320752368
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.0008439782086886339,
+              0.004040496108372205,
+              0.010861294863642366
+            ]
+          },
+          "design_vs_truth": {
+            "mae_bits": 0.050410856398936055,
+            "signed_bias_bits": -0.04877516796920746,
+            "signed_error_sd_bits": 0.029144447638814394,
+            "signed_error_q05_q50_q95_bits": [
+              -0.08541445031714666,
+              -0.04739759550332456,
+              0.003582398089675528
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.013478611637592631,
+              0.04739759550332456,
+              0.08541445031714666
+            ]
+          },
+          "negative_ei_count": 0,
+          "max_grid_gap_bits": 1.0187836685382479e-06,
+          "reader_check": "passed",
+          "mean_observational_function_rmse": 0.12983978148066647,
+          "mean_target_function_rmse": 0.2472731765401419,
+          "mean_predicted_target_signal_variance": 0.5911413819771596,
+          "mean_fit_seconds": 3.2738734813096624,
+          "mean_elapsed_seconds": 3.3121203194993236,
+          "mean_mlp_design_ei_variance_upper_bound_bits": 1.4592783012803838,
+          "parameter_count": 17025
+        }
+      },
+      "adjacent_width_comparisons": {
+        "32_to_64": {
+          "mean_bits": 0.005813027550404441,
+          "ci95_bits": [
+            -0.004226778985075874,
+            0.016070625939701693
+          ],
+          "design_reference": {
+            "mean_bits": 0.006557696130108767,
+            "ci95_bits": [
+              -0.0034577928122946854,
+              0.01680565719084423
+            ]
+          },
+          "reader_check": "passed",
+          "verdict": "unresolved"
+        },
+        "64_to_128": {
+          "mean_bits": -0.0048753318468100085,
+          "ci95_bits": [
+            -0.014339818205108488,
+            0.004452624865902426
+          ],
+          "design_reference": {
+            "mean_bits": -0.005532412411686638,
+            "ci95_bits": [
+              -0.01485232204189936,
+              0.0036581479751182865
+            ]
+          },
+          "reader_check": "passed",
+          "verdict": "unresolved"
+        }
+      }
+    },
+    "4": {
+      "routes": {
+        "rw": {
+          "mae_bits": 0.013664985767937347,
+          "signed_bias_bits": 0.004378061802790027,
+          "signed_error_sd_bits": 0.01660349952063344,
+          "signed_error_q05_q50_q95_bits": [
+            -0.02028431981150869,
+            0.0060239338044578705,
+            0.027627674065667386
+          ],
+          "absolute_error_q05_q50_q95_bits": [
+            0.001801076836934723,
+            0.011314798379129964,
+            0.03515211781818584
+          ],
+          "mean_ei_bits": 1.4891477205803736,
+          "mae_ci95_bits": [
+            0.011200425543028669,
+            0.016313066383198654
+          ],
+          "reader_vs_design": {
+            "mae_bits": 0.007907474531165045,
+            "signed_bias_bits": -0.005412780206043244,
+            "signed_error_sd_bits": 0.008028566385339952,
+            "signed_error_q05_q50_q95_bits": [
+              -0.017937697496520945,
+              -0.004584585038477362,
+              0.007995467313125502
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.0007299213497938495,
+              0.007401109649773918,
+              0.01793769749652094
+            ]
+          },
+          "design_vs_truth": {
+            "mae_bits": 0.014647407544978475,
+            "signed_bias_bits": 0.00979084200883327,
+            "signed_error_sd_bits": 0.01566056237059175,
+            "signed_error_q05_q50_q95_bits": [
+              -0.01811377384354229,
+              0.008276516320526173,
+              0.030077314833416212
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.0015566569294071298,
+              0.014324166833967977,
+              0.030077314833416212
+            ]
+          },
+          "negative_ei_count": 0,
+          "max_grid_gap_bits": 2.2973880775545297e-06,
+          "reader_check": "passed"
+        },
+        "32": {
+          "mae_bits": 0.06786997580044171,
+          "signed_bias_bits": -0.044840932353418086,
+          "signed_error_sd_bits": 0.0629175906654218,
+          "signed_error_q05_q50_q95_bits": [
+            -0.11365289047118056,
+            -0.06155993257407821,
+            0.05391385126958706
+          ],
+          "absolute_error_q05_q50_q95_bits": [
+            0.022232516554163275,
+            0.06383959545510265,
+            0.13424862383831185
+          ],
+          "mean_ei_bits": 1.4399287264241658,
+          "mae_ci95_bits": [
+            0.05908046125931659,
+            0.0772332158350904
+          ],
+          "reader_vs_design": {
+            "mae_bits": 0.004640360908336927,
+            "signed_bias_bits": 0.0017779479277832153,
+            "signed_error_sd_bits": 0.005556350620490184,
+            "signed_error_q05_q50_q95_bits": [
+              -0.0075036472974498005,
+              0.0013860177956972475,
+              0.010817923241262448
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.00035348823301143415,
+              0.0037183613461231335,
+              0.010817923241262448
+            ]
+          },
+          "design_vs_truth": {
+            "mae_bits": 0.06865228891971573,
+            "signed_bias_bits": -0.0466188802812013,
+            "signed_error_sd_bits": 0.061986263479532774,
+            "signed_error_q05_q50_q95_bits": [
+              -0.11233835396287314,
+              -0.06815396557837838,
+              0.05203861722495167
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.018268560153024374,
+              0.07018933369826985,
+              0.13529241314650886
+            ]
+          },
+          "negative_ei_count": 0,
+          "max_grid_gap_bits": 1.0604629667732013e-06,
+          "reader_check": "passed",
+          "mean_observational_function_rmse": 0.1258463957802386,
+          "mean_target_function_rmse": 0.364745050258066,
+          "mean_observed_signal_variance": 0.7113558074272607,
+          "mean_weighted_observed_signal_variance": 0.6533675490875765,
+          "mean_target_signal_variance": 0.6400641728250093,
+          "mean_predicted_target_signal_variance": 0.59229805213692,
+          "mean_fit_seconds": 1.7704871971625835,
+          "mean_elapsed_seconds": 1.8040540639621516,
+          "mean_mlp_design_ei_variance_upper_bound_bits": 1.458312164021342,
+          "parameter_count": 1185
+        },
+        "64": {
+          "mae_bits": 0.06956039861907272,
+          "signed_bias_bits": -0.06755394081732327,
+          "signed_error_sd_bits": 0.028247661482932257,
+          "signed_error_q05_q50_q95_bits": [
+            -0.10255578905394558,
+            -0.07369943293123005,
+            -0.027876932520008127
+          ],
+          "absolute_error_q05_q50_q95_bits": [
+            0.03170057631430705,
+            0.07369943293123005,
+            0.10255578905394558
+          ],
+          "mean_ei_bits": 1.4172157179602602,
+          "mae_ci95_bits": [
+            0.06385629443007006,
+            0.07525548591696285
+          ],
+          "reader_vs_design": {
+            "mae_bits": 0.004844917233020037,
+            "signed_bias_bits": 0.001317947253791411,
+            "signed_error_sd_bits": 0.0059870140239898255,
+            "signed_error_q05_q50_q95_bits": [
+              -0.008535474973960133,
+              0.0002060728143100654,
+              0.011806088761149112
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.0003022773742583973,
+              0.00440049312275248,
+              0.011806088761149112
+            ]
+          },
+          "design_vs_truth": {
+            "mae_bits": 0.07081673989137888,
+            "signed_bias_bits": -0.06887188807111469,
+            "signed_error_sd_bits": 0.027254107530935285,
+            "signed_error_q05_q50_q95_bits": [
+              -0.1012782300178363,
+              -0.07457374281041551,
+              -0.021864357838240738
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.030318995934322458,
+              0.07457374281041551,
+              0.1012782300178363
+            ]
+          },
+          "negative_ei_count": 0,
+          "max_grid_gap_bits": 1.1013954712701945e-06,
+          "reader_check": "passed",
+          "mean_observational_function_rmse": 0.1311331436923401,
+          "mean_target_function_rmse": 0.3248902218274961,
+          "mean_predicted_target_signal_variance": 0.5709138243821847,
+          "mean_fit_seconds": 2.32275807854409,
+          "mean_elapsed_seconds": 2.348723600059748,
+          "mean_mlp_design_ei_variance_upper_bound_bits": 1.437639838728701,
+          "parameter_count": 4417
+        },
+        "128": {
+          "mae_bits": 0.06541262215384172,
+          "signed_bias_bits": -0.06541262215384172,
+          "signed_error_sd_bits": 0.02459714374433477,
+          "signed_error_q05_q50_q95_bits": [
+            -0.09758542682342203,
+            -0.06516654604870586,
+            -0.023267364700006794
+          ],
+          "absolute_error_q05_q50_q95_bits": [
+            0.023267364700006787,
+            0.06516654604870586,
+            0.09758542682342201
+          ],
+          "mean_ei_bits": 1.4193570366237418,
+          "mae_ci95_bits": [
+            0.05923085345955798,
+            0.07156675785073142
+          ],
+          "reader_vs_design": {
+            "mae_bits": 0.0051870122472894315,
+            "signed_bias_bits": 0.001658580076713619,
+            "signed_error_sd_bits": 0.006391332599102801,
+            "signed_error_q05_q50_q95_bits": [
+              -0.00940673998152346,
+              0.00047337242637668364,
+              0.012941255628365898
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.0004824998065357078,
+              0.0038770986818713604,
+              0.012941255628365898
+            ]
+          },
+          "design_vs_truth": {
+            "mae_bits": 0.06707120223055534,
+            "signed_bias_bits": -0.06707120223055534,
+            "signed_error_sd_bits": 0.02292141956550999,
+            "signed_error_q05_q50_q95_bits": [
+              -0.10041160664288677,
+              -0.06752939820200832,
+              -0.028939520967881126
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.028939520967881115,
+              0.06752939820200832,
+              0.10041160664288677
+            ]
+          },
+          "negative_ei_count": 0,
+          "max_grid_gap_bits": 1.047176154456153e-06,
+          "reader_check": "passed",
+          "mean_observational_function_rmse": 0.152920122502125,
+          "mean_target_function_rmse": 0.28856733767563025,
+          "mean_predicted_target_signal_variance": 0.5731991924247346,
+          "mean_fit_seconds": 3.2798153597240645,
+          "mean_elapsed_seconds": 3.317824413115159,
+          "mean_mlp_design_ei_variance_upper_bound_bits": 1.4402840677824664,
+          "parameter_count": 17025
+        }
+      },
+      "adjacent_width_comparisons": {
+        "32_to_64": {
+          "mean_bits": 0.0016904228186310137,
+          "ci95_bits": [
+            -0.016376035200912954,
+            0.017179231364458748
+          ],
+          "design_reference": {
+            "mean_bits": 0.0021644509716631307,
+            "ci95_bits": [
+              -0.015872031935154664,
+              0.01738778567526834
+            ]
+          },
+          "reader_check": "passed",
+          "verdict": "unresolved"
+        },
+        "64_to_128": {
+          "mean_bits": -0.004147776465231009,
+          "ci95_bits": [
+            -0.014230597762130204,
+            0.00607114726572409
+          ],
+          "design_reference": {
+            "mean_bits": -0.0037455376608235206,
+            "ci95_bits": [
+              -0.013805879497949121,
+              0.006519268536135749
+            ]
+          },
+          "reader_check": "passed",
+          "verdict": "unresolved"
+        }
+      }
+    },
+    "5": {
+      "routes": {
+        "rw": {
+          "mae_bits": 0.014817530707803107,
+          "signed_bias_bits": 0.0043999838722630176,
+          "signed_error_sd_bits": 0.018737658592378557,
+          "signed_error_q05_q50_q95_bits": [
+            -0.02135848786928355,
+            0.0059430087152388955,
+            0.027668455826283044
+          ],
+          "absolute_error_q05_q50_q95_bits": [
+            0.0005175991374462896,
+            0.01419755348656837,
+            0.035949776059750506
+          ],
+          "mean_ei_bits": 1.4891696426498469,
+          "mae_ci95_bits": [
+            0.011904745309676024,
+            0.018024173683150256
+          ],
+          "reader_vs_design": {
+            "mae_bits": 0.00842604377065063,
+            "signed_bias_bits": -0.004199896750995495,
+            "signed_error_sd_bits": 0.009587941315386886,
+            "signed_error_q05_q50_q95_bits": [
+              -0.019835703519178283,
+              -0.003389249734307098,
+              0.00850050673485923
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.0011341313505561113,
+              0.008027500415550004,
+              0.019835703519178276
+            ]
+          },
+          "design_vs_truth": {
+            "mae_bits": 0.014786514413340576,
+            "signed_bias_bits": 0.008599880623258511,
+            "signed_error_sd_bits": 0.015826422058432037,
+            "signed_error_q05_q50_q95_bits": [
+              -0.016398243942842727,
+              0.009906022091863087,
+              0.035334182989530116
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.0017236239359378126,
+              0.013738151653284736,
+              0.035334182989530116
+            ]
+          },
+          "negative_ei_count": 0,
+          "max_grid_gap_bits": 2.2497752325545406e-06,
+          "reader_check": "passed"
+        },
+        "32": {
+          "mae_bits": 0.10494508991697878,
+          "signed_bias_bits": -0.08768956755816504,
+          "signed_error_sd_bits": 0.10444794035543829,
+          "signed_error_q05_q50_q95_bits": [
+            -0.27776174894772104,
+            -0.08110333458558472,
+            0.05597934403143231
+          ],
+          "absolute_error_q05_q50_q95_bits": [
+            0.010480296539150414,
+            0.08507761451372231,
+            0.277761748947721
+          ],
+          "mean_ei_bits": 1.3970800912194188,
+          "mae_ci95_bits": [
+            0.08476487233330336,
+            0.1281511911330901
+          ],
+          "reader_vs_design": {
+            "mae_bits": 0.005275562766783485,
+            "signed_bias_bits": 0.0014209437939220434,
+            "signed_error_sd_bits": 0.006274667567117005,
+            "signed_error_q05_q50_q95_bits": [
+              -0.007506569675999919,
+              0.0017028380962543777,
+              0.012290848068321179
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.0007829273741666975,
+              0.00430001450190165,
+              0.012290848068321179
+            ]
+          },
+          "design_vs_truth": {
+            "mae_bits": 0.10517843523645955,
+            "signed_bias_bits": -0.08911051135208709,
+            "signed_error_sd_bits": 0.10407349540746029,
+            "signed_error_q05_q50_q95_bits": [
+              -0.282836493644496,
+              -0.08166075567256237,
+              0.04395061542573667
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.010005914404166472,
+              0.09364077489109146,
+              0.282836493644496
+            ]
+          },
+          "negative_ei_count": 0,
+          "max_grid_gap_bits": 1.4276436639537593e-06,
+          "reader_check": "passed",
+          "mean_observational_function_rmse": 0.1976916786949247,
+          "mean_target_function_rmse": 0.43614654190188035,
+          "mean_observed_signal_variance": 0.6934809742357331,
+          "mean_weighted_observed_signal_variance": 0.6515522685097997,
+          "mean_target_signal_variance": 0.6402677930765553,
+          "mean_predicted_target_signal_variance": 0.5563127676741876,
+          "mean_fit_seconds": 1.7698191451995322,
+          "mean_elapsed_seconds": 1.8032358980582406,
+          "mean_mlp_design_ei_variance_upper_bound_bits": 1.4156099569999274,
+          "parameter_count": 1185
+        },
+        "64": {
+          "mae_bits": 0.08328613296910073,
+          "signed_bias_bits": -0.08328613296910073,
+          "signed_error_sd_bits": 0.02844919103465581,
+          "signed_error_q05_q50_q95_bits": [
+            -0.12387318534450768,
+            -0.08599193661929527,
+            -0.02994014942709029
+          ],
+          "absolute_error_q05_q50_q95_bits": [
+            0.029940149427090258,
+            0.08599193661929527,
+            0.12387318534450767
+          ],
+          "mean_ei_bits": 1.401483525808483,
+          "mae_ci95_bits": [
+            0.07594232862324943,
+            0.09031827992177556
+          ],
+          "reader_vs_design": {
+            "mae_bits": 0.0052225214046018615,
+            "signed_bias_bits": 0.0018557002865113303,
+            "signed_error_sd_bits": 0.006214152623193766,
+            "signed_error_q05_q50_q95_bits": [
+              -0.005553865559351723,
+              0.0017419671586603735,
+              0.013392627145250843
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.0009309852032572508,
+              0.00411867600076099,
+              0.013392627145250843
+            ]
+          },
+          "design_vs_truth": {
+            "mae_bits": 0.08514183325561205,
+            "signed_bias_bits": -0.08514183325561205,
+            "signed_error_sd_bits": 0.028670419832800557,
+            "signed_error_q05_q50_q95_bits": [
+              -0.1200291999786627,
+              -0.08869423402522025,
+              -0.021812235458250923
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.021812235458250916,
+              0.08869423402522025,
+              0.12002919997866267
+            ]
+          },
+          "negative_ei_count": 0,
+          "max_grid_gap_bits": 1.1156952457458402e-06,
+          "reader_check": "passed",
+          "mean_observational_function_rmse": 0.1512456877521799,
+          "mean_target_function_rmse": 0.3499495674754837,
+          "mean_predicted_target_signal_variance": 0.5555461015743581,
+          "mean_fit_seconds": 2.3186846923548727,
+          "mean_elapsed_seconds": 2.344549863785505,
+          "mean_mlp_design_ei_variance_upper_bound_bits": 1.4205992664991196,
+          "parameter_count": 4417
+        },
+        "128": {
+          "mae_bits": 0.07229738432255116,
+          "signed_bias_bits": -0.07229738432255116,
+          "signed_error_sd_bits": 0.024753869566591678,
+          "signed_error_q05_q50_q95_bits": [
+            -0.11074343252618292,
+            -0.0739650261296062,
+            -0.034982527405883077
+          ],
+          "absolute_error_q05_q50_q95_bits": [
+            0.03498252740588303,
+            0.0739650261296062,
+            0.1107434325261829
+          ],
+          "mean_ei_bits": 1.4124722744550324,
+          "mae_ci95_bits": [
+            0.06603049956676094,
+            0.0784181711106632
+          ],
+          "reader_vs_design": {
+            "mae_bits": 0.0052235675999944865,
+            "signed_bias_bits": 0.001576522011504089,
+            "signed_error_sd_bits": 0.006371694327583582,
+            "signed_error_q05_q50_q95_bits": [
+              -0.0065036184926554165,
+              0.0013087186550981844,
+              0.013774330820508869
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.0008855912975950453,
+              0.004426647138235373,
+              0.013774330820508869
+            ]
+          },
+          "design_vs_truth": {
+            "mae_bits": 0.07387390633405524,
+            "signed_bias_bits": -0.07387390633405524,
+            "signed_error_sd_bits": 0.02457685610521529,
+            "signed_error_q05_q50_q95_bits": [
+              -0.11037580298654319,
+              -0.07542954276194513,
+              -0.0348823394845414
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.03488233948454139,
+              0.07542954276194513,
+              0.11037580298654319
+            ]
+          },
+          "negative_ei_count": 0,
+          "max_grid_gap_bits": 1.0555962723923784e-06,
+          "reader_check": "passed",
+          "mean_observational_function_rmse": 0.16975820890862922,
+          "mean_target_function_rmse": 0.3451265136325786,
+          "mean_predicted_target_signal_variance": 0.5670994737551526,
+          "mean_fit_seconds": 3.2770464416903753,
+          "mean_elapsed_seconds": 3.3152905229634295,
+          "mean_mlp_design_ei_variance_upper_bound_bits": 1.4335832192712572,
+          "parameter_count": 17025
+        }
+      },
+      "adjacent_width_comparisons": {
+        "32_to_64": {
+          "mean_bits": -0.02165895694787803,
+          "ci95_bits": [
+            -0.05774665167111514,
+            0.008413580508063453
+          ],
+          "design_reference": {
+            "mean_bits": -0.020036601980847505,
+            "ci95_bits": [
+              -0.05680255399591637,
+              0.01093334906334879
+            ]
+          },
+          "reader_check": "passed",
+          "verdict": "unresolved"
+        },
+        "64_to_128": {
+          "mean_bits": -0.010988748646549565,
+          "ci95_bits": [
+            -0.022715638006492993,
+            0.0017706937350492552
+          ],
+          "design_reference": {
+            "mean_bits": -0.011267926921556808,
+            "ci95_bits": [
+              -0.02298132193555287,
+              0.0014499318368055144
+            ]
+          },
+          "reader_check": "passed",
+          "verdict": "unresolved"
+        }
+      }
+    },
+    "6": {
+      "routes": {
+        "rw": {
+          "mae_bits": 0.015435313390013269,
+          "signed_bias_bits": -0.0006674200349361059,
+          "signed_error_sd_bits": 0.02017940390681352,
+          "signed_error_q05_q50_q95_bits": [
+            -0.030602836481531812,
+            0.0011149837799130369,
+            0.030750905446459545
+          ],
+          "absolute_error_q05_q50_q95_bits": [
+            0.001380092982831782,
+            0.013229994920989752,
+            0.046898896933505116
+          ],
+          "mean_ei_bits": 1.4841022387426475,
+          "mae_ci95_bits": [
+            0.012324300686762497,
+            0.018823995276287486
+          ],
+          "reader_vs_design": {
+            "mae_bits": 0.009555651435598563,
+            "signed_bias_bits": -0.004680061508468011,
+            "signed_error_sd_bits": 0.010540324640226377,
+            "signed_error_q05_q50_q95_bits": [
+              -0.02150334758775586,
+              -0.005923319470365618,
+              0.012715368824588798
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.0005760556043380438,
+              0.008194144110318713,
+              0.022684804994335114
+            ]
+          },
+          "design_vs_truth": {
+            "mae_bits": 0.01239344509681265,
+            "signed_bias_bits": 0.004012641473531905,
+            "signed_error_sd_bits": 0.015853859891720393,
+            "signed_error_q05_q50_q95_bits": [
+              -0.019846221154318354,
+              0.0032936277557020777,
+              0.029046153216701277
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.00048424306061520814,
+              0.010253193440567965,
+              0.03204458410290003
+            ]
+          },
+          "negative_ei_count": 0,
+          "max_grid_gap_bits": 2.7082543443412987e-06,
+          "reader_check": "passed"
+        },
+        "32": {
+          "mae_bits": 0.20282595674899584,
+          "signed_bias_bits": -0.17875309562918154,
+          "signed_error_sd_bits": 0.17672887542314455,
+          "signed_error_q05_q50_q95_bits": [
+            -0.4598713363685684,
+            -0.14811016115928655,
+            0.06656818442127727
+          ],
+          "absolute_error_q05_q50_q95_bits": [
+            0.024658431610460753,
+            0.15546018413607765,
+            0.4598713363685684
+          ],
+          "mean_ei_bits": 1.3060165631484024,
+          "mae_ci95_bits": [
+            0.16627222855589685,
+            0.2404435797052911
+          ],
+          "reader_vs_design": {
+            "mae_bits": 0.005338247627656971,
+            "signed_bias_bits": 0.0017720698306131469,
+            "signed_error_sd_bits": 0.0065369001663153825,
+            "signed_error_q05_q50_q95_bits": [
+              -0.006437073700645967,
+              0.0010513759025347902,
+              0.013432568994576784
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.0006451637997751836,
+              0.004769865149739316,
+              0.013432568994576784
+            ]
+          },
+          "design_vs_truth": {
+            "mae_bits": 0.2050733924805175,
+            "signed_bias_bits": -0.1805251654597947,
+            "signed_error_sd_bits": 0.17862330689168399,
+            "signed_error_q05_q50_q95_bits": [
+              -0.4595553394933307,
+              -0.14917235855601085,
+              0.0661883415512059
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.022623783291597133,
+              0.15424758103930825,
+              0.4595553394933306
+            ]
+          },
+          "negative_ei_count": 0,
+          "max_grid_gap_bits": 1.6809318528210326e-06,
+          "reader_check": "passed",
+          "mean_observational_function_rmse": 0.36819887787212574,
+          "mean_target_function_rmse": 0.5939772710117625,
+          "mean_observed_signal_variance": 0.6804369071867659,
+          "mean_weighted_observed_signal_variance": 0.6458563089614027,
+          "mean_target_signal_variance": 0.6396428548201166,
+          "mean_predicted_target_signal_variance": 0.49488848877549896,
+          "mean_fit_seconds": 1.7721136375330389,
+          "mean_elapsed_seconds": 1.8058767117870351,
+          "mean_mlp_design_ei_variance_upper_bound_bits": 1.3289363692344722,
+          "parameter_count": 1185
+        },
+        "64": {
+          "mae_bits": 0.10611565848326894,
+          "signed_bias_bits": -0.09185717250400456,
+          "signed_error_sd_bits": 0.0659359054958615,
+          "signed_error_q05_q50_q95_bits": [
+            -0.16105428183253415,
+            -0.10138305913429169,
+            0.012055660990441072
+          ],
+          "absolute_error_q05_q50_q95_bits": [
+            0.04190289861892214,
+            0.1032425241629269,
+            0.17067887042169594
+          ],
+          "mean_ei_bits": 1.3929124862735793,
+          "mae_ci95_bits": [
+            0.09659162033615826,
+            0.11583112224863198
+          ],
+          "reader_vs_design": {
+            "mae_bits": 0.005012390665942782,
+            "signed_bias_bits": 0.0013016411663242522,
+            "signed_error_sd_bits": 0.006238511239106063,
+            "signed_error_q05_q50_q95_bits": [
+              -0.006452640240636109,
+              0.0007045594731880378,
+              0.012317511573195767
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.0008980540336334996,
+              0.0039057640648855196,
+              0.012317511573195767
+            ]
+          },
+          "design_vs_truth": {
+            "mae_bits": 0.107029052875387,
+            "signed_bias_bits": -0.0931588136703288,
+            "signed_error_sd_bits": 0.06511402995212774,
+            "signed_error_q05_q50_q95_bits": [
+              -0.16169483414079372,
+              -0.10240423792990261,
+              0.013211828524463204
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.051861563569933045,
+              0.10554032702771232,
+              0.16398704815231163
+            ]
+          },
+          "negative_ei_count": 0,
+          "max_grid_gap_bits": 1.07842708141348e-06,
+          "reader_check": "passed",
+          "mean_observational_function_rmse": 0.19023703055376437,
+          "mean_target_function_rmse": 0.41316693358701306,
+          "mean_predicted_target_signal_variance": 0.5502689665726946,
+          "mean_fit_seconds": 2.3328520513450104,
+          "mean_elapsed_seconds": 2.358940359732757,
+          "mean_mlp_design_ei_variance_upper_bound_bits": 1.4116176849308912,
+          "parameter_count": 4417
+        },
+        "128": {
+          "mae_bits": 0.09148239441786377,
+          "signed_bias_bits": -0.09148239441786377,
+          "signed_error_sd_bits": 0.01955496545577583,
+          "signed_error_q05_q50_q95_bits": [
+            -0.1246153829758894,
+            -0.09148985843038548,
+            -0.060674060575780536
+          ],
+          "absolute_error_q05_q50_q95_bits": [
+            0.06067406057578051,
+            0.09148985843038548,
+            0.1246153829758894
+          ],
+          "mean_ei_bits": 1.3932872643597198,
+          "mae_ci95_bits": [
+            0.0865220667954154,
+            0.09628241279710426
+          ],
+          "reader_vs_design": {
+            "mae_bits": 0.00454400816472611,
+            "signed_bias_bits": 0.001258545960801468,
+            "signed_error_sd_bits": 0.006001991822604406,
+            "signed_error_q05_q50_q95_bits": [
+              -0.005734774997541247,
+              8.234795908013126e-05,
+              0.014047733481518275
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.0004847967359119521,
+              0.003249147860577506,
+              0.014047733481518275
+            ]
+          },
+          "design_vs_truth": {
+            "mae_bits": 0.09274094037866523,
+            "signed_bias_bits": -0.09274094037866523,
+            "signed_error_sd_bits": 0.019247240691781898,
+            "signed_error_q05_q50_q95_bits": [
+              -0.12448140827685354,
+              -0.09345450194021265,
+              -0.06280948839598167
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.06280948839598166,
+              0.09345450194021265,
+              0.12448140827685354
+            ]
+          },
+          "negative_ei_count": 0,
+          "max_grid_gap_bits": 1.0935049421512133e-06,
+          "reader_check": "passed",
+          "mean_observational_function_rmse": 0.18587361323374926,
+          "mean_target_function_rmse": 0.37223326640735027,
+          "mean_predicted_target_signal_variance": 0.5486772158009284,
+          "mean_fit_seconds": 3.281848165967191,
+          "mean_elapsed_seconds": 3.3198965998987355,
+          "mean_mlp_design_ei_variance_upper_bound_bits": 1.4132321643773882,
+          "parameter_count": 17025
+        }
+      },
+      "adjacent_width_comparisons": {
+        "32_to_64": {
+          "mean_bits": -0.09671029826572687,
+          "ci95_bits": [
+            -0.15818265910640675,
+            -0.039365617688296745
+          ],
+          "design_reference": {
+            "mean_bits": -0.09804433960513051,
+            "ci95_bits": [
+              -0.16116269728771812,
+              -0.03964141323696247
+            ]
+          },
+          "reader_check": "passed",
+          "verdict": "unresolved"
+        },
+        "64_to_128": {
+          "mean_bits": -0.01463326406540517,
+          "ci95_bits": [
+            -0.02945237181914416,
+            -9.835029282182844e-05
+          ],
+          "design_reference": {
+            "mean_bits": -0.014288112496721765,
+            "ci95_bits": [
+              -0.028098820301784462,
+              -0.0004886434325448689
+            ]
+          },
+          "reader_check": "passed",
+          "verdict": "unresolved"
+        }
+      }
+    },
+    "7": {
+      "routes": {
+        "rw": {
+          "mae_bits": 0.014317737003940139,
+          "signed_bias_bits": -0.0017212934695054174,
+          "signed_error_sd_bits": 0.018303031413775837,
+          "signed_error_q05_q50_q95_bits": [
+            -0.03184190912767063,
+            -0.0006890860205772675,
+            0.022508617572114482
+          ],
+          "absolute_error_q05_q50_q95_bits": [
+            0.0012287340859294393,
+            0.011334425754642719,
+            0.0337347136826449
+          ],
+          "mean_ei_bits": 1.4830483653080782,
+          "mae_ci95_bits": [
+            0.011572575508169331,
+            0.017283580516735862
+          ],
+          "reader_vs_design": {
+            "mae_bits": 0.010604431351230795,
+            "signed_bias_bits": -0.004723043410167564,
+            "signed_error_sd_bits": 0.012669615964329804,
+            "signed_error_q05_q50_q95_bits": [
+              -0.023172653187605186,
+              -0.004563710032260415,
+              0.016267992803186724
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.0010043380571229334,
+              0.008832284254675526,
+              0.023172653187605186
+            ]
+          },
+          "design_vs_truth": {
+            "mae_bits": 0.011370900401133787,
+            "signed_bias_bits": 0.003001749940662146,
+            "signed_error_sd_bits": 0.013623630921291954,
+            "signed_error_q05_q50_q95_bits": [
+              -0.02024334386655626,
+              0.0043733293940964035,
+              0.022606433159111393
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.001665281214964054,
+              0.010350838342988888,
+              0.02374591330779737
+            ]
+          },
+          "negative_ei_count": 0,
+          "max_grid_gap_bits": 2.1462734736132916e-06,
+          "reader_check": "passed"
+        },
+        "32": {
+          "mae_bits": 0.4447817852517185,
+          "signed_bias_bits": -0.4447817852517185,
+          "signed_error_sd_bits": 0.19698127807281826,
+          "signed_error_q05_q50_q95_bits": [
+            -0.668580214672906,
+            -0.44358527119494573,
+            -0.1642572811990093
+          ],
+          "absolute_error_q05_q50_q95_bits": [
+            0.1642572811990093,
+            0.44358527119494573,
+            0.668580214672906
+          ],
+          "mean_ei_bits": 1.0399878735258647,
+          "mae_ci95_bits": [
+            0.39838338001552703,
+            0.49684305027537495
+          ],
+          "reader_vs_design": {
+            "mae_bits": 0.008041181074468181,
+            "signed_bias_bits": 0.005168645910549912,
+            "signed_error_sd_bits": 0.008690626046375891,
+            "signed_error_q05_q50_q95_bits": [
+              -0.009779937840349395,
+              0.005004778394791187,
+              0.018014512649278013
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.0006042112512575359,
+              0.00823607439568319,
+              0.018014512649278013
+            ]
+          },
+          "design_vs_truth": {
+            "mae_bits": 0.44995043116226857,
+            "signed_bias_bits": -0.44995043116226857,
+            "signed_error_sd_bits": 0.20030220951252148,
+            "signed_error_q05_q50_q95_bits": [
+              -0.6880879726744719,
+              -0.4448011296195099,
+              -0.17708414666182665
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.17708414666182662,
+              0.4448011296195099,
+              0.6880879726744719
+            ]
+          },
+          "negative_ei_count": 0,
+          "max_grid_gap_bits": 3.4715711360600032e-06,
+          "reader_check": "passed",
+          "mean_observational_function_rmse": 0.5629359153984389,
+          "mean_target_function_rmse": 0.6731291847404453,
+          "mean_observed_signal_variance": 0.6744143611475887,
+          "mean_weighted_observed_signal_variance": 0.6445417190981652,
+          "mean_target_signal_variance": 0.6397493968323924,
+          "mean_predicted_target_signal_variance": 0.3163403677625252,
+          "mean_fit_seconds": 1.767780467417712,
+          "mean_elapsed_seconds": 1.7998379284981638,
+          "mean_mlp_design_ei_variance_upper_bound_bits": 1.0637436452120745,
+          "parameter_count": 1185
+        },
+        "64": {
+          "mae_bits": 0.12203175744344134,
+          "signed_bias_bits": -0.1021881595323602,
+          "signed_error_sd_bits": 0.08457123808078434,
+          "signed_error_q05_q50_q95_bits": [
+            -0.18823044206581863,
+            -0.12071753544760055,
+            0.02693871334030032
+          ],
+          "absolute_error_q05_q50_q95_bits": [
+            0.03648958771718124,
+            0.12385835117694954,
+            0.19078345998876484
+          ],
+          "mean_ei_bits": 1.3825814992452232,
+          "mae_ci95_bits": [
+            0.10933313531365318,
+            0.1350083574584707
+          ],
+          "reader_vs_design": {
+            "mae_bits": 0.004758157835130172,
+            "signed_bias_bits": 0.001159433796484292,
+            "signed_error_sd_bits": 0.005973821697582179,
+            "signed_error_q05_q50_q95_bits": [
+              -0.008463993231694377,
+              0.0010978738386835385,
+              0.010896691399726696
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.00011304469421649089,
+              0.003717237513107041,
+              0.011790113324665097
+            ]
+          },
+          "design_vs_truth": {
+            "mae_bits": 0.12408010719018536,
+            "signed_bias_bits": -0.1033475933288445,
+            "signed_error_sd_bits": 0.08632635645484174,
+            "signed_error_q05_q50_q95_bits": [
+              -0.19107926854126028,
+              -0.12015365026758895,
+              0.03313784262593221
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.03261840124090933,
+              0.12407336886754683,
+              0.1933649521550591
+            ]
+          },
+          "negative_ei_count": 0,
+          "max_grid_gap_bits": 1.1435878184418158e-06,
+          "reader_check": "passed",
+          "mean_observational_function_rmse": 0.23059438121327586,
+          "mean_target_function_rmse": 0.47466434701102195,
+          "mean_predicted_target_signal_variance": 0.5404121893947391,
+          "mean_fit_seconds": 2.3389065590376656,
+          "mean_elapsed_seconds": 2.3653803006901097,
+          "mean_mlp_design_ei_variance_upper_bound_bits": 1.3983764587994825,
+          "parameter_count": 4417
+        },
+        "128": {
+          "mae_bits": 0.09940815324711867,
+          "signed_bias_bits": -0.09940815324711867,
+          "signed_error_sd_bits": 0.027744733532636102,
+          "signed_error_q05_q50_q95_bits": [
+            -0.14554206424632335,
+            -0.09964440913286476,
+            -0.05415874024092605
+          ],
+          "absolute_error_q05_q50_q95_bits": [
+            0.05415874024092603,
+            0.09964440913286476,
+            0.14554206424632335
+          ],
+          "mean_ei_bits": 1.385361505530465,
+          "mae_ci95_bits": [
+            0.0924324652392687,
+            0.10628572338163339
+          ],
+          "reader_vs_design": {
+            "mae_bits": 0.004517135678655867,
+            "signed_bias_bits": 0.0018215936605138205,
+            "signed_error_sd_bits": 0.0055687377753459,
+            "signed_error_q05_q50_q95_bits": [
+              -0.008069478020893705,
+              0.0019916544243432366,
+              0.011439669138557937
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.0004355068774726912,
+              0.0036767945565152615,
+              0.01177145585421404
+            ]
+          },
+          "design_vs_truth": {
+            "mae_bits": 0.10122974690763246,
+            "signed_bias_bits": -0.10122974690763246,
+            "signed_error_sd_bits": 0.027545732851978776,
+            "signed_error_q05_q50_q95_bits": [
+              -0.14261998457837996,
+              -0.10325969056840856,
+              -0.05602044611000782
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.056020446110007796,
+              0.10325969056840856,
+              0.14261998457837996
+            ]
+          },
+          "negative_ei_count": 0,
+          "max_grid_gap_bits": 1.1217939577257141e-06,
+          "reader_check": "passed",
+          "mean_observational_function_rmse": 0.20501541916756666,
+          "mean_target_function_rmse": 0.41513151898262024,
+          "mean_predicted_target_signal_variance": 0.5416156626327114,
+          "mean_fit_seconds": 3.288039630527298,
+          "mean_elapsed_seconds": 3.3260270423411082,
+          "mean_mlp_design_ei_variance_upper_bound_bits": 1.4049319423287556,
+          "parameter_count": 17025
+        }
+      },
+      "adjacent_width_comparisons": {
+        "32_to_64": {
+          "mean_bits": -0.3227500278082773,
+          "ci95_bits": [
+            -0.4112574341836407,
+            -0.24981181989012125
+          ],
+          "design_reference": {
+            "mean_bits": -0.32587032397208315,
+            "ci95_bits": [
+              -0.41576783382442506,
+              -0.2520899774187523
+            ]
+          },
+          "reader_check": "passed",
+          "verdict": "wider lower"
+        },
+        "64_to_128": {
+          "mean_bits": -0.022623604196322686,
+          "ci95_bits": [
+            -0.04454329897897405,
+            -0.0011957084319895626
+          ],
+          "design_reference": {
+            "mean_bits": -0.022850360282552898,
+            "ci95_bits": [
+              -0.04511661429634608,
+              -0.0014489172200709706
+            ]
+          },
+          "reader_check": "passed",
+          "verdict": "unresolved"
+        }
+      }
+    },
+    "8": {
+      "routes": {
+        "rw": {
+          "mae_bits": 0.016341287526234337,
+          "signed_bias_bits": -0.003912038982159068,
+          "signed_error_sd_bits": 0.019695310148006795,
+          "signed_error_q05_q50_q95_bits": [
+            -0.031612157417168926,
+            -0.005499321727496231,
+            0.029058015226543193
+          ],
+          "absolute_error_q05_q50_q95_bits": [
+            0.0016776199744927057,
+            0.015226531367785845,
+            0.040773936800722305
+          ],
+          "mean_ei_bits": 1.4808576197954246,
+          "mae_ci95_bits": [
+            0.013527572245918214,
+            0.019263154093637307
+          ],
+          "reader_vs_design": {
+            "mae_bits": 0.011185281454645495,
+            "signed_bias_bits": -0.004473024700332447,
+            "signed_error_sd_bits": 0.012811779905456632,
+            "signed_error_q05_q50_q95_bits": [
+              -0.023670572753003292,
+              -0.005679983780434328,
+              0.016394275382275697
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.0007319704013290297,
+              0.010742806007564942,
+              0.023670572753003286
+            ]
+          },
+          "design_vs_truth": {
+            "mae_bits": 0.010098904852233215,
+            "signed_bias_bits": 0.000560985718173379,
+            "signed_error_sd_bits": 0.013724933459888403,
+            "signed_error_q05_q50_q95_bits": [
+              -0.021247871273678977,
+              0.00025867303918303275,
+              0.026952213636530446
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.00027536548166938734,
+              0.006887583568043754,
+              0.026952213636530446
+            ]
+          },
+          "negative_ei_count": 0,
+          "max_grid_gap_bits": 2.040012571091765e-06,
+          "reader_check": "passed"
+        },
+        "32": {
+          "mae_bits": 0.6962979874151467,
+          "signed_bias_bits": -0.6962979874151467,
+          "signed_error_sd_bits": 0.23793374484143828,
+          "signed_error_q05_q50_q95_bits": [
+            -1.263920035331988,
+            -0.6268646085467394,
+            -0.46552914553392094
+          ],
+          "absolute_error_q05_q50_q95_bits": [
+            0.4655291455339209,
+            0.6268646085467394,
+            1.263920035331988
+          ],
+          "mean_ei_bits": 0.7884716713624368,
+          "mae_ci95_bits": [
+            0.6395185331514925,
+            0.7582837803313046
+          ],
+          "reader_vs_design": {
+            "mae_bits": 0.00909015850581862,
+            "signed_bias_bits": 0.006736542027199865,
+            "signed_error_sd_bits": 0.0082861651363139,
+            "signed_error_q05_q50_q95_bits": [
+              -0.007829617263825578,
+              0.0070622344250264035,
+              0.019331556880363497
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.001376113444530147,
+              0.00788116256632898,
+              0.019331556880363497
+            ]
+          },
+          "design_vs_truth": {
+            "mae_bits": 0.7030345294423468,
+            "signed_bias_bits": -0.7030345294423468,
+            "signed_error_sd_bits": 0.23892390621465542,
+            "signed_error_q05_q50_q95_bits": [
+              -1.2728843454038246,
+              -0.6383031845774926,
+              -0.4738138634774743
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.4738138634774742,
+              0.6383031845774926,
+              1.2728843454038246
+            ]
+          },
+          "negative_ei_count": 0,
+          "max_grid_gap_bits": 3.7609193609400293e-06,
+          "reader_check": "passed",
+          "mean_observational_function_rmse": 0.6529121004338061,
+          "mean_target_function_rmse": 0.7227370976497091,
+          "mean_observed_signal_variance": 0.6683489793688435,
+          "mean_weighted_observed_signal_variance": 0.6417108660140923,
+          "mean_target_signal_variance": 0.6394816063703892,
+          "mean_predicted_target_signal_variance": 0.19493389057951535,
+          "mean_fit_seconds": 1.7660622138530016,
+          "mean_elapsed_seconds": 1.7967015813104807,
+          "mean_mlp_design_ei_variance_upper_bound_bits": 0.7968861720218415,
+          "parameter_count": 1185
+        },
+        "64": {
+          "mae_bits": 0.2894146963932905,
+          "signed_bias_bits": -0.2894146963932905,
+          "signed_error_sd_bits": 0.14192705347151782,
+          "signed_error_q05_q50_q95_bits": [
+            -0.5239915439060898,
+            -0.24554415892670445,
+            -0.12337910792987598
+          ],
+          "absolute_error_q05_q50_q95_bits": [
+            0.12337910792987593,
+            0.24554415892670445,
+            0.5239915439060897
+          ],
+          "mean_ei_bits": 1.1953549623842932,
+          "mae_ci95_bits": [
+            0.2545935313152834,
+            0.32582286221325446
+          ],
+          "reader_vs_design": {
+            "mae_bits": 0.007005780442162823,
+            "signed_bias_bits": 0.003335179487579406,
+            "signed_error_sd_bits": 0.007981665089435076,
+            "signed_error_q05_q50_q95_bits": [
+              -0.010906125727357262,
+              0.003958280901273259,
+              0.016527614913762045
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.0006355214033821111,
+              0.006380997024380108,
+              0.016527614913762045
+            ]
+          },
+          "design_vs_truth": {
+            "mae_bits": 0.29274987588086987,
+            "signed_bias_bits": -0.29274987588086987,
+            "signed_error_sd_bits": 0.14316736352740986,
+            "signed_error_q05_q50_q95_bits": [
+              -0.5125596752799343,
+              -0.24733491315136025,
+              -0.1289107208395662
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.12891072083956615,
+              0.24733491315136025,
+              0.5125596752799341
+            ]
+          },
+          "negative_ei_count": 0,
+          "max_grid_gap_bits": 1.6755236385002092e-06,
+          "reader_check": "passed",
+          "mean_observational_function_rmse": 0.4132499238460495,
+          "mean_target_function_rmse": 0.5750446519011848,
+          "mean_predicted_target_signal_variance": 0.402005573590433,
+          "mean_fit_seconds": 2.3367243874197205,
+          "mean_elapsed_seconds": 2.3618687201136104,
+          "mean_mlp_design_ei_variance_upper_bound_bits": 1.2135644047061858,
+          "parameter_count": 4417
+        },
+        "128": {
+          "mae_bits": 0.10741369022578602,
+          "signed_bias_bits": -0.10741369022578602,
+          "signed_error_sd_bits": 0.03447066642082843,
+          "signed_error_q05_q50_q95_bits": [
+            -0.15175472690159822,
+            -0.11380589747567593,
+            -0.04043434934048328
+          ],
+          "absolute_error_q05_q50_q95_bits": [
+            0.040434349340483275,
+            0.11380589747567593,
+            0.15175472690159822
+          ],
+          "mean_ei_bits": 1.3773559685517973,
+          "mae_ci95_bits": [
+            0.09849197972425212,
+            0.11576601610952263
+          ],
+          "reader_vs_design": {
+            "mae_bits": 0.005314288964345045,
+            "signed_bias_bits": 0.001640164116990465,
+            "signed_error_sd_bits": 0.00638972316569542,
+            "signed_error_q05_q50_q95_bits": [
+              -0.009647445662645037,
+              0.0024737493659090504,
+              0.009891233164429523
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              6.769538878264037e-05,
+              0.0041986566214754495,
+              0.010750570154302452
+            ]
+          },
+          "design_vs_truth": {
+            "mae_bits": 0.1090538543427765,
+            "signed_bias_bits": -0.1090538543427765,
+            "signed_error_sd_bits": 0.033373709084857844,
+            "signed_error_q05_q50_q95_bits": [
+              -0.15211358566557437,
+              -0.11642691442933117,
+              -0.04043356623152455
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.04043356623152452,
+              0.11642691442933117,
+              0.15211358566557434
+            ]
+          },
+          "negative_ei_count": 0,
+          "max_grid_gap_bits": 1.0769615761407891e-06,
+          "reader_check": "passed",
+          "mean_observational_function_rmse": 0.22513578586354205,
+          "mean_target_function_rmse": 0.4520098604736856,
+          "mean_predicted_target_signal_variance": 0.5338560954384037,
+          "mean_fit_seconds": 3.2892862874704103,
+          "mean_elapsed_seconds": 3.3278682389917473,
+          "mean_mlp_design_ei_variance_upper_bound_bits": 1.395773990693354,
+          "parameter_count": 17025
+        }
+      },
+      "adjacent_width_comparisons": {
+        "32_to_64": {
+          "mean_bits": -0.40688329102185633,
+          "ci95_bits": [
+            -0.500305282636343,
+            -0.31874158040870104
+          ],
+          "design_reference": {
+            "mean_bits": -0.4102846535614768,
+            "ci95_bits": [
+              -0.504072740660516,
+              -0.3215646601184271
+            ]
+          },
+          "reader_check": "passed",
+          "verdict": "wider lower"
+        },
+        "64_to_128": {
+          "mean_bits": -0.18200100616750442,
+          "ci95_bits": [
+            -0.23858097506320441,
+            -0.12771172558144253
+          ],
+          "design_reference": {
+            "mean_bits": -0.18369602153809336,
+            "ci95_bits": [
+              -0.24082030405022042,
+              -0.12885841060687359
+            ]
+          },
+          "reader_check": "passed",
+          "verdict": "wider lower"
+        }
+      }
+    },
+    "9": {
+      "routes": {
+        "rw": {
+          "mae_bits": 0.013687177580727532,
+          "signed_bias_bits": -0.003857347017408715,
+          "signed_error_sd_bits": 0.01688613643188574,
+          "signed_error_q05_q50_q95_bits": [
+            -0.03217216885336919,
+            -0.0027623586154853497,
+            0.028563758345431373
+          ],
+          "absolute_error_q05_q50_q95_bits": [
+            0.0007605332015446443,
+            0.012839302476505554,
+            0.03312443111743587
+          ],
+          "mean_ei_bits": 1.480912311760175,
+          "mae_ci95_bits": [
+            0.01111495875197361,
+            0.016371897283877907
+          ],
+          "reader_vs_design": {
+            "mae_bits": 0.010464165735008302,
+            "signed_bias_bits": -0.00615548782571956,
+            "signed_error_sd_bits": 0.01188861128097564,
+            "signed_error_q05_q50_q95_bits": [
+              -0.023904571336217106,
+              -0.006791507134688568,
+              0.013251509681680707
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.0007954665625831914,
+              0.009589689160509063,
+              0.023904571336217092
+            ]
+          },
+          "design_vs_truth": {
+            "mae_bits": 0.010949982819748598,
+            "signed_bias_bits": 0.0022981408083108446,
+            "signed_error_sd_bits": 0.012808495646091525,
+            "signed_error_q05_q50_q95_bits": [
+              -0.01837051670877461,
+              0.0037125660443806385,
+              0.021615482382887245
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.0009116818986866449,
+              0.010260930567448034,
+              0.02331079524827485
+            ]
+          },
+          "negative_ei_count": 0,
+          "max_grid_gap_bits": 2.1208603455669106e-06,
+          "reader_check": "passed"
+        },
+        "32": {
+          "mae_bits": 0.9538132184586302,
+          "signed_bias_bits": -0.9538132184586302,
+          "signed_error_sd_bits": 0.2143017614496478,
+          "signed_error_q05_q50_q95_bits": [
+            -1.3578826402148976,
+            -0.9509732148548456,
+            -0.6281744591812204
+          ],
+          "absolute_error_q05_q50_q95_bits": [
+            0.6281744591812203,
+            0.9509732148548456,
+            1.3578826402148974
+          ],
+          "mean_ei_bits": 0.5309564403189535,
+          "mae_ci95_bits": [
+            0.9007644850158821,
+            1.0077518897692224
+          ],
+          "reader_vs_design": {
+            "mae_bits": 0.010632597350237537,
+            "signed_bias_bits": 0.0089588637866263,
+            "signed_error_sd_bits": 0.00989073678335824,
+            "signed_error_q05_q50_q95_bits": [
+              -0.006905166442414656,
+              0.010333358131908665,
+              0.023461795467493256
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.001392134422882807,
+              0.010333358131908665,
+              0.023461795467493256
+            ]
+          },
+          "design_vs_truth": {
+            "mae_bits": 0.9627720822452562,
+            "signed_bias_bits": -0.9627720822452562,
+            "signed_error_sd_bits": 0.21723008609488795,
+            "signed_error_q05_q50_q95_bits": [
+              -1.3686329478524457,
+              -0.9567931095588588,
+              -0.6431560937398172
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.6431560937398171,
+              0.9567931095588588,
+              1.3686329478524455
+            ]
+          },
+          "negative_ei_count": 0,
+          "max_grid_gap_bits": 3.968388209929508e-06,
+          "reader_check": "passed",
+          "mean_observational_function_rmse": 0.7207750999525785,
+          "mean_target_function_rmse": 0.7747314623022618,
+          "mean_observed_signal_variance": 0.6640877370099626,
+          "mean_weighted_observed_signal_variance": 0.6435683728349083,
+          "mean_target_signal_variance": 0.6388501240183829,
+          "mean_predicted_target_signal_variance": 0.10713167587120973,
+          "mean_fit_seconds": 1.770678758310775,
+          "mean_elapsed_seconds": 1.801047577119122,
+          "mean_mlp_design_ei_variance_upper_bound_bits": 0.5346214589436677,
+          "parameter_count": 1185
+        },
+        "64": {
+          "mae_bits": 0.5205322657534502,
+          "signed_bias_bits": -0.5205322657534502,
+          "signed_error_sd_bits": 0.22198657135367034,
+          "signed_error_q05_q50_q95_bits": [
+            -0.8174875946785245,
+            -0.5123729883844105,
+            -0.25879867411169794
+          ],
+          "absolute_error_q05_q50_q95_bits": [
+            0.25879867411169794,
+            0.5123729883844105,
+            0.8174875946785236
+          ],
+          "mean_ei_bits": 0.9642373930241332,
+          "mae_ci95_bits": [
+            0.46830003417492816,
+            0.5795482001052348
+          ],
+          "reader_vs_design": {
+            "mae_bits": 0.007991880794215369,
+            "signed_bias_bits": 0.0046940088341556625,
+            "signed_error_sd_bits": 0.009123818642375298,
+            "signed_error_q05_q50_q95_bits": [
+              -0.011217125756332446,
+              0.005036429543549992,
+              0.021818963688973514
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.00034740428395662053,
+              0.006310513964657427,
+              0.021818963688973514
+            ]
+          },
+          "design_vs_truth": {
+            "mae_bits": 0.5252262745876058,
+            "signed_bias_bits": -0.5252262745876058,
+            "signed_error_sd_bits": 0.22479565034588864,
+            "signed_error_q05_q50_q95_bits": [
+              -0.8195118787623037,
+              -0.5166476045618441,
+              -0.25342593301890853
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.25342593301890853,
+              0.5166476045618441,
+              0.8195118787623028
+            ]
+          },
+          "negative_ei_count": 0,
+          "max_grid_gap_bits": 3.673549743787863e-06,
+          "reader_check": "passed",
+          "mean_observational_function_rmse": 0.5827725591733407,
+          "mean_target_function_rmse": 0.715295390530538,
+          "mean_predicted_target_signal_variance": 0.27064732579577266,
+          "mean_fit_seconds": 2.3372094694214565,
+          "mean_elapsed_seconds": 2.361988150049001,
+          "mean_mlp_design_ei_variance_upper_bound_bits": 0.9720810543689764,
+          "parameter_count": 4417
+        },
+        "128": {
+          "mae_bits": 0.18848890297196355,
+          "signed_bias_bits": -0.18716795079681783,
+          "signed_error_sd_bits": 0.08768231727481995,
+          "signed_error_q05_q50_q95_bits": [
+            -0.3551945482021345,
+            -0.17856243496989987,
+            -0.09794592413651444
+          ],
+          "absolute_error_q05_q50_q95_bits": [
+            0.09794592413651439,
+            0.17856243496989987,
+            0.3551945482021344
+          ],
+          "mean_ei_bits": 1.2976017079807654,
+          "mae_ci95_bits": [
+            0.16836086391184102,
+            0.21083812972352875
+          ],
+          "reader_vs_design": {
+            "mae_bits": 0.005202361991655924,
+            "signed_bias_bits": 0.0022406038792431304,
+            "signed_error_sd_bits": 0.005997307430420844,
+            "signed_error_q05_q50_q95_bits": [
+              -0.007588537398153538,
+              0.002077711070110233,
+              0.01120791164590331
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.0009552300188893192,
+              0.004288299406892682,
+              0.01205599433468619
+            ]
+          },
+          "design_vs_truth": {
+            "mae_bits": 0.19078214542889918,
+            "signed_bias_bits": -0.189408554676061,
+            "signed_error_sd_bits": 0.08775304915103498,
+            "signed_error_q05_q50_q95_bits": [
+              -0.3509601623421692,
+              -0.17801694949196922,
+              -0.10298993492374228
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.10298993492374224,
+              0.17801694949196922,
+              0.3509601623421691
+            ]
+          },
+          "negative_ei_count": 0,
+          "max_grid_gap_bits": 1.6099282915682522e-06,
+          "reader_check": "passed",
+          "mean_observational_function_rmse": 0.32046399913655416,
+          "mean_target_function_rmse": 0.5425074630142377,
+          "mean_predicted_target_signal_variance": 0.46847719486183786,
+          "mean_fit_seconds": 3.28820040562811,
+          "mean_elapsed_seconds": 3.3270838979476443,
+          "mean_mlp_design_ei_variance_upper_bound_bits": 1.3117735193627247,
+          "parameter_count": 17025
+        }
+      },
+      "adjacent_width_comparisons": {
+        "32_to_64": {
+          "mean_bits": -0.4332809527051799,
+          "ci95_bits": [
+            -0.5351362402693325,
+            -0.3143318006975739
+          ],
+          "design_reference": {
+            "mean_bits": -0.43754580765765044,
+            "ci95_bits": [
+              -0.5405018403666527,
+              -0.31767475007433554
+            ]
+          },
+          "reader_check": "passed",
+          "verdict": "wider lower"
+        },
+        "64_to_128": {
+          "mean_bits": -0.33204336278148666,
+          "ci95_bits": [
+            -0.43572061228064657,
+            -0.24557030713737812
+          ],
+          "design_reference": {
+            "mean_bits": -0.33444412915870664,
+            "ci95_bits": [
+              -0.43916087752739846,
+              -0.24736092246459354
+            ]
+          },
+          "reader_check": "passed",
+          "verdict": "wider lower"
+        }
+      }
+    },
+    "10": {
+      "routes": {
+        "rw": {
+          "mae_bits": 0.01384148995242031,
+          "signed_bias_bits": -0.005214523804119183,
+          "signed_error_sd_bits": 0.016024997419349887,
+          "signed_error_q05_q50_q95_bits": [
+            -0.028063859381375456,
+            -0.003554461651510743,
+            0.02258095697306466
+          ],
+          "absolute_error_q05_q50_q95_bits": [
+            0.0013865423625546325,
+            0.014055286278595092,
+            0.030725093592489157
+          ],
+          "mean_ei_bits": 1.4795551349734641,
+          "mae_ci95_bits": [
+            0.01147968083212072,
+            0.01622767700302518
+          ],
+          "reader_vs_design": {
+            "mae_bits": 0.00987458011613566,
+            "signed_bias_bits": -0.004430111257696627,
+            "signed_error_sd_bits": 0.011467513365201725,
+            "signed_error_q05_q50_q95_bits": [
+              -0.022117406460760092,
+              -0.005929589728480789,
+              0.013529869916941582
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.0004763174614506594,
+              0.00829939216824016,
+              0.02211740646076009
+            ]
+          },
+          "design_vs_truth": {
+            "mae_bits": 0.010272565749864645,
+            "signed_bias_bits": -0.0007844125464225564,
+            "signed_error_sd_bits": 0.012285157656058063,
+            "signed_error_q05_q50_q95_bits": [
+              -0.018086526853606667,
+              -0.0015249180708895027,
+              0.01640903576602608
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.0017453620414085937,
+              0.009272514312338886,
+              0.02191715533902295
+            ]
+          },
+          "negative_ei_count": 0,
+          "max_grid_gap_bits": 2.4396290236872176e-06,
+          "reader_check": "passed"
+        },
+        "32": {
+          "mae_bits": 1.2343073137570795,
+          "signed_bias_bits": -1.2343073137570795,
+          "signed_error_sd_bits": 0.17503381733832066,
+          "signed_error_q05_q50_q95_bits": [
+            -1.4452072246613878,
+            -1.2247014109878789,
+            -0.8997249461418632
+          ],
+          "absolute_error_q05_q50_q95_bits": [
+            0.8997249461418632,
+            1.2247014109878789,
+            1.4452072246613878
+          ],
+          "mean_ei_bits": 0.250462345020504,
+          "mae_ci95_bits": [
+            1.1896803692198965,
+            1.2771128723199385
+          ],
+          "reader_vs_design": {
+            "mae_bits": 0.015513363870681304,
+            "signed_bias_bits": 0.01464964584631719,
+            "signed_error_sd_bits": 0.009600004170844037,
+            "signed_error_q05_q50_q95_bits": [
+              -0.0019462125199873725,
+              0.015010304944590602,
+              0.028824517618619438
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.0019005874377831051,
+              0.015010304944590602,
+              0.028824517618619438
+            ]
+          },
+          "design_vs_truth": {
+            "mae_bits": 1.248956959603397,
+            "signed_bias_bits": -1.248956959603397,
+            "signed_error_sd_bits": 0.17689205370114797,
+            "signed_error_q05_q50_q95_bits": [
+              -1.4539829392295818,
+              -1.2339310642465044,
+              -0.917834476592111
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.917834476592111,
+              1.2339310642465044,
+              1.4539829392295818
+            ]
+          },
+          "negative_ei_count": 0,
+          "max_grid_gap_bits": 3.986332265282222e-06,
+          "reader_check": "passed",
+          "mean_observational_function_rmse": 0.764319014105891,
+          "mean_target_function_rmse": 0.8005414024739367,
+          "mean_observed_signal_variance": 0.6599241428773905,
+          "mean_weighted_observed_signal_variance": 0.6396748848860204,
+          "mean_target_signal_variance": 0.6407758695852445,
+          "mean_predicted_target_signal_variance": 0.040804629661527266,
+          "mean_fit_seconds": 1.7790433409623803,
+          "mean_elapsed_seconds": 1.8084413082028428,
+          "mean_mlp_design_ei_variance_upper_bound_bits": 0.2458559869870163,
+          "parameter_count": 1185
+        },
+        "64": {
+          "mae_bits": 0.8367970389392114,
+          "signed_bias_bits": -0.8367970389392114,
+          "signed_error_sd_bits": 0.20235746050212847,
+          "signed_error_q05_q50_q95_bits": [
+            -1.1876371799445615,
+            -0.8078472679221345,
+            -0.5819709280990517
+          ],
+          "absolute_error_q05_q50_q95_bits": [
+            0.5819709280990516,
+            0.8078472679221345,
+            1.1876371799445613
+          ],
+          "mean_ei_bits": 0.6479726198383722,
+          "mae_ci95_bits": [
+            0.7874165970004489,
+            0.8888541081620728
+          ],
+          "reader_vs_design": {
+            "mae_bits": 0.009858379679119456,
+            "signed_bias_bits": 0.008342075443590427,
+            "signed_error_sd_bits": 0.009023700279482271,
+            "signed_error_q05_q50_q95_bits": [
+              -0.005774705605976504,
+              0.007455796480901666,
+              0.020868115079948568
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.0008167943687664159,
+              0.008171065183008475,
+              0.020868115079948568
+            ]
+          },
+          "design_vs_truth": {
+            "mae_bits": 0.8451391143828018,
+            "signed_bias_bits": -0.8451391143828018,
+            "signed_error_sd_bits": 0.20389830766709457,
+            "signed_error_q05_q50_q95_bits": [
+              -1.2006687050940168,
+              -0.8153833616446421,
+              -0.5845010962972931
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.5845010962972931,
+              0.8153833616446421,
+              1.2006687050940168
+            ]
+          },
+          "negative_ei_count": 0,
+          "max_grid_gap_bits": 3.9417727910606715e-06,
+          "reader_check": "passed",
+          "mean_observational_function_rmse": 0.6931619579385404,
+          "mean_target_function_rmse": 0.7782380736342172,
+          "mean_predicted_target_signal_variance": 0.13963249164756478,
+          "mean_fit_seconds": 2.3304774693368624,
+          "mean_elapsed_seconds": 2.3541923589228344,
+          "mean_mlp_design_ei_variance_upper_bound_bits": 0.649431211792565,
+          "parameter_count": 4417
+        },
+        "128": {
+          "mae_bits": 0.4324278266610631,
+          "signed_bias_bits": -0.4324278266610631,
+          "signed_error_sd_bits": 0.1253181980054337,
+          "signed_error_q05_q50_q95_bits": [
+            -0.7001836097484596,
+            -0.4193655320771238,
+            -0.2724557238710192
+          ],
+          "absolute_error_q05_q50_q95_bits": [
+            0.2724557238710192,
+            0.4193655320771238,
+            0.7001836097484595
+          ],
+          "mean_ei_bits": 1.0523418321165203,
+          "mae_ci95_bits": [
+            0.40158039252316197,
+            0.4644092434566942
+          ],
+          "reader_vs_design": {
+            "mae_bits": 0.005267277768537023,
+            "signed_bias_bits": 0.001903102392285742,
+            "signed_error_sd_bits": 0.006170225847808842,
+            "signed_error_q05_q50_q95_bits": [
+              -0.007525908728933639,
+              0.002415429163238114,
+              0.010116581588235515
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.0004953083426221472,
+              0.004629123417925096,
+              0.010834584605912223
+            ]
+          },
+          "design_vs_truth": {
+            "mae_bits": 0.4343309290533489,
+            "signed_bias_bits": -0.4343309290533489,
+            "signed_error_sd_bits": 0.12655950367280963,
+            "signed_error_q05_q50_q95_bits": [
+              -0.7013758837793951,
+              -0.42510391326491725,
+              -0.27468304814989425
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.27468304814989425,
+              0.42510391326491725,
+              0.7013758837793951
+            ]
+          },
+          "negative_ei_count": 0,
+          "max_grid_gap_bits": 1.693163914406881e-06,
+          "reader_check": "passed",
+          "mean_observational_function_rmse": 0.5585241041474963,
+          "mean_target_function_rmse": 0.743420749455865,
+          "mean_predicted_target_signal_variance": 0.3050952963156916,
+          "mean_fit_seconds": 3.2917976193750897,
+          "mean_elapsed_seconds": 3.3291997853821766,
+          "mean_mlp_design_ei_variance_upper_bound_bits": 1.056259737422527,
+          "parameter_count": 17025
+        }
+      },
+      "adjacent_width_comparisons": {
+        "32_to_64": {
+          "mean_bits": -0.39751027481786816,
+          "ci95_bits": [
+            -0.4940630174335493,
+            -0.29394173659465295
+          ],
+          "design_reference": {
+            "mean_bits": -0.4038178452205949,
+            "ci95_bits": [
+              -0.5008569999193234,
+              -0.2985503893804559
+            ]
+          },
+          "reader_check": "passed",
+          "verdict": "wider lower"
+        },
+        "64_to_128": {
+          "mean_bits": -0.4043692122781482,
+          "ci95_bits": [
+            -0.5042343820920622,
+            -0.3127056068664363
+          ],
+          "design_reference": {
+            "mean_bits": -0.4108081853294529,
+            "ci95_bits": [
+              -0.5119074257808277,
+              -0.31764695624415074
+            ]
+          },
+          "reader_check": "passed",
+          "verdict": "wider lower"
+        }
+      }
+    },
+    "11": {
+      "routes": {
+        "rw": {
+          "mae_bits": 0.016669284777467933,
+          "signed_bias_bits": -0.005791493923545373,
+          "signed_error_sd_bits": 0.018948492243809435,
+          "signed_error_q05_q50_q95_bits": [
+            -0.03888906152190309,
+            -0.00833924930080665,
+            0.024071512634899872
+          ],
+          "absolute_error_q05_q50_q95_bits": [
+            0.0037569086328011706,
+            0.015054293488669601,
+            0.038889061521903086
+          ],
+          "mean_ei_bits": 1.4789781648540383,
+          "mae_ci95_bits": [
+            0.014096737535556654,
+            0.019388102446959484
+          ],
+          "reader_vs_design": {
+            "mae_bits": 0.011306647603378043,
+            "signed_bias_bits": -0.007754795435239373,
+            "signed_error_sd_bits": 0.012568040808236178,
+            "signed_error_q05_q50_q95_bits": [
+              -0.031210030525401933,
+              -0.006384699812199357,
+              0.008097193894651805
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.0013912582227705195,
+              0.008871772049194315,
+              0.03121003052540193
+            ]
+          },
+          "design_vs_truth": {
+            "mae_bits": 0.010928716954334268,
+            "signed_bias_bits": 0.0019633015116940007,
+            "signed_error_sd_bits": 0.013099849015800507,
+            "signed_error_q05_q50_q95_bits": [
+              -0.01749278582905508,
+              0.003123796431142578,
+              0.022982609859442765
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.001244836927202886,
+              0.010553762125503185,
+              0.025509159997672254
+            ]
+          },
+          "negative_ei_count": 0,
+          "max_grid_gap_bits": 2.7788910219594953e-06,
+          "reader_check": "passed"
+        },
+        "32": {
+          "mae_bits": 1.3095006191484364,
+          "signed_bias_bits": -1.3095006191484364,
+          "signed_error_sd_bits": 0.12471562245441245,
+          "signed_error_q05_q50_q95_bits": [
+            -1.4424817277204038,
+            -1.3563768822684994,
+            -1.081576163077399
+          ],
+          "absolute_error_q05_q50_q95_bits": [
+            1.081576163077399,
+            1.3563768822684994,
+            1.4424817277204038
+          ],
+          "mean_ei_bits": 0.17526903962914736,
+          "mae_ci95_bits": [
+            1.2777891229984812,
+            1.340215526786008
+          ],
+          "reader_vs_design": {
+            "mae_bits": 0.01576981431263142,
+            "signed_bias_bits": 0.014826160468437,
+            "signed_error_sd_bits": 0.010450240328677727,
+            "signed_error_q05_q50_q95_bits": [
+              -0.0006289149192132792,
+              0.015752083802862887,
+              0.029430235608478284
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.0018016004576989347,
+              0.015752083802862887,
+              0.029430235608478284
+            ]
+          },
+          "design_vs_truth": {
+            "mae_bits": 1.324326779616873,
+            "signed_bias_bits": -1.324326779616873,
+            "signed_error_sd_bits": 0.12771365711654042,
+            "signed_error_q05_q50_q95_bits": [
+              -1.4518013324719454,
+              -1.370227182466619,
+              -1.088005400056888
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              1.088005400056888,
+              1.370227182466619,
+              1.4518013324719454
+            ]
+          },
+          "negative_ei_count": 0,
+          "max_grid_gap_bits": 3.935278065914094e-06,
+          "reader_check": "passed",
+          "mean_observational_function_rmse": 0.775755563101368,
+          "mean_target_function_rmse": 0.8028778565357643,
+          "mean_observed_signal_variance": 0.6581378771765063,
+          "mean_weighted_observed_signal_variance": 0.6429774478421452,
+          "mean_target_signal_variance": 0.6390819530748376,
+          "mean_predicted_target_signal_variance": 0.025915489462971623,
+          "mean_fit_seconds": 1.7701746770491202,
+          "mean_elapsed_seconds": 1.8001014542765916,
+          "mean_mlp_design_ei_variance_upper_bound_bits": 0.16940070571353175,
+          "parameter_count": 1185
+        },
+        "64": {
+          "mae_bits": 1.0975808407653844,
+          "signed_bias_bits": -1.0975808407653844,
+          "signed_error_sd_bits": 0.16689962613582843,
+          "signed_error_q05_q50_q95_bits": [
+            -1.4001629402742661,
+            -1.0946409956651677,
+            -0.8664045975876473
+          ],
+          "absolute_error_q05_q50_q95_bits": [
+            0.8664045975876473,
+            1.0946409956651677,
+            1.4001629402742661
+          ],
+          "mean_ei_bits": 0.38718881801219907,
+          "mae_ci95_bits": [
+            1.055898772627722,
+            1.1392926273669641
+          ],
+          "reader_vs_design": {
+            "mae_bits": 0.011912786044703558,
+            "signed_bias_bits": 0.010263723285571397,
+            "signed_error_sd_bits": 0.010498202060652311,
+            "signed_error_q05_q50_q95_bits": [
+              -0.005742160768265186,
+              0.010075714868597596,
+              0.024826273397528634
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.0015153758012818764,
+              0.010148910558798907,
+              0.024826273397528634
+            ]
+          },
+          "design_vs_truth": {
+            "mae_bits": 1.107844564050956,
+            "signed_bias_bits": -1.107844564050956,
+            "signed_error_sd_bits": 0.17123691414181183,
+            "signed_error_q05_q50_q95_bits": [
+              -1.4231020131530752,
+              -1.104427467885305,
+              -0.8723908758178794
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.8723908758178794,
+              1.104427467885305,
+              1.423102013153075
+            ]
+          },
+          "negative_ei_count": 0,
+          "max_grid_gap_bits": 3.977839726387877e-06,
+          "reader_check": "passed",
+          "mean_observational_function_rmse": 0.7449594048783613,
+          "mean_target_function_rmse": 0.8001777521353922,
+          "mean_predicted_target_signal_variance": 0.06872635448542573,
+          "mean_fit_seconds": 2.3258932694482306,
+          "mean_elapsed_seconds": 2.348664899977545,
+          "mean_mlp_design_ei_variance_upper_bound_bits": 0.3886627800536485,
+          "parameter_count": 4417
+        },
+        "128": {
+          "mae_bits": 0.808843905277601,
+          "signed_bias_bits": -0.808843905277601,
+          "signed_error_sd_bits": 0.19399099614607562,
+          "signed_error_q05_q50_q95_bits": [
+            -1.1530666572849542,
+            -0.7822720539704467,
+            -0.5562395062986688
+          ],
+          "absolute_error_q05_q50_q95_bits": [
+            0.5562395062986688,
+            0.7822720539704467,
+            1.1530666572849542
+          ],
+          "mean_ei_bits": 0.6759257534999826,
+          "mae_ci95_bits": [
+            0.761193241569297,
+            0.8581885546110036
+          ],
+          "reader_vs_design": {
+            "mae_bits": 0.008935968357786712,
+            "signed_bias_bits": 0.0053061737548712766,
+            "signed_error_sd_bits": 0.009857061353529529,
+            "signed_error_q05_q50_q95_bits": [
+              -0.011876063152598527,
+              0.004205898875246805,
+              0.0184128697824084
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.0002459882057294305,
+              0.008278522502903174,
+              0.02348965200754414
+            ]
+          },
+          "design_vs_truth": {
+            "mae_bits": 0.8141500790324722,
+            "signed_bias_bits": -0.8141500790324722,
+            "signed_error_sd_bits": 0.19777738098010225,
+            "signed_error_q05_q50_q95_bits": [
+              -1.1641537590870725,
+              -0.7666185964954144,
+              -0.5586722597430946
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.5586722597430945,
+              0.7666185964954144,
+              1.1641537590870723
+            ]
+          },
+          "negative_ei_count": 0,
+          "max_grid_gap_bits": 3.856778636235347e-06,
+          "reader_check": "passed",
+          "mean_observational_function_rmse": 0.6825166788670817,
+          "mean_target_function_rmse": 0.793163017945189,
+          "mean_predicted_target_signal_variance": 0.14844476890127864,
+          "mean_fit_seconds": 3.283379534740622,
+          "mean_elapsed_seconds": 3.3193321937695144,
+          "mean_mlp_design_ei_variance_upper_bound_bits": 0.6780148305922815,
+          "parameter_count": 17025
+        }
+      },
+      "adjacent_width_comparisons": {
+        "32_to_64": {
+          "mean_bits": -0.21191977838305162,
+          "ci95_bits": [
+            -0.2850533709616654,
+            -0.13554465658656265
+          ],
+          "design_reference": {
+            "mean_bits": -0.21648221556591726,
+            "ci95_bits": [
+              -0.29166083394178943,
+              -0.138531291866056
+            ]
+          },
+          "reader_check": "passed",
+          "verdict": "wider lower"
+        },
+        "64_to_128": {
+          "mean_bits": -0.2887369354877836,
+          "ci95_bits": [
+            -0.39953864658296867,
+            -0.1770891350278558
+          ],
+          "design_reference": {
+            "mean_bits": -0.2936944850184837,
+            "ci95_bits": [
+              -0.40656456698870236,
+              -0.1801688276796189
+            ]
+          },
+          "reader_check": "passed",
+          "verdict": "wider lower"
+        }
+      }
+    },
+    "12": {
+      "routes": {
+        "rw": {
+          "mae_bits": 0.013967082848822702,
+          "signed_bias_bits": -0.0037406600655146044,
+          "signed_error_sd_bits": 0.0183862322532229,
+          "signed_error_q05_q50_q95_bits": [
+            -0.02942815551264736,
+            -0.005601105770722703,
+            0.020591095406076163
+          ],
+          "absolute_error_q05_q50_q95_bits": [
+            0.0016250616408376329,
+            0.010900155831457647,
+            0.035673270668670716
+          ],
+          "mean_ei_bits": 1.4810289987120688,
+          "mae_ci95_bits": [
+            0.011066604521973793,
+            0.017278838620597148
+          ],
+          "reader_vs_design": {
+            "mae_bits": 0.00960519232945678,
+            "signed_bias_bits": -0.0038778035991096083,
+            "signed_error_sd_bits": 0.011232561954705322,
+            "signed_error_q05_q50_q95_bits": [
+              -0.021185867000627235,
+              -0.0038194852404958013,
+              0.013168646993566445
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.0009313113052170863,
+              0.009054475672915063,
+              0.021374962680988107
+            ]
+          },
+          "design_vs_truth": {
+            "mae_bits": 0.009778997781089727,
+            "signed_bias_bits": 0.00013714353359500404,
+            "signed_error_sd_bits": 0.013101161238405103,
+            "signed_error_q05_q50_q95_bits": [
+              -0.01938789168480527,
+              6.018893144099646e-05,
+              0.022986786332374602
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.0005431285174160028,
+              0.007743567392194506,
+              0.02610861965089266
+            ]
+          },
+          "negative_ei_count": 0,
+          "max_grid_gap_bits": 2.663100030497745e-06,
+          "reader_check": "passed"
+        },
+        "32": {
+          "mae_bits": 1.394970933296898,
+          "signed_bias_bits": -1.394970933296898,
+          "signed_error_sd_bits": 0.07338498209296718,
+          "signed_error_q05_q50_q95_bits": [
+            -1.4505208206965847,
+            -1.4176247518557348,
+            -1.2486386761407031
+          ],
+          "absolute_error_q05_q50_q95_bits": [
+            1.248638676140703,
+            1.4176247518557348,
+            1.4505208206965847
+          ],
+          "mean_ei_bits": 0.0897987254806856,
+          "mae_ci95_bits": [
+            1.3753369436850238,
+            1.412015525943028
+          ],
+          "reader_vs_design": {
+            "mae_bits": 0.017650659679234435,
+            "signed_bias_bits": 0.01694796398010698,
+            "signed_error_sd_bits": 0.010854950816517165,
+            "signed_error_q05_q50_q95_bits": [
+              -0.0011646968786935023,
+              0.018105332306944555,
+              0.03036205141332357
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.0010873417509429828,
+              0.018105332306944555,
+              0.03036205141332357
+            ]
+          },
+          "design_vs_truth": {
+            "mae_bits": 1.4119188972770051,
+            "signed_bias_bits": -1.4119188972770051,
+            "signed_error_sd_bits": 0.07495147585152141,
+            "signed_error_q05_q50_q95_bits": [
+              -1.4645991039463064,
+              -1.4394076285663422,
+              -1.2609690017766668
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              1.2609690017766668,
+              1.4394076285663422,
+              1.4645991039463064
+            ]
+          },
+          "negative_ei_count": 0,
+          "max_grid_gap_bits": 4.163613848473524e-06,
+          "reader_check": "passed",
+          "mean_observational_function_rmse": 0.7844128631349611,
+          "mean_target_function_rmse": 0.8039611617202745,
+          "mean_observed_signal_variance": 0.6579815330394663,
+          "mean_weighted_observed_signal_variance": 0.6409749165816365,
+          "mean_target_signal_variance": 0.6395470431097366,
+          "mean_predicted_target_signal_variance": 0.010629225008868003,
+          "mean_fit_seconds": 1.7675838576319316,
+          "mean_elapsed_seconds": 1.7962215748770782,
+          "mean_mlp_design_ei_variance_upper_bound_bits": 0.07586675248741427,
+          "parameter_count": 1185
+        },
+        "64": {
+          "mae_bits": 1.2690113903305738,
+          "signed_bias_bits": -1.2690113903305738,
+          "signed_error_sd_bits": 0.1348436430156649,
+          "signed_error_q05_q50_q95_bits": [
+            -1.4329321298107651,
+            -1.2844587646500205,
+            -1.0507790413506815
+          ],
+          "absolute_error_q05_q50_q95_bits": [
+            1.0507790413506815,
+            1.2844587646500205,
+            1.4329321298107651
+          ],
+          "mean_ei_bits": 0.2157582684470096,
+          "mae_ci95_bits": [
+            1.2346883376086646,
+            1.3022643295984946
+          ],
+          "reader_vs_design": {
+            "mae_bits": 0.015146416147269444,
+            "signed_bias_bits": 0.014740832777924828,
+            "signed_error_sd_bits": 0.010278856154788771,
+            "signed_error_q05_q50_q95_bits": [
+              -0.0015203087972645549,
+              0.015156044229356236,
+              0.03208210230093945
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.0014118104999934797,
+              0.015156044229356236,
+              0.03208210230093945
+            ]
+          },
+          "design_vs_truth": {
+            "mae_bits": 1.2837522231084992,
+            "signed_bias_bits": -1.2837522231084992,
+            "signed_error_sd_bits": 0.13763464789703134,
+            "signed_error_q05_q50_q95_bits": [
+              -1.4482525791981673,
+              -1.3021124117096552,
+              -1.0518137795659475
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              1.0518137795659475,
+              1.3021124117096552,
+              1.4482525791981673
+            ]
+          },
+          "negative_ei_count": 0,
+          "max_grid_gap_bits": 4.055821278103888e-06,
+          "reader_check": "passed",
+          "mean_observational_function_rmse": 0.77242179404057,
+          "mean_target_function_rmse": 0.8059295498870396,
+          "mean_predicted_target_signal_variance": 0.03302655184425068,
+          "mean_fit_seconds": 2.329191308980808,
+          "mean_elapsed_seconds": 2.351692174390579,
+          "mean_mlp_design_ei_variance_upper_bound_bits": 0.21080950946475677,
+          "parameter_count": 4417
+        },
+        "128": {
+          "mae_bits": 1.0857246977187103,
+          "signed_bias_bits": -1.0857246977187103,
+          "signed_error_sd_bits": 0.15072556106976218,
+          "signed_error_q05_q50_q95_bits": [
+            -1.358268366617603,
+            -1.0858281760317678,
+            -0.8438624231211581
+          ],
+          "absolute_error_q05_q50_q95_bits": [
+            0.8438624231211579,
+            1.0858281760317678,
+            1.358268366617603
+          ],
+          "mean_ei_bits": 0.39904496105887355,
+          "mae_ci95_bits": [
+            1.0479761032777137,
+            1.123714657320919
+          ],
+          "reader_vs_design": {
+            "mae_bits": 0.012100734467327949,
+            "signed_bias_bits": 0.010725135723205858,
+            "signed_error_sd_bits": 0.010687314601051575,
+            "signed_error_q05_q50_q95_bits": [
+              -0.00435708555589731,
+              0.009117952219650338,
+              0.027752360043755146
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.0006034830213337173,
+              0.009117952219650338,
+              0.027752360043755146
+            ]
+          },
+          "design_vs_truth": {
+            "mae_bits": 1.096449833441916,
+            "signed_bias_bits": -1.096449833441916,
+            "signed_error_sd_bits": 0.15450459517176654,
+            "signed_error_q05_q50_q95_bits": [
+              -1.3859877724031573,
+              -1.101547636451376,
+              -0.8569851740139951
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.8569851740139949,
+              1.101547636451376,
+              1.3859877724031573
+            ]
+          },
+          "negative_ei_count": 0,
+          "max_grid_gap_bits": 3.740075398550591e-06,
+          "reader_check": "passed",
+          "mean_observational_function_rmse": 0.7429002811103147,
+          "mean_target_function_rmse": 0.8073986193162722,
+          "mean_predicted_target_signal_variance": 0.07016017697447428,
+          "mean_fit_seconds": 3.288332783880954,
+          "mean_elapsed_seconds": 3.3231548465322702,
+          "mean_mlp_design_ei_variance_upper_bound_bits": 0.3990557427399373,
+          "parameter_count": 17025
+        }
+      },
+      "adjacent_width_comparisons": {
+        "32_to_64": {
+          "mean_bits": -0.125959542966324,
+          "ci95_bits": [
+            -0.18558879506017387,
+            -0.0684945630910944
+          ],
+          "design_reference": {
+            "mean_bits": -0.12816667416850616,
+            "ci95_bits": [
+              -0.18860823925348214,
+              -0.06958283755214308
+            ]
+          },
+          "reader_check": "passed",
+          "verdict": "wider lower"
+        },
+        "64_to_128": {
+          "mean_bits": -0.1832866926118639,
+          "ci95_bits": [
+            -0.25226320690792153,
+            -0.10947236302294519
+          ],
+          "design_reference": {
+            "mean_bits": -0.18730238966658294,
+            "ci95_bits": [
+              -0.2575305370603854,
+              -0.11208832058873605
+            ]
+          },
+          "reader_check": "passed",
+          "verdict": "wider lower"
+        }
+      }
+    },
+    "16": {
+      "routes": {
+        "rw": {
+          "mae_bits": 0.016164174912640786,
+          "signed_bias_bits": -0.007293554668084227,
+          "signed_error_sd_bits": 0.01824786903677811,
+          "signed_error_q05_q50_q95_bits": [
+            -0.03414873823040358,
+            -0.008393742615422473,
+            0.02649123317251456
+          ],
+          "absolute_error_q05_q50_q95_bits": [
+            0.003047591524572102,
+            0.013765932252641333,
+            0.034317213039866214
+          ],
+          "mean_ei_bits": 1.4774761041094995,
+          "mae_ci95_bits": [
+            0.01348077346364067,
+            0.019031829721593077
+          ],
+          "reader_vs_design": {
+            "mae_bits": 0.009453833833998263,
+            "signed_bias_bits": -0.0033484153750549324,
+            "signed_error_sd_bits": 0.011836565203190416,
+            "signed_error_q05_q50_q95_bits": [
+              -0.021504278581063907,
+              -0.0037020265876249736,
+              0.016559777215780638
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.0009451803938282377,
+              0.007051142743127015,
+              0.026656269411219066
+            ]
+          },
+          "design_vs_truth": {
+            "mae_bits": 0.011524086426891341,
+            "signed_bias_bits": -0.003945139293029295,
+            "signed_error_sd_bits": 0.0138257602473099,
+            "signed_error_q05_q50_q95_bits": [
+              -0.024151613290125207,
+              -0.0035692430633259553,
+              0.02043177884761341
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.0012158586495975455,
+              0.010549647861269884,
+              0.02592375150509023
+            ]
+          },
+          "negative_ei_count": 0,
+          "max_grid_gap_bits": 3.270403322153115e-06,
+          "reader_check": "passed"
+        },
+        "32": {
+          "mae_bits": 1.4374158892325544,
+          "signed_bias_bits": -1.4374158892325544,
+          "signed_error_sd_bits": 0.01982033073480321,
+          "signed_error_q05_q50_q95_bits": [
+            -1.4597044156451382,
+            -1.4415289211723057,
+            -1.3985760901054802
+          ],
+          "absolute_error_q05_q50_q95_bits": [
+            1.3985760901054802,
+            1.4415289211723057,
+            1.4597044156451382
+          ],
+          "mean_ei_bits": 0.04735376954502935,
+          "mae_ci95_bits": [
+            1.43227119270976,
+            1.4422104312943276
+          ],
+          "reader_vs_design": {
+            "mae_bits": 0.018220015082019574,
+            "signed_bias_bits": 0.01782045061785984,
+            "signed_error_sd_bits": 0.010033211680557961,
+            "signed_error_q05_q50_q95_bits": [
+              0.0010067143678848425,
+              0.017876808890269213,
+              0.032989284119379673
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.0017114153625927275,
+              0.017876808890269213,
+              0.032989284119379673
+            ]
+          },
+          "design_vs_truth": {
+            "mae_bits": 1.4552363398504142,
+            "signed_bias_bits": -1.4552363398504142,
+            "signed_error_sd_bits": 0.018630196461563872,
+            "signed_error_q05_q50_q95_bits": [
+              -1.4727843904519746,
+              -1.4606879881447794,
+              -1.411459486820661
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              1.411459486820661,
+              1.4606879881447794,
+              1.4727843904519746
+            ]
+          },
+          "negative_ei_count": 0,
+          "max_grid_gap_bits": 4.087735333169196e-06,
+          "reader_check": "passed",
+          "mean_observational_function_rmse": 0.7994959019475841,
+          "mean_target_function_rmse": 0.8035165251329034,
+          "mean_observed_signal_variance": 0.6505230054332852,
+          "mean_weighted_observed_signal_variance": 0.6362429172103018,
+          "mean_target_signal_variance": 0.6425449087452041,
+          "mean_predicted_target_signal_variance": 0.0038201082034193127,
+          "mean_fit_seconds": 1.7753174097587665,
+          "mean_elapsed_seconds": 1.802971984166652,
+          "mean_mlp_design_ei_variance_upper_bound_bits": 0.029744746610788672,
+          "parameter_count": 1185
+        },
+        "64": {
+          "mae_bits": 1.4363964071887305,
+          "signed_bias_bits": -1.4363964071887305,
+          "signed_error_sd_bits": 0.04312585574523837,
+          "signed_error_q05_q50_q95_bits": [
+            -1.4689972685112525,
+            -1.4445570941158619,
+            -1.3874024665214102
+          ],
+          "absolute_error_q05_q50_q95_bits": [
+            1.3874024665214102,
+            1.4445570941158619,
+            1.4689972685112525
+          ],
+          "mean_ei_bits": 0.048373251588853035,
+          "mae_ci95_bits": [
+            1.4239060304737587,
+            1.4450759263639117
+          ],
+          "reader_vs_design": {
+            "mae_bits": 0.01862255420411234,
+            "signed_bias_bits": 0.018274015512012947,
+            "signed_error_sd_bits": 0.009704624917467165,
+            "signed_error_q05_q50_q95_bits": [
+              0.0021568286454531267,
+              0.01929790692063668,
+              0.033798497255282056
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.003644190541944967,
+              0.01929790692063668,
+              0.033798497255282056
+            ]
+          },
+          "design_vs_truth": {
+            "mae_bits": 1.4546704227007436,
+            "signed_bias_bits": -1.4546704227007436,
+            "signed_error_sd_bits": 0.04121200945620393,
+            "signed_error_q05_q50_q95_bits": [
+              -1.4760779712175145,
+              -1.463251131696072,
+              -1.4106141141334143
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              1.4106141141334143,
+              1.463251131696072,
+              1.4760779712175145
+            ]
+          },
+          "negative_ei_count": 0,
+          "max_grid_gap_bits": 4.107479609327669e-06,
+          "reader_check": "passed",
+          "mean_observational_function_rmse": 0.7947900199403892,
+          "mean_target_function_rmse": 0.8035150167662896,
+          "mean_predicted_target_signal_variance": 0.004259914521088689,
+          "mean_fit_seconds": 2.334940477165704,
+          "mean_elapsed_seconds": 2.3563292012084274,
+          "mean_mlp_design_ei_variance_upper_bound_bits": 0.031492851665703904,
+          "parameter_count": 4417
+        },
+        "128": {
+          "mae_bits": 1.4420898686145778,
+          "signed_bias_bits": -1.4420898686145778,
+          "signed_error_sd_bits": 0.023159926053597686,
+          "signed_error_q05_q50_q95_bits": [
+            -1.4672789416631302,
+            -1.4473833660340092,
+            -1.409245281372625
+          ],
+          "absolute_error_q05_q50_q95_bits": [
+            1.409245281372625,
+            1.4473833660340092,
+            1.4672789416631302
+          ],
+          "mean_ei_bits": 0.0426797901630056,
+          "mae_ci95_bits": [
+            1.4358477207228477,
+            1.4474740186273425
+          ],
+          "reader_vs_design": {
+            "mae_bits": 0.0185137895647973,
+            "signed_bias_bits": 0.01818437396094818,
+            "signed_error_sd_bits": 0.009674055934349017,
+            "signed_error_q05_q50_q95_bits": [
+              0.0036171445217389494,
+              0.01775030049089865,
+              0.032940607388760666
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              0.004404004521086475,
+              0.01775030049089865,
+              0.032940607388760666
+            ]
+          },
+          "design_vs_truth": {
+            "mae_bits": 1.4602742425755262,
+            "signed_bias_bits": -1.4602742425755262,
+            "signed_error_sd_bits": 0.020135169897699,
+            "signed_error_q05_q50_q95_bits": [
+              -1.4772262418538242,
+              -1.4661494930615544,
+              -1.4294063101186274
+            ],
+            "absolute_error_q05_q50_q95_bits": [
+              1.4294063101186274,
+              1.4661494930615544,
+              1.4772262418538242
+            ]
+          },
+          "negative_ei_count": 0,
+          "max_grid_gap_bits": 4.142206790402891e-06,
+          "reader_check": "passed",
+          "mean_observational_function_rmse": 0.7960256555161858,
+          "mean_target_function_rmse": 0.804358251063068,
+          "mean_predicted_target_signal_variance": 0.003226872205571247,
+          "mean_fit_seconds": 3.283058625723546,
+          "mean_elapsed_seconds": 3.3162589374464004,
+          "mean_mlp_design_ei_variance_upper_bound_bits": 0.025092915012629162,
+          "parameter_count": 17025
+        }
+      },
+      "adjacent_width_comparisons": {
+        "32_to_64": {
+          "mean_bits": -0.0010194820438236792,
+          "ci95_bits": [
+            -0.022707763984228288,
+            0.010913504588814325
+          ],
+          "design_reference": {
+            "mean_bits": -0.0005659171496705806,
+            "ci95_bits": [
+              -0.022821522134923833,
+              0.011845450116416795
+            ]
+          },
+          "reader_check": "passed",
+          "verdict": "unresolved"
+        },
+        "64_to_128": {
+          "mean_bits": 0.005693461425847438,
+          "ci95_bits": [
+            -0.008417778010110398,
+            0.02714409904256936
+          ],
+          "design_reference": {
+            "mean_bits": 0.005603819874782671,
+            "ci95_bits": [
+              -0.008447568723167794,
+              0.02724205225055893
+            ]
+          },
+          "reader_check": "passed",
+          "verdict": "unresolved"
+        }
+      }
+    }
+  }
+}

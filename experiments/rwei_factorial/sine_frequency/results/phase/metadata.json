@@ -1,0 +1,88 @@
+{
+  "source_sha256": {
+    "sine_frequency/run_frequency.py": "76a783b45a51ecc5aafcde61ef6d4a930f9a78ce4d1db8c0e05122ccdede81cc",
+    "function_boundary/run.py": "f89e9049c33179cf9f5404a72a144c2b384e2635eb6df575740da0db4d57ab97",
+    "sine_frequency/PROTOCOL.md": "3d7d9c37bb3350e054824b7b8ef961345ce4a164a6aa881b775df209544e677c"
+  },
+  "runtime": {
+    "python": "3.11.8 | packaged by conda-forge | (main, Feb 16 2024, 20:49:36) [Clang 16.0.6 ]",
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "numpy": "1.26.4",
+    "scipy": "1.11.4",
+    "torch": "2.4.1"
+  },
+  "n_observed": 8000,
+  "n_intervention": 8000,
+  "latent_rho": 0.9,
+  "known_noise_sigma": 0.3,
+  "knn_k": 20,
+  "bandwidth": 0.05,
+  "information_unit": "bits",
+  "truth": {
+    "ei_bits": 1.4847696587775836,
+    "mass_error": 0.0,
+    "map_density_error": 5.551115123125783e-17,
+    "map_mean": -1.1102230246251565e-16,
+    "map_second_moment": 0.9999999999999998,
+    "grid_error_bits": 1.419497978716322e-06,
+    "signal_mean": 4.119968255444917e-17,
+    "signal_variance": 0.6399999999999975,
+    "resolution_difference_bits": 1.336395578199756e-06
+  },
+  "gaussian_check": {
+    "ei_bits": 1.6653345369377348e-16,
+    "mass_error": 0.0,
+    "map_density_error": 2.220446049250313e-16,
+    "map_mean": 5.551115123125783e-17,
+    "map_second_moment": 1.0000000000000002,
+    "grid_error_bits": 0.0
+  },
+  "primary_frequencies": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    16
+  ],
+  "phase_frequencies": [
+    1,
+    2,
+    4,
+    8,
+    12,
+    16
+  ],
+  "phase_values": {
+    "pi_over_4": 0.7853981633974483,
+    "pi_over_2": 1.5707963267948966
+  },
+  "capacity_frequencies": [
+    1,
+    4,
+    8,
+    12,
+    16
+  ],
+  "base_config": {
+    "hidden_units": 32,
+    "epochs": 120,
+    "batch_size": 256,
+    "lr": 0.01,
+    "weight_decay": 0.0001
+  },
+  "strong_config": {
+    "hidden_units": 64,
+    "epochs": 480,
+    "batch_size": 256,
+    "lr": 0.01,
+    "weight_decay": 0.0001
+  }
+}

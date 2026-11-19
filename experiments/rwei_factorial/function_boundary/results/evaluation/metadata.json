@@ -1,0 +1,174 @@
+{
+  "phase": "evaluation",
+  "run_sha256": "f89e9049c33179cf9f5404a72a144c2b384e2635eb6df575740da0db4d57ab97",
+  "n_observed": 8000,
+  "n_intervention": 8000,
+  "rho": 0.9,
+  "known_noise_sigma": 0.3,
+  "entropy_units": "bits",
+  "bandwidth": 0.05,
+  "knn_k": 20,
+  "function_order": [
+    "linear_sum",
+    "linear_diff",
+    "sin1",
+    "sin2",
+    "sin4",
+    "sin8",
+    "tent_sine",
+    "swapped_sine",
+    "abs_sum",
+    "step_add",
+    "product",
+    "checker4"
+  ],
+  "population_truth": {
+    "linear_sum": {
+      "ei_bits": 1.4984846912719088,
+      "mass_error": 4.440892098500626e-16,
+      "map_density_error": 5.551115123125783e-17,
+      "map_mean": -5.551115123125783e-17,
+      "map_second_moment": 1.0,
+      "grid_error_bits": 1.2124754689146755e-06,
+      "signal_mean": -9.134403303190375e-18,
+      "signal_variance": 0.640000000000005,
+      "resolution_difference_bits": 1.2233504831371533e-06
+    },
+    "linear_diff": {
+      "ei_bits": 1.4984846912719088,
+      "mass_error": 4.440892098500626e-16,
+      "map_density_error": 5.551115123125783e-17,
+      "map_mean": -5.551115123125783e-17,
+      "map_second_moment": 1.0,
+      "grid_error_bits": 1.2124754689146755e-06,
+      "signal_mean": -9.134403303190375e-18,
+      "signal_variance": 0.640000000000005,
+      "resolution_difference_bits": 1.2233504831371533e-06
+    },
+    "sin1": {
+      "ei_bits": 1.4847696587775836,
+      "mass_error": 0.0,
+      "map_density_error": 5.551115123125783e-17,
+      "map_mean": -1.1102230246251565e-16,
+      "map_second_moment": 0.9999999999999998,
+      "grid_error_bits": 1.419497978716322e-06,
+      "signal_mean": 4.119968255444917e-17,
+      "signal_variance": 0.6399999999999975,
+      "resolution_difference_bits": 1.336395578199756e-06
+    },
+    "sin2": {
+      "ei_bits": 1.4847696587775836,
+      "mass_error": 0.0,
+      "map_density_error": 5.551115123125783e-17,
+      "map_mean": -1.1102230246251565e-16,
+      "map_second_moment": 0.9999999999999998,
+      "grid_error_bits": 1.419497978716322e-06,
+      "signal_mean": 4.119968255444917e-17,
+      "signal_variance": 0.6399999999999975,
+      "resolution_difference_bits": 1.336395578199756e-06
+    },
+    "sin4": {
+      "ei_bits": 1.4847696587775836,
+      "mass_error": 0.0,
+      "map_density_error": 5.551115123125783e-17,
+      "map_mean": -1.1102230246251565e-16,
+      "map_second_moment": 0.9999999999999998,
+      "grid_error_bits": 1.419497978716322e-06,
+      "signal_mean": 4.119968255444917e-17,
+      "signal_variance": 0.6399999999999975,
+      "resolution_difference_bits": 1.336395578199756e-06
+    },
+    "sin8": {
+      "ei_bits": 1.4847696587775836,
+      "mass_error": 0.0,
+      "map_density_error": 5.551115123125783e-17,
+      "map_mean": -1.1102230246251565e-16,
+      "map_second_moment": 0.9999999999999998,
+      "grid_error_bits": 1.419497978716322e-06,
+      "signal_mean": 4.119968255444917e-17,
+      "signal_variance": 0.6399999999999975,
+      "resolution_difference_bits": 1.336395578199756e-06
+    },
+    "tent_sine": {
+      "ei_bits": 1.4847696587775836,
+      "mass_error": 0.0,
+      "map_density_error": 5.551115123125783e-17,
+      "map_mean": -1.1102230246251565e-16,
+      "map_second_moment": 0.9999999999999998,
+      "grid_error_bits": 1.419497978716322e-06,
+      "signal_mean": 4.119968255444917e-17,
+      "signal_variance": 0.6399999999999975,
+      "resolution_difference_bits": 1.336395578199756e-06
+    },
+    "swapped_sine": {
+      "ei_bits": 1.4847696587775836,
+      "mass_error": 0.0,
+      "map_density_error": 5.551115123125783e-17,
+      "map_mean": -1.1102230246251565e-16,
+      "map_second_moment": 0.9999999999999998,
+      "grid_error_bits": 1.419497978716322e-06,
+      "signal_mean": 4.119968255444917e-17,
+      "signal_variance": 0.6399999999999975,
+      "resolution_difference_bits": 1.336395578199756e-06
+    },
+    "abs_sum": {
+      "ei_bits": 1.4984846912719088,
+      "mass_error": 4.440892098500626e-16,
+      "map_density_error": 5.551115123125783e-17,
+      "map_mean": -5.551115123125783e-17,
+      "map_second_moment": 1.0,
+      "grid_error_bits": 1.2124754689146755e-06,
+      "signal_mean": -9.134403303190375e-18,
+      "signal_variance": 0.640000000000005,
+      "resolution_difference_bits": 1.2233504831371533e-06
+    },
+    "step_add": {
+      "ei_bits": 1.3425449948912729,
+      "mass_error": 0.0,
+      "map_density_error": 5.551115123125783e-17,
+      "map_mean": -1.1102230246251565e-16,
+      "map_second_moment": 1.0,
+      "grid_error_bits": 1.3098126430133306e-06,
+      "signal_mean": 0.0,
+      "signal_variance": 0.6400000000000002,
+      "resolution_difference_bits": 1.3098126430133306e-06
+    },
+    "product": {
+      "ei_bits": 1.4932905678993138,
+      "mass_error": 4.440892098500626e-16,
+      "map_density_error": 5.551115123125783e-17,
+      "map_mean": -1.1102230246251565e-16,
+      "map_second_moment": 1.0000000000000004,
+      "grid_error_bits": 1.3342386093739833e-06,
+      "signal_mean": 1.130868393923296e-18,
+      "signal_variance": 0.6400000000000122,
+      "resolution_difference_bits": 1.3131384248854516e-06
+    },
+    "checker4": {
+      "ei_bits": 0.9845270556407217,
+      "mass_error": 0.0,
+      "map_density_error": 5.551115123125783e-17,
+      "map_mean": 0.0,
+      "map_second_moment": 1.0,
+      "grid_error_bits": 1.1015980702300254e-05,
+      "signal_mean": 0.0,
+      "signal_variance": 0.6400000000000001,
+      "resolution_difference_bits": 1.1015980702300254e-05
+    }
+  },
+  "gaussian_check": {
+    "ei_bits": 1.6653345369377348e-16,
+    "mass_error": 0.0,
+    "map_density_error": 2.220446049250313e-16,
+    "map_mean": 5.551115123125783e-17,
+    "map_second_moment": 1.0000000000000002,
+    "grid_error_bits": 0.0
+  },
+  "runtime": {
+    "python": "3.11.8 | packaged by conda-forge | (main, Feb 16 2024, 20:49:36) [Clang 16.0.6 ]",
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "numpy": "1.26.4",
+    "scipy": "1.11.4",
+    "torch": "2.4.1"
+  }
+}
