@@ -1,0 +1,652 @@
+{
+  "python": "3.11.18",
+  "numpy": "2.4.6",
+  "scipy": "1.17.1",
+  "syn_tolerance_bits": 1e-08,
+  "sampling_rate_hz": 2000,
+  "lead_ms": 5.0,
+  "within_block_spacing_ms": 2.0,
+  "ridge_grid": [
+    1e-05,
+    0.01
+  ],
+  "radius": 0.998000000000002,
+  "records": [
+    {
+      "seed": 611900,
+      "electrodes": 2,
+      "width": 1,
+      "dimension_x": 2,
+      "dimension_y": 2,
+      "sampling": "iid",
+      "n_rows": 400,
+      "truth": {
+        "syn_bits": 0.0005366523713454486,
+        "xi_bits": 0.0005366523713454486,
+        "ei_bits": 1.9336633623828532,
+        "ei_residual_bits": 0.0005366523713456889,
+        "identity_abs_error_bits": 2.402592014227878e-16,
+        "negative_within_tolerance": 0,
+        "residual_condition_number": 1.426597131676119
+      },
+      "oracle_direct_tm": {
+        "syn_bits": 0.011311909036128782,
+        "xi_bits": 0.011311909036128782,
+        "ei_bits": 1.92255310321951,
+        "ei_residual_bits": 0.011311909036128933,
+        "identity_abs_error_bits": 1.5092094240998222e-16,
+        "negative_within_tolerance": 0,
+        "residual_condition_number": 1.2421365029488987
+      },
+      "conditional_tm": {
+        "syn_bits": 0.001274806159992925,
+        "xi_bits": 0.001274806159992925,
+        "ei_bits": 1.9144974182312413,
+        "ei_residual_bits": 0.0012748061599934855,
+        "identity_abs_error_bits": 5.605325231750058e-16,
+        "negative_within_tolerance": 0,
+        "residual_condition_number": 1.3602108206274341,
+        "rmse_train_sd": 0.4833879857652554,
+        "nll_bits_per_coordinate": 0.9823019191893987
+      },
+      "true_ratio_weighted_conditional_tm": {
+        "syn_bits": 0.005409266273193857,
+        "xi_bits": 0.005409266273193857,
+        "ei_bits": 1.9096490850982066,
+        "ei_residual_bits": 0.005409266273194017,
+        "identity_abs_error_bits": 1.6046192152785466e-16,
+        "negative_within_tolerance": 0,
+        "residual_condition_number": 1.2772623280178217,
+        "ess": 273.9402136408375,
+        "max_weight": 0.017245961473212137
+      },
+      "coverage": {
+        "radius_ratio": 1.0954348903437099,
+        "target_past_observed_p95": 0.1025
+      }
+    },
+    {
+      "seed": 611900,
+      "electrodes": 2,
+      "width": 1,
+      "dimension_x": 2,
+      "dimension_y": 2,
+      "sampling": "continuous",
+      "n_rows": 400,
+      "truth": {
+        "syn_bits": 0.0005366523713454486,
+        "xi_bits": 0.0005366523713454486,
+        "ei_bits": 1.9336633623828532,
+        "ei_residual_bits": 0.0005366523713456889,
+        "identity_abs_error_bits": 2.402592014227878e-16,
+        "negative_within_tolerance": 0,
+        "residual_condition_number": 1.426597131676119
+      },
+      "oracle_direct_tm": {
+        "syn_bits": 0.011311909036128782,
+        "xi_bits": 0.011311909036128782,
+        "ei_bits": 1.92255310321951,
+        "ei_residual_bits": 0.011311909036128933,
+        "identity_abs_error_bits": 1.5092094240998222e-16,
+        "negative_within_tolerance": 0,
+        "residual_condition_number": 1.2421365029488987
+      },
+      "conditional_tm": {
+        "syn_bits": 0.001961603363489366,
+        "xi_bits": 0.001961603363489366,
+        "ei_bits": 1.5583684266703515,
+        "ei_residual_bits": 0.0019616033634895264,
+        "identity_abs_error_bits": 1.6046192152785466e-16,
+        "negative_within_tolerance": 0,
+        "residual_condition_number": 1.5399795614247518,
+        "rmse_train_sd": 0.5299500765449547,
+        "nll_bits_per_coordinate": 1.1514550498094458
+      },
+      "true_ratio_weighted_conditional_tm": {
+        "syn_bits": 0.011763714906120647,
+        "xi_bits": 0.011763714906120647,
+        "ei_bits": 1.6261078826738502,
+        "ei_residual_bits": 0.011763714906120807,
+        "identity_abs_error_bits": 1.5959455978986625e-16,
+        "negative_within_tolerance": 0,
+        "residual_condition_number": 1.58668919726022,
+        "ess": 379.7269546536168,
+        "max_weight": 0.005202184532537577
+      },
+      "coverage": {
+        "radius_ratio": 1.1954290642581162,
+        "target_past_observed_p95": 0.045
+      }
+    },
+    {
+      "seed": 611900,
+      "electrodes": 8,
+      "width": 1,
+      "dimension_x": 8,
+      "dimension_y": 8,
+      "sampling": "iid",
+      "n_rows": 400,
+      "truth": {
+        "syn_bits": 0.28643132913300456,
+        "xi_bits": 0.56829708338913,
+        "ei_bits": 8.206629794842948,
+        "ei_residual_bits": 0.28643132913300534,
+        "identity_abs_error_bits": 7.771561172376096e-16,
+        "negative_within_tolerance": 0,
+        "residual_condition_number": 4.734536258320899
+      },
+      "oracle_direct_tm": {
+        "syn_bits": 0.3061906214726902,
+        "xi_bits": 0.613739711919217,
+        "ei_bits": 8.573468888211613,
+        "ei_residual_bits": 0.3061906214726897,
+        "identity_abs_error_bits": 4.996003610813204e-16,
+        "negative_within_tolerance": 0,
+        "residual_condition_number": 5.0548765342200435
+      },
+      "conditional_tm": {
+        "syn_bits": 0.3257456905347661,
+        "xi_bits": 0.631526034358395,
+        "ei_bits": 8.481382647352367,
+        "ei_residual_bits": 0.32574569053476576,
+        "identity_abs_error_bits": 3.3306690738754696e-16,
+        "negative_within_tolerance": 0,
+        "residual_condition_number": 4.710933616965318,
+        "rmse_train_sd": 0.4833098357511497,
+        "nll_bits_per_coordinate": 0.9191433334630631
+      },
+      "true_ratio_weighted_conditional_tm": {
+        "syn_bits": 0.4084342797487294,
+        "xi_bits": 0.9914798499745688,
+        "ei_bits": 10.617268208113464,
+        "ei_residual_bits": 0.4084342797487323,
+        "identity_abs_error_bits": 2.886579864025407e-15,
+        "negative_within_tolerance": 0,
+        "residual_condition_number": 8.345651232550084,
+        "ess": 16.667517957563703,
+        "max_weight": 0.2255067932362983
+      },
+      "coverage": {
+        "radius_ratio": 1.1654914668220668,
+        "target_past_observed_p95": 0.2275
+      }
+    },
+    {
+      "seed": 611900,
+      "electrodes": 8,
+      "width": 1,
+      "dimension_x": 8,
+      "dimension_y": 8,
+      "sampling": "continuous",
+      "n_rows": 400,
+      "truth": {
+        "syn_bits": 0.28643132913300456,
+        "xi_bits": 0.56829708338913,
+        "ei_bits": 8.206629794842948,
+        "ei_residual_bits": 0.28643132913300534,
+        "identity_abs_error_bits": 7.771561172376096e-16,
+        "negative_within_tolerance": 0,
+        "residual_condition_number": 4.734536258320899
+      },
+      "oracle_direct_tm": {
+        "syn_bits": 0.3061906214726902,
+        "xi_bits": 0.613739711919217,
+        "ei_bits": 8.573468888211613,
+        "ei_residual_bits": 0.3061906214726897,
+        "identity_abs_error_bits": 4.996003610813204e-16,
+        "negative_within_tolerance": 0,
+        "residual_condition_number": 5.0548765342200435
+      },
+      "conditional_tm": {
+        "syn_bits": 1.642118033237328,
+        "xi_bits": 3.134016882601875,
+        "ei_bits": 11.890405050871575,
+        "ei_residual_bits": 1.6421180332373277,
+        "identity_abs_error_bits": 2.220446049250313e-16,
+        "negative_within_tolerance": 0,
+        "residual_condition_number": 29.751904818949814,
+        "rmse_train_sd": 0.7025139254129075,
+        "nll_bits_per_coordinate": 4.098422668147578
+      },
+      "true_ratio_weighted_conditional_tm": {
+        "syn_bits": 2.1028622608153005,
+        "xi_bits": 3.8062700086947787,
+        "ei_bits": 12.617058061167421,
+        "ei_residual_bits": 2.102862260815303,
+        "identity_abs_error_bits": 2.6645352591003757e-15,
+        "negative_within_tolerance": 0,
+        "residual_condition_number": 36.323791399454294,
+        "ess": 211.1972652671693,
+        "max_weight": 0.012665572521981784
+      },
+      "coverage": {
+        "radius_ratio": 1.1368473591748975,
+        "target_past_observed_p95": 0.0475
+      }
+    },
+    {
+      "seed": 611900,
+      "electrodes": 32,
+      "width": 1,
+      "dimension_x": 32,
+      "dimension_y": 32,
+      "sampling": "iid",
+      "n_rows": 400,
+      "truth": {
+        "syn_bits": 5.119450507909291,
+        "xi_bits": 9.006927786652174,
+        "ei_bits": 42.25375637705451,
+        "ei_residual_bits": 5.119450507909289,
+        "identity_abs_error_bits": 1.7763568394002505e-15,
+        "negative_within_tolerance": 0,
+        "residual_condition_number": 45.24592457691431
+      },
+      "oracle_direct_tm": {
+        "syn_bits": 5.673055837280207,
+        "xi_bits": 10.352957241561622,
+        "ei_bits": 45.08401244409157,
+        "ei_residual_bits": 5.6730558372802085,
+        "identity_abs_error_bits": 1.7763568394002505e-15,
+        "negative_within_tolerance": 0,
+        "residual_condition_number": 56.13618505772138
+      },
+      "conditional_tm": {
+        "syn_bits": 5.84794823073523,
+        "xi_bits": 10.479083120524377,
+        "ei_bits": 45.51022337791612,
+        "ei_residual_bits": 5.847948230735223,
+        "identity_abs_error_bits": 7.105427357601002e-15,
+        "negative_within_tolerance": 0,
+        "residual_condition_number": 51.22446235384576,
+        "rmse_train_sd": 0.4419918642356199,
+        "nll_bits_per_coordinate": 0.5800329183794937
+      },
+      "true_ratio_weighted_conditional_tm": {
+        "syn_bits": 14.834033707753925,
+        "xi_bits": 32.43492374012141,
+        "ei_bits": 86.38927478094014,
+        "ei_residual_bits": 14.834033707753946,
+        "identity_abs_error_bits": 2.1316282072803006e-14,
+        "negative_within_tolerance": 0,
+        "residual_condition_number": 189.75138712969672,
+        "ess": 15.103075083478771,
+        "max_weight": 0.14598428026587942
+      },
+      "coverage": {
+        "radius_ratio": 1.1988653159932663,
+        "target_past_observed_p95": 0.5575
+      }
+    },
+    {
+      "seed": 611900,
+      "electrodes": 32,
+      "width": 1,
+      "dimension_x": 32,
+      "dimension_y": 32,
+      "sampling": "continuous",
+      "n_rows": 400,
+      "truth": {
+        "syn_bits": 5.119450507909291,
+        "xi_bits": 9.006927786652174,
+        "ei_bits": 42.25375637705451,
+        "ei_residual_bits": 5.119450507909289,
+        "identity_abs_error_bits": 1.7763568394002505e-15,
+        "negative_within_tolerance": 0,
+        "residual_condition_number": 45.24592457691431
+      },
+      "oracle_direct_tm": {
+        "syn_bits": 5.673055837280207,
+        "xi_bits": 10.352957241561622,
+        "ei_bits": 45.08401244409157,
+        "ei_residual_bits": 5.6730558372802085,
+        "identity_abs_error_bits": 1.7763568394002505e-15,
+        "negative_within_tolerance": 0,
+        "residual_condition_number": 56.13618505772138
+      },
+      "conditional_tm": {
+        "syn_bits": 25.753083365188296,
+        "xi_bits": 62.59271593666943,
+        "ei_bits": 134.67372082446798,
+        "ei_residual_bits": 25.753083365176415,
+        "identity_abs_error_bits": 1.1880274541908875e-11,
+        "negative_within_tolerance": 0,
+        "residual_condition_number": 10306.987347525326,
+        "rmse_train_sd": 3.5594699123988613,
+        "nll_bits_per_coordinate": 2436.56052375111
+      },
+      "true_ratio_weighted_conditional_tm": {
+        "syn_bits": 25.672563700150114,
+        "xi_bits": 82.58873691888805,
+        "ei_bits": 188.80431727628232,
+        "ei_residual_bits": 25.672563700068814,
+        "identity_abs_error_bits": 8.130029982567066e-11,
+        "negative_within_tolerance": 0,
+        "residual_condition_number": 4497.220300354154,
+        "ess": 23.814496646559455,
+        "max_weight": 0.11325007227045343
+      },
+      "coverage": {
+        "radius_ratio": 1.1469122429476246,
+        "target_past_observed_p95": 0.01
+      }
+    },
+    {
+      "seed": 611900,
+      "electrodes": 2,
+      "width": 2,
+      "dimension_x": 4,
+      "dimension_y": 4,
+      "sampling": "iid",
+      "n_rows": 400,
+      "truth": {
+        "syn_bits": 0.18182435458921933,
+        "xi_bits": 0.18182435458921933,
+        "ei_bits": 3.257227452062571,
+        "ei_residual_bits": 0.18182435458921423,
+        "identity_abs_error_bits": 5.10702591327572e-15,
+        "negative_within_tolerance": 0,
+        "residual_condition_number": 47.23003121319363
+      },
+      "oracle_direct_tm": {
+        "syn_bits": 0.1669668216780254,
+        "xi_bits": 0.1669668216780254,
+        "ei_bits": 3.4874985675443666,
+        "ei_residual_bits": 0.16696682167802027,
+        "identity_abs_error_bits": 5.134781488891349e-15,
+        "negative_within_tolerance": 0,
+        "residual_condition_number": 44.506488239460715
+      },
+      "conditional_tm": {
+        "syn_bits": 0.2006199229022575,
+        "xi_bits": 0.2006199229022575,
+        "ei_bits": 3.316651332452062,
+        "ei_residual_bits": 0.20061992290226008,
+        "identity_abs_error_bits": 2.581268532253489e-15,
+        "negative_within_tolerance": 0,
+        "residual_condition_number": 44.37904558297573,
+        "rmse_train_sd": 0.42907426457803544,
+        "nll_bits_per_coordinate": 0.11508123375655105
+      },
+      "true_ratio_weighted_conditional_tm": {
+        "syn_bits": 0.24337941409251898,
+        "xi_bits": 0.24337941409251898,
+        "ei_bits": 3.2703459045734204,
+        "ei_residual_bits": 0.2433794140925177,
+        "identity_abs_error_bits": 1.27675647831893e-15,
+        "negative_within_tolerance": 0,
+        "residual_condition_number": 47.37959146288809,
+        "ess": 273.97854860582845,
+        "max_weight": 0.017735837516660233
+      },
+      "coverage": {
+        "radius_ratio": 1.086640707111214,
+        "target_past_observed_p95": 0.1125
+      }
+    },
+    {
+      "seed": 611900,
+      "electrodes": 2,
+      "width": 2,
+      "dimension_x": 4,
+      "dimension_y": 4,
+      "sampling": "continuous",
+      "n_rows": 400,
+      "truth": {
+        "syn_bits": 0.18182435458921933,
+        "xi_bits": 0.18182435458921933,
+        "ei_bits": 3.257227452062571,
+        "ei_residual_bits": 0.18182435458921423,
+        "identity_abs_error_bits": 5.10702591327572e-15,
+        "negative_within_tolerance": 0,
+        "residual_condition_number": 47.23003121319363
+      },
+      "oracle_direct_tm": {
+        "syn_bits": 0.1669668216780254,
+        "xi_bits": 0.1669668216780254,
+        "ei_bits": 3.4874985675443666,
+        "ei_residual_bits": 0.16696682167802027,
+        "identity_abs_error_bits": 5.134781488891349e-15,
+        "negative_within_tolerance": 0,
+        "residual_condition_number": 44.506488239460715
+      },
+      "conditional_tm": {
+        "syn_bits": 0.2658721532027356,
+        "xi_bits": 0.2658721532027356,
+        "ei_bits": 2.9968913321336306,
+        "ei_residual_bits": 0.26587215320273594,
+        "identity_abs_error_bits": 3.3306690738754696e-16,
+        "negative_within_tolerance": 0,
+        "residual_condition_number": 35.950116512386074,
+        "rmse_train_sd": 0.5560059670364019,
+        "nll_bits_per_coordinate": 0.5220899918580991
+      },
+      "true_ratio_weighted_conditional_tm": {
+        "syn_bits": 0.2834524522347688,
+        "xi_bits": 0.2834524522347688,
+        "ei_bits": 2.9409811519533524,
+        "ei_residual_bits": 0.28345245223476845,
+        "identity_abs_error_bits": 3.3306690738754696e-16,
+        "negative_within_tolerance": 0,
+        "residual_condition_number": 35.52644438734124,
+        "ess": 381.24972377723356,
+        "max_weight": 0.004913271520588183
+      },
+      "coverage": {
+        "radius_ratio": 1.0946764285682442,
+        "target_past_observed_p95": 0.08
+      }
+    },
+    {
+      "seed": 611900,
+      "electrodes": 8,
+      "width": 2,
+      "dimension_x": 16,
+      "dimension_y": 16,
+      "sampling": "iid",
+      "n_rows": 400,
+      "truth": {
+        "syn_bits": 1.1487727828278915,
+        "xi_bits": 2.7905352660495915,
+        "ei_bits": 18.384720830029973,
+        "ei_residual_bits": 1.1487727828278966,
+        "identity_abs_error_bits": 5.10702591327572e-15,
+        "negative_within_tolerance": 0,
+        "residual_condition_number": 311.3169178853223
+      },
+      "oracle_direct_tm": {
+        "syn_bits": 1.2388903818629269,
+        "xi_bits": 2.956552856722947,
+        "ei_bits": 19.01088748511613,
+        "ei_residual_bits": 1.238890381862937,
+        "identity_abs_error_bits": 1.021405182655144e-14,
+        "negative_within_tolerance": 0,
+        "residual_condition_number": 311.8919951475447
+      },
+      "conditional_tm": {
+        "syn_bits": 1.2619955359461277,
+        "xi_bits": 2.929953336807161,
+        "ei_bits": 19.09899332003855,
+        "ei_residual_bits": 1.2619955359461124,
+        "identity_abs_error_bits": 1.532107773982716e-14,
+        "negative_within_tolerance": 0,
+        "residual_condition_number": 290.38444182538336,
+        "rmse_train_sd": 0.397983994317872,
+        "nll_bits_per_coordinate": -0.19492172966906654
+      },
+      "true_ratio_weighted_conditional_tm": {
+        "syn_bits": 1.4087141433262915,
+        "xi_bits": 3.5348893431831434,
+        "ei_bits": 23.013115080473035,
+        "ei_residual_bits": 1.4087141433262966,
+        "identity_abs_error_bits": 5.10702591327572e-15,
+        "negative_within_tolerance": 0,
+        "residual_condition_number": 414.70731771569933,
+        "ess": 37.919559174108095,
+        "max_weight": 0.1017403343085944
+      },
+      "coverage": {
+        "radius_ratio": 1.1822896453113012,
+        "target_past_observed_p95": 0.32
+      }
+    },
+    {
+      "seed": 611900,
+      "electrodes": 8,
+      "width": 2,
+      "dimension_x": 16,
+      "dimension_y": 16,
+      "sampling": "continuous",
+      "n_rows": 400,
+      "truth": {
+        "syn_bits": 1.1487727828278915,
+        "xi_bits": 2.7905352660495915,
+        "ei_bits": 18.384720830029973,
+        "ei_residual_bits": 1.1487727828278966,
+        "identity_abs_error_bits": 5.10702591327572e-15,
+        "negative_within_tolerance": 0,
+        "residual_condition_number": 311.3169178853223
+      },
+      "oracle_direct_tm": {
+        "syn_bits": 1.2388903818629269,
+        "xi_bits": 2.956552856722947,
+        "ei_bits": 19.01088748511613,
+        "ei_residual_bits": 1.238890381862937,
+        "identity_abs_error_bits": 1.021405182655144e-14,
+        "negative_within_tolerance": 0,
+        "residual_condition_number": 311.8919951475447
+      },
+      "conditional_tm": {
+        "syn_bits": 3.9192340639463206,
+        "xi_bits": 7.066527615100433,
+        "ei_bits": 24.443173731410543,
+        "ei_residual_bits": 3.9192340639463104,
+        "identity_abs_error_bits": 1.021405182655144e-14,
+        "negative_within_tolerance": 0,
+        "residual_condition_number": 310.1125938722535,
+        "rmse_train_sd": 0.7746257847346022,
+        "nll_bits_per_coordinate": 5.502782403415202
+      },
+      "true_ratio_weighted_conditional_tm": {
+        "syn_bits": 4.952749550795099,
+        "xi_bits": 9.673317300067838,
+        "ei_bits": 29.246796290212657,
+        "ei_residual_bits": 4.9527495507950965,
+        "identity_abs_error_bits": 2.6645352591003757e-15,
+        "negative_within_tolerance": 0,
+        "residual_condition_number": 552.7097277304028,
+        "ess": 121.44495591474558,
+        "max_weight": 0.03483017021165992
+      },
+      "coverage": {
+        "radius_ratio": 1.1510530304088076,
+        "target_past_observed_p95": 0.05
+      }
+    },
+    {
+      "seed": 611900,
+      "electrodes": 32,
+      "width": 2,
+      "dimension_x": 64,
+      "dimension_y": 64,
+      "sampling": "iid",
+      "n_rows": 400,
+      "truth": {
+        "syn_bits": 8.84912429478055,
+        "xi_bits": 18.118570142141067,
+        "ei_bits": 113.62511729823477,
+        "ei_residual_bits": 8.84912429478061,
+        "identity_abs_error_bits": 6.039613253960852e-14,
+        "negative_within_tolerance": 0,
+        "residual_condition_number": 1177.6049326211107
+      },
+      "oracle_direct_tm": {
+        "syn_bits": 11.080730827398893,
+        "xi_bits": 22.710803230679957,
+        "ei_bits": 124.86239375261532,
+        "ei_residual_bits": 11.080730827398781,
+        "identity_abs_error_bits": 1.1191048088221578e-13,
+        "negative_within_tolerance": 0,
+        "residual_condition_number": 1856.993885157833
+      },
+      "conditional_tm": {
+        "syn_bits": 12.267192228041639,
+        "xi_bits": 24.377652839603545,
+        "ei_bits": 125.39866438827995,
+        "ei_residual_bits": 12.267192228041772,
+        "identity_abs_error_bits": 1.3322676295501878e-13,
+        "negative_within_tolerance": 0,
+        "residual_condition_number": 1420.5829325810175,
+        "rmse_train_sd": 0.2708384082081517,
+        "nll_bits_per_coordinate": -0.626522837415831
+      },
+      "true_ratio_weighted_conditional_tm": {
+        "syn_bits": 45.37263969786221,
+        "xi_bits": 139.43906028237,
+        "ei_bits": 368.6033052140566,
+        "ei_residual_bits": 45.372639697926935,
+        "identity_abs_error_bits": 6.472333780038753e-11,
+        "negative_within_tolerance": 0,
+        "residual_condition_number": 20035.268592026707,
+        "ess": 5.079014033720688,
+        "max_weight": 0.39612783108590316
+      },
+      "coverage": {
+        "radius_ratio": 1.1892595761347544,
+        "target_past_observed_p95": 0.5225
+      }
+    },
+    {
+      "seed": 611900,
+      "electrodes": 32,
+      "width": 2,
+      "dimension_x": 64,
+      "dimension_y": 64,
+      "sampling": "continuous",
+      "n_rows": 400,
+      "truth": {
+        "syn_bits": 8.84912429478055,
+        "xi_bits": 18.118570142141067,
+        "ei_bits": 113.62511729823477,
+        "ei_residual_bits": 8.84912429478061,
+        "identity_abs_error_bits": 6.039613253960852e-14,
+        "negative_within_tolerance": 0,
+        "residual_condition_number": 1177.6049326211107
+      },
+      "oracle_direct_tm": {
+        "syn_bits": 11.080730827398893,
+        "xi_bits": 22.710803230679957,
+        "ei_bits": 124.86239375261532,
+        "ei_residual_bits": 11.080730827398781,
+        "identity_abs_error_bits": 1.1191048088221578e-13,
+        "negative_within_tolerance": 0,
+        "residual_condition_number": 1856.993885157833
+      },
+      "conditional_tm": {
+        "syn_bits": 50.74437792535515,
+        "xi_bits": 120.22331920400002,
+        "ei_bits": 286.8725653687571,
+        "ei_residual_bits": 50.74437792521628,
+        "identity_abs_error_bits": 1.3887557770431158e-10,
+        "negative_within_tolerance": 0,
+        "residual_condition_number": 3850.501530812892,
+        "rmse_train_sd": 2.3949247325625906,
+        "nll_bits_per_coordinate": 19399.339962905866
+      },
+      "true_ratio_weighted_conditional_tm": {
+        "syn_bits": 64.53148695791344,
+        "xi_bits": 166.56178093153747,
+        "ei_bits": 423.3909188564951,
+        "ei_residual_bits": 64.53148695392926,
+        "identity_abs_error_bits": 3.984183649663464e-09,
+        "negative_within_tolerance": 0,
+        "residual_condition_number": 11765.876935990182,
+        "ess": 4.309769405132581,
+        "max_weight": 0.4005876573777122
+      },
+      "coverage": {
+        "radius_ratio": 1.1369974817306001,
+        "target_past_observed_p95": 0.0125
+      }
+    }
+  ]
+}
