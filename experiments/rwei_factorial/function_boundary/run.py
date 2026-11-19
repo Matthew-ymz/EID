@@ -230,7 +230,7 @@ def fit_mlp(x, y, seed):
     x_tensor = torch.from_numpy((x - x_mean) / x_scale)
     y_tensor = torch.from_numpy((y - y_mean) / y_scale)
     model = torch.nn.Sequential(
-        torch.nn.Linear(2, 32), torch.nn.Tanh(),
+        torch.nn.Linear(x.shape[1], 32), torch.nn.Tanh(),
         torch.nn.Linear(32, 32), torch.nn.Tanh(),
         torch.nn.Linear(32, 1),
     )
