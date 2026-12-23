@@ -50,12 +50,23 @@ def fit_one(args):
     return values[elite[0]],elite,mu,log.__dict__
 
 
-def go(*, output=OUT, multiplier=2., mode='rpt'):
+def go(*, output=OUT, multiplier=2., mode='rpt', response_covariances=None):
     """K is output precision for RPT, posterior covariance (up to scale) for SPT."""
     t0=perf_counter()
     output.mkdir(exist_ok=True, parents=True)
     assert mode in ('rpt','spt_limit','spt_readout')
-    if mode=='rpt':
+    if response_covariances is not None:
+        if mode != 'rpt' or output.resolve() == OUT.resolve():
+            raise ValueError('External response covariances require a separate RPT output directory')
+        V=np.asarray(response_covariances,dtype=float)
+        if (V.ndim!=3 or V.shape[0]!=33 or V.shape[1]!=V.shape[2] or V.shape[1]<2
+                or not np.isfinite(V).all() or not np.allclose(V,V.swapaxes(1,2))):
+            raise ValueError('Expected one symmetric covariance and 32 matched bootstrap covariances')
+        np.linalg.cholesky(V)
+        K=np.linalg.inv(V)
+        method='DTC with binary selection divided by same-size mean cost'
+        field='dtc_bits'
+    elif mode=='rpt':
         V,K=matrices()
         method='DTC with binary selection divided by same-size mean cost'
         field='dtc_bits'
@@ -160,12 +171,13 @@ def go(*, output=OUT, multiplier=2., mode='rpt'):
         records.append(dict(leaves=group,children=children,**{field:float(scores[0])},min_ratio=meta['min_ratio']))
         return [group]
     with ProcessPoolExecutor(max_workers=3) as pool:
-        visit(tuple(range(1,101)),True)
+        visit(tuple(range(1,V.shape[-1]+1)),True)
     total=half(V[0])+np.log2(K[0].diagonal()).sum()/2
     gap=float(sum(x[field] for x in records if x['children'])-total)
     assert abs(gap)<TOL
-    result=dict(method=method,
-                maps_sha256=hashlib.sha256((OUT.parent/'maps.npz').read_bytes()).hexdigest(),
+    source = ({'maps_sha256':hashlib.sha256((OUT.parent/'maps.npz').read_bytes()).hexdigest()}
+              if response_covariances is None else {'response_sha256':hashlib.sha256(V.tobytes()).hexdigest()})
+    result=dict(method=method,**source,
                 seed=SEED,n_boot=32,bootstrap_multiplier=multiplier,exact_limit=EXACT,draws=DRAWS,main_draws=8*DRAWS,main_random_starts=512,
                 **{'conditional_'+field:float(total)},closure_bits=gap,audit=audit.__dict__,
                 contracted=contracted,tree=records)
